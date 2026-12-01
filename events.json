@@ -1,82 +1,7 @@
 {
- "checked_at": "2026-12-01T23:25+09:00",
- "took_seconds": 42.0,
+ "checked_at": "2026-12-02T00:06+09:00",
+ "took_seconds": 43.8,
  "events": [
-  {
-   "id": "3133f354aa14",
-   "store": "뮤직아트",
-   "artist": "ALPHA DRIVE ONE (알파드라이브원)",
-   "title": "[온라인몰] 1201 ALPHA DRIVE ONE (알파드라이브원) 2ND MINI ALBUM 'UNBREAKABLE : 少年BEAST' 발매 기념 대면 사인회 & 1:1 영상통화 이벤트",
-   "url": "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998935&num2=00000&number=682&lock=N",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-01",
-   "apply_start": "2026-11-23T18:00+09:00",
-   "apply_end": "2026-11-25T17:59+09:00",
-   "winner": "2026-11-25T19:59+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "image",
-   "status": "closed",
-   "artist_raw": "ALPHA DRIVE ONE (알파드라이브원)",
-   "first_seen": "base@2026-11-25T06:07+09:00"
-  },
-  {
-   "id": "71c9e1cc014d",
-   "store": "위드뮤",
-   "artist": "CLOSE YOUR EYES (클로즈 유어 아이즈)",
-   "title": "(261201) CLOSE YOUR EYES The 4th Mini Album [256th Note] 발매 기념 팬사인회 이벤트 안내",
-   "url": "https://withmuu.com/goods/event_sale.php?sno=1690&type=ing",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-01",
-   "apply_start": "2026-11-24T15:00+09:00",
-   "apply_end": "2026-11-26T23:59+09:00",
-   "winner": "2026-11-27T15:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "image",
-   "status": "closed",
-   "artist_raw": "CLOSE YOUR EYES",
-   "first_seen": "base@2026-11-25T06:07+09:00"
-  },
-  {
-   "id": "575aceb964ed",
-   "store": "위드뮤",
-   "artist": "xikers (싸이커스)",
-   "title": "(261201) xikers 8TH MINI ALBUM ‘ROUTE ZERO : The CALLING’ 발매 기념 팬사인회 이벤트 안내",
-   "url": "https://withmuu.com/goods/event_sale.php?sno=1696&type=ing",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-01",
-   "apply_start": "2026-11-25T15:00+09:00",
-   "apply_end": "2026-11-27T11:59+09:00",
-   "winner": "2026-11-27T16:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "image",
-   "status": "closed",
-   "artist_raw": "xikers",
-   "first_seen": "2026-11-25T15:00+09:00"
-  },
   {
    "id": "216175632e16",
    "store": "애플뮤직",
@@ -340,32 +265,6 @@
    "status": "closed",
    "artist_raw": "NCT 127",
    "first_seen": "2026-11-27T19:04+09:00"
-  },
-  {
-   "id": "52e4bb66c392",
-   "store": "점프업이엔티",
-   "artist": "idntt (아이덴티티)",
-   "title": "idntt <itsnotover> MEET&CALL EVENT",
-   "url": "https://x.com/JumpUp_ent/status/2126194317576319386",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-04",
-   "apply_start": null,
-   "apply_end": "2026-11-29T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2126194317576319386",
-   "status": "closed",
-   "artist_raw": "idntt",
-   "first_seen": "base@2026-11-30T00:43+09:00"
   },
   {
    "id": "621642df30e7",
@@ -734,11 +633,11 @@
    "first_seen": "2026-11-27T19:04+09:00"
   },
   {
-   "id": "7115f769f8c7",
+   "id": "0ee9aef0a700",
    "store": "점프업이엔티",
    "artist": "TRENDZ (트렌드지)",
-   "title": "[12/5 1:1 영상통화 EVENT] TRENDZ (트렌드지) - 6th Single Album [On My Knees]",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11194&cate_no=48&display_group=1",
+   "title": "TRENDZ - 6th Single Album [On My Knees] MEET&CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2127674072486031516",
    "formats": [
     "영상통화"
    ],
@@ -754,17 +653,18 @@
    "winner_posted": false,
    "schedule_src": "x",
    "schedule_url": "https://x.com/JumpUp_ent/status/2127674072486031516",
-   "status": "open",
-   "artist_raw": "TRENDZ (트렌드지)",
-   "first_seen": "2026-11-30T15:13+09:00"
+   "status": "closed",
+   "artist_raw": "TRENDZ",
+   "first_seen": "base@2026-12-02T00:06+09:00"
   },
   {
-   "id": "4ccf6f6c4242",
+   "id": "762855d84c75",
    "store": "점프업이엔티",
    "artist": "TUNEXX (튜넥스)",
-   "title": "[12/5 1:1 영상통화 EVENT] TUNEXX (튜넥스) - 미니 2집 [BLUE MODE] (B MODE ver./ X MODE ver.) [2종 중 랜덤1종]",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11160&cate_no=48&display_group=1",
+   "title": "TUNEXX (튜넥스) - 미니 2집 [BLUE MODE] MEET&CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2127674072402215146",
    "formats": [
+    "대면",
     "영상통화"
    ],
    "overseas": false,
@@ -779,34 +679,9 @@
    "winner_posted": false,
    "schedule_src": "x",
    "schedule_url": "https://x.com/JumpUp_ent/status/2127674072402215146",
-   "status": "open",
+   "status": "closed",
    "artist_raw": "TUNEXX (튜넥스)",
-   "first_seen": "2026-11-29T16:04+09:00"
-  },
-  {
-   "id": "9ddd6b2f60a2",
-   "store": "점프업이엔티",
-   "artist": "TUNEXX (튜넥스)",
-   "title": "[12/5 대면 EVENT] TUNEXX (튜넥스) - 미니 2집 [BLUE MODE] (B MODE ver./ X MODE ver.) [2종 중 랜덤1종]",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11159&cate_no=48&display_group=1",
-   "formats": [
-    "대면"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-05",
-   "apply_start": null,
-   "apply_end": "2026-12-01T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2127674072402215146",
-   "status": "open",
-   "artist_raw": "TUNEXX (튜넥스)",
-   "first_seen": "2026-11-29T16:04+09:00"
+   "first_seen": "base@2026-12-02T00:06+09:00"
   },
   {
    "id": "ab299ba1f278",
@@ -904,30 +779,6 @@
    "first_seen": "2026-11-26T18:00+09:00"
   },
   {
-   "id": "a4337f1dda9a",
-   "store": "프롬스토어",
-   "artist": "박우진",
-   "title": "박우진 PARKWOOJIN 2ND EP [SOLSTICE] 1:1 PHOTO & FANSIGN EVENT",
-   "url": "https://store.frommyarti.com/bundle/31186",
-   "formats": [
-    "대면"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-06",
-   "apply_start": null,
-   "apply_end": "2026-11-28T23:59+09:00",
-   "winner": null,
-   "posted": "2026-11-25",
-   "winner_posted": false,
-   "event_date_src": "image",
-   "status": "closed",
-   "artist_raw": "박우진",
-   "first_seen": "2026-11-25T17:45+09:00"
-  },
-  {
    "id": "e3ffc564107c",
    "store": "점프업이엔티",
    "artist": "A2O SOUL DEBUT",
@@ -998,7 +849,7 @@
    "posted": "2026-11-29",
    "winner_posted": false,
    "schedule_src": "image",
-   "status": "open",
+   "status": "closed",
    "artist_raw": "크래비티 (CRAVITY)",
    "first_seen": "2026-11-29T11:11+09:00"
   },
@@ -1023,133 +874,8 @@
    "posted": null,
    "winner_posted": false,
    "schedule_src": "image",
-   "status": "open",
+   "status": "closed",
    "artist_raw": "FIFTY FIFTY (피프티 피프티)",
-   "first_seen": "2026-11-29T16:04+09:00"
-  },
-  {
-   "id": "0f8cb4dbce09",
-   "store": "점프업이엔티",
-   "artist": "ODD YOUTH (오드 유스)",
-   "title": "[12/6 1:1 영상통화 EVENT] 오드유스 (ODD YOUTH) - 3rd Single [can't go back] (POCAALBUM BOX Ver.)",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11155&cate_no=48&display_group=1",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-06",
-   "apply_start": null,
-   "apply_end": "2026-12-01T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2126921201419444611",
-   "status": "open",
-   "artist_raw": "오드유스 (ODD YOUTH)",
-   "first_seen": "2026-11-29T16:04+09:00"
-  },
-  {
-   "id": "0bf9249abc08",
-   "store": "점프업이엔티",
-   "artist": "ODD YOUTH (오드 유스)",
-   "title": "[12/6 5:1 영상통화 EVENT] 오드유스 (ODD YOUTH) - 3rd Single [can't go back] (POCAALBUM BOX Ver.)",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11154&cate_no=48&display_group=1",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-06",
-   "apply_start": null,
-   "apply_end": "2026-12-01T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2126921201419444611",
-   "status": "open",
-   "artist_raw": "오드유스 (ODD YOUTH)",
-   "first_seen": "2026-11-29T16:04+09:00"
-  },
-  {
-   "id": "b7bd655747fa",
-   "store": "점프업이엔티",
-   "artist": "ODD YOUTH (오드 유스)",
-   "title": "[12/6 대면 EVENT] 오드유스 (ODD YOUTH) - 3rd Single [can't go back] (POCAALBUM BOX Ver.)",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11152&cate_no=48&display_group=1",
-   "formats": [
-    "대면"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-06",
-   "apply_start": null,
-   "apply_end": "2026-12-01T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2126921201419444611",
-   "status": "open",
-   "artist_raw": "오드유스 (ODD YOUTH)",
-   "first_seen": "2026-11-29T16:04+09:00"
-  },
-  {
-   "id": "9017fb67f86d",
-   "store": "점프업이엔티",
-   "artist": "Yves (이브)",
-   "title": "[12/6 대면 EVENT] 이브 (Yves) - Cute & Anxiety",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11158&cate_no=48&display_group=1",
-   "formats": [
-    "대면"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-06",
-   "apply_start": null,
-   "apply_end": "2026-12-01T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2126919091881759141",
-   "status": "open",
-   "artist_raw": "이브 (Yves)",
-   "first_seen": "2026-11-29T16:04+09:00"
-  },
-  {
-   "id": "4442f1a6d53b",
-   "store": "점프업이엔티",
-   "artist": "Yves (이브)",
-   "title": "[12/6 영상통화 EVENT] 이브 (Yves) - Cute & Anxiety",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11157&cate_no=48&display_group=1",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-06",
-   "apply_start": null,
-   "apply_end": "2026-12-01T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2126919091881759141",
-   "status": "open",
-   "artist_raw": "이브 (Yves)",
    "first_seen": "2026-11-29T16:04+09:00"
   },
   {
@@ -1536,7 +1262,7 @@
    "posted": "2026-11-24",
    "winner_posted": false,
    "schedule_src": "image",
-   "status": "open",
+   "status": "closed",
    "artist_raw": "tripleS(트리플에스)",
    "first_seen": "2026-11-29T12:55+09:00"
   },
@@ -2219,31 +1945,6 @@
    "status": "open",
    "artist_raw": "JAY B",
    "first_seen": "2026-12-01T15:12+09:00"
-  },
-  {
-   "id": "53bc82c34292",
-   "store": "점프업이엔티",
-   "artist": "ARTMS (아르테미스)",
-   "title": "ARTMS <Hyper-Ego> VIDEO CALL EVENT",
-   "url": "https://x.com/JumpUp_ent/status/2125470144881402319",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-15",
-   "apply_start": null,
-   "apply_end": "2026-11-27T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2125470144881402319",
-   "status": "closed",
-   "artist_raw": "ARTMS",
-   "first_seen": "base@2026-11-28T00:57+09:00"
   },
   {
    "id": "bed6016ebdd9",
@@ -3232,7 +2933,7 @@
    "posted": null,
    "winner_posted": false,
    "schedule_src": "image",
-   "status": "open",
+   "status": "closed",
    "artist_raw": "NEWBEAT",
    "first_seen": "base@2026-11-25T06:07+09:00"
   },
@@ -3437,7 +3138,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.2,
+   "seconds": 1.5,
    "status": "ok",
    "found": 12,
    "fansign": 7,
@@ -3447,7 +3148,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.2,
+   "seconds": 1.4,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -3457,7 +3158,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.9,
+   "seconds": 1.7,
    "status": "empty",
    "found": 2,
    "fansign": 0,
@@ -3467,7 +3168,7 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 32.7,
+   "seconds": 37.4,
    "status": "ok",
    "found": 33,
    "fansign": 11,
@@ -3477,27 +3178,27 @@
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 1.7,
+   "seconds": 1.8,
    "status": "ok",
    "found": 10,
    "fansign": 8,
    "empty_ok": false,
-   "count": 8
+   "count": 7
   },
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 23.0,
+   "seconds": 27.7,
    "status": "ok",
-   "found": 55,
+   "found": 54,
    "fansign": 44,
    "empty_ok": false,
-   "count": 28
+   "count": 26
   },
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 0.9,
+   "seconds": 0.5,
    "status": "ok",
    "found": 19,
    "fansign": 10,
@@ -3507,17 +3208,17 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.3,
+   "seconds": 1.6,
    "status": "ok",
-   "found": 24,
-   "fansign": 17,
+   "found": 12,
+   "fansign": 9,
    "empty_ok": false,
-   "count": 20
+   "count": 12
   },
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.7,
+   "seconds": 1.9,
    "status": "ok",
    "found": 15,
    "fansign": 5,
@@ -3537,7 +3238,7 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 1.0,
+   "seconds": 1.3,
    "status": "ok",
    "found": 11,
    "fansign": 7,
@@ -3547,7 +3248,7 @@
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.5,
+   "seconds": 2.3,
    "status": "ok",
    "found": 57,
    "fansign": 25,
@@ -3557,7 +3258,7 @@
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.5,
+   "seconds": 1.8,
    "status": "ok",
    "found": 20,
    "fansign": 9,
@@ -3567,7 +3268,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 1.1,
+   "seconds": 1.3,
    "status": "ok",
    "found": 19,
    "fansign": 1,
@@ -3577,7 +3278,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 2.0,
+   "seconds": 1.6,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -3587,7 +3288,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 1.7,
+   "seconds": 1.8,
    "status": "ok",
    "found": 5,
    "fansign": 4,
@@ -3597,7 +3298,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 28.8,
+   "seconds": 31.1,
    "status": "ok",
    "found": 38,
    "fansign": 22,
@@ -3607,16 +3308,17 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 5.0,
-   "status": "error",
-   "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "count": 0,
-   "carried": 0
+   "seconds": 5.8,
+   "status": "empty",
+   "found": 308,
+   "fansign": 0,
+   "empty_ok": true,
+   "count": 0
   },
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 1.4,
+   "seconds": 3.0,
    "status": "ok",
    "found": 12,
    "fansign": 7,
@@ -3626,12 +3328,12 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 7.3,
+   "seconds": 6.1,
    "status": "ok",
    "found": 4,
    "fansign": 4,
    "empty_ok": true,
-   "count": 2
+   "count": 1
   }
  ]
 }
