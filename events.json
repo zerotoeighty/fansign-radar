@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-01T10:25+09:00",
- "took_seconds": 84.5,
+ "checked_at": "2026-12-01T10:34+09:00",
+ "took_seconds": 40.6,
  "events": [
   {
    "id": "3133f354aa14",
@@ -342,54 +342,6 @@
    "schedule_src": "image",
    "status": "closed",
    "artist_raw": "루네이트 (LUN8)",
-   "first_seen": "base@2026-11-25T06:07+09:00"
-  },
-  {
-   "id": "e65582bbe919",
-   "store": "에버라인",
-   "artist": "ALL(H)OURS (올아워즈)",
-   "title": "[261204] ALL(H)OURS (올아워즈) 미니 6집 [UNBOUND] 사인회 이벤트",
-   "url": "https://everlineshop.com/events/b5342c6f-1e35-41ef-91ac-ce98fb1ab56f",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-04",
-   "apply_start": "2026-11-23T00:00+09:00",
-   "apply_end": "2026-11-25T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "closed",
-   "artist_raw": "ALL(H)OURS (올아워즈)",
-   "first_seen": "base@2026-11-25T06:07+09:00"
-  },
-  {
-   "id": "526a0bcf1311",
-   "store": "에버라인",
-   "artist": "Yves (이브)",
-   "title": "[261204] 이브 (Yves) Cute & Anxiety 사인회 이벤트",
-   "url": "https://everlineshop.com/events/c2aaf813-f03f-4051-b4e8-a5215343930b",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-04",
-   "apply_start": "2026-11-23T00:00+09:00",
-   "apply_end": "2026-11-25T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "closed",
-   "artist_raw": "이브 (Yves)",
    "first_seen": "base@2026-11-25T06:07+09:00"
   },
   {
@@ -739,30 +691,6 @@
    "first_seen": "2026-11-25T15:00+09:00"
   },
   {
-   "id": "4817e0916560",
-   "store": "에버라인",
-   "artist": "LUN8 (루네이트)",
-   "title": "[261205] 루네이트 (LUN8) 4TH MINI ALBUM [Off the Grid] 사인회 이벤트",
-   "url": "https://everlineshop.com/events/00ae069c-0f77-4bf9-bf45-e10be83fd764",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-05",
-   "apply_start": "2026-11-25T00:00+09:00",
-   "apply_end": "2026-11-27T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "closed",
-   "artist_raw": "루네이트 (LUN8)",
-   "first_seen": "2026-11-25T15:00+09:00"
-  },
-  {
    "id": "e6123562b881",
    "store": "퍼스트뮤직",
    "artist": "WHIB (휘브)",
@@ -983,6 +911,30 @@
    "status": "open",
    "artist_raw": "TUNEXX (튜넥스)",
    "first_seen": "2026-11-29T16:04+09:00"
+  },
+  {
+   "id": "ab299ba1f278",
+   "store": "에버라인",
+   "artist": "idntt (아이덴티티)",
+   "title": "[261205] idntt (아이덴티티) [itsnotover] 사인회 이벤트",
+   "url": "https://everlineshop.com/events/603a5030-45d3-4ac9-b560-cc4f0f7e1ceb",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-05",
+   "apply_start": "2026-11-30T00:00+09:00",
+   "apply_end": "2026-12-02T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "idntt (아이덴티티)",
+   "first_seen": "2026-12-01T10:34+09:00"
   },
   {
    "id": "37c7eadaa55d",
@@ -1401,6 +1353,30 @@
    "status": "open",
    "artist_raw": "루네이트 (LUN8)",
    "first_seen": "2026-11-30T14:25+09:00"
+  },
+  {
+   "id": "6c57beb7f382",
+   "store": "에버라인",
+   "artist": "YUJU (유주)",
+   "title": "[261206] 유주 (YUJU) 미니앨범 4집 : file. 07 사인회 이벤트",
+   "url": "https://everlineshop.com/events/8dacab4d-295d-4245-8200-2677714f6cfb",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": true,
+   "venue": null,
+   "event_date": "2026-12-06",
+   "apply_start": "2026-11-30T00:00+09:00",
+   "apply_end": "2026-12-02T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "유주 (YUJU)",
+   "first_seen": "2026-12-01T10:34+09:00"
   },
   {
    "id": "5b6f89fee1db",
@@ -3296,9 +3272,19 @@
  ],
  "sources": [
   {
+   "store": "에버라인",
+   "url": "https://everlineshop.com/events",
+   "seconds": 1.9,
+   "status": "ok",
+   "found": 12,
+   "fansign": 7,
+   "empty_ok": false,
+   "count": 2
+  },
+  {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.0,
+   "seconds": 1.5,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -3308,7 +3294,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.1,
+   "seconds": 1.9,
    "status": "empty",
    "found": 2,
    "fansign": 0,
@@ -3318,19 +3304,17 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 31.3,
-   "status": "parse_error",
-   "found": 0,
-   "fansign": 0,
+   "seconds": 27.8,
+   "status": "ok",
+   "found": 30,
+   "fansign": 8,
    "empty_ok": false,
-   "carried": 4,
-   "count": 4,
-   "message": "목록 구조를 못 찾았어요 (사이트가 바뀌었을 수 있어요)"
+   "count": 4
   },
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 1.2,
+   "seconds": 2.0,
    "status": "ok",
    "found": 10,
    "fansign": 8,
@@ -3340,7 +3324,7 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 21.9,
+   "seconds": 25.2,
    "status": "ok",
    "found": 54,
    "fansign": 43,
@@ -3360,7 +3344,7 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.1,
+   "seconds": 1.6,
    "status": "ok",
    "found": 23,
    "fansign": 15,
@@ -3370,7 +3354,7 @@
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.4,
+   "seconds": 1.7,
    "status": "ok",
    "found": 15,
    "fansign": 6,
@@ -3380,7 +3364,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.1,
+   "seconds": 1.5,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -3390,7 +3374,7 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 0.8,
+   "seconds": 1.3,
    "status": "ok",
    "found": 11,
    "fansign": 7,
@@ -3400,7 +3384,7 @@
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.6,
+   "seconds": 2.4,
    "status": "ok",
    "found": 56,
    "fansign": 25,
@@ -3410,7 +3394,7 @@
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.2,
+   "seconds": 1.8,
    "status": "ok",
    "found": 20,
    "fansign": 9,
@@ -3420,7 +3404,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 1.0,
+   "seconds": 1.2,
    "status": "ok",
    "found": 19,
    "fansign": 1,
@@ -3430,7 +3414,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 1.6,
+   "seconds": 1.7,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -3440,7 +3424,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 1.4,
+   "seconds": 2.0,
    "status": "ok",
    "found": 3,
    "fansign": 2,
@@ -3450,7 +3434,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 30.8,
+   "seconds": 32.3,
    "status": "ok",
    "found": 38,
    "fansign": 22,
@@ -3460,7 +3444,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 2.4,
+   "seconds": 6.4,
    "status": "empty",
    "found": 309,
    "fansign": 0,
@@ -3470,7 +3454,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 2.5,
+   "seconds": 2.2,
    "status": "ok",
    "found": 10,
    "fansign": 6,
@@ -3480,20 +3464,12 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 18.5,
+   "seconds": 17.1,
    "status": "ok",
    "found": 12,
    "fansign": 12,
    "empty_ok": true,
    "count": 2
-  },
-  {
-   "store": "에버라인",
-   "url": "https://everlineshop.com/events",
-   "seconds": 0,
-   "status": "pc",
-   "count": 3,
-   "message": "PC에서 수집 (2026-11-25T20:00+09:00)"
   }
  ]
 }
