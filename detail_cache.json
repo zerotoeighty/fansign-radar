@@ -724,7 +724,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996443&num2=00000": {
-  "_t": 1796117182.4046175,
+  "_t": 1796163986.4599981,
   "gone": false,
   "start": null,
   "end": null,
@@ -734,7 +734,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996442&num2=00000": {
-  "_t": 1796117182.0047083,
+  "_t": 1796163985.016549,
   "gone": false,
   "start": null,
   "end": null,
@@ -744,7 +744,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1744&mari_mode=view@view": {
-  "_t": 1796117181.9744854,
+  "_t": 1796163985.016549,
   "event_date": "2026-12-17",
   "seg_formats": [
    "대면"
@@ -769,7 +769,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=262184&board_no=1": {
-  "_t": 1796117181.518963,
+  "_t": 1796163985.012506,
   "gone": false,
   "start": null,
   "end": null,
@@ -945,7 +945,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1749&mari_mode=view@view": {
-  "_t": 1796117181.5460346,
+  "_t": 1796163985.012506,
   "event_date": "2026-12-26",
   "gone": false,
   "start": null,
@@ -956,7 +956,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1748&mari_mode=view@view": {
-  "_t": 1796117181.6191792,
+  "_t": 1796163985.0145297,
   "event_date": "2026-12-26",
   "seg_formats": [
    "영상통화"
@@ -1013,16 +1013,6 @@
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1755&mari_mode=view@view": {
   "_t": 1796124379.9835474,
   "event_date": "2026-12-03",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=Zmh3UQ%3D%3D": {
-  "_t": 1795902224.6642137,
   "gone": false,
   "start": null,
   "end": null,
@@ -1626,7 +1616,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1644": {
-  "_t": 1796117180.1241915,
+  "_t": 1796163985.010495,
   "gone": false,
   "start": null,
   "end": null,
