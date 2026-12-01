@@ -4,6 +4,10 @@ compatibility_date = "2026-11-01"
 account_id = "9c7f72a88bee1d098ea6cd70bc87adcf"
 workers_dev = true
 
+# 에버라인(한국 서버)과 가까운 곳에서 실행 — 미국 수집 서버에서 부르면 미국에서 돌다가 시간 초과 (2026-12-01)
+[placement]
+region = "aws:ap-northeast-2"
+
 # 옛 KV(SUBS, 534bea66…)는 D1로 옮긴 뒤 연결 해제 (2026-11-25)
 
 [[d1_databases]]

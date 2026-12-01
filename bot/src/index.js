@@ -320,10 +320,18 @@ export default {
       let target;
       try { target = new URL(url.searchParams.get("url") || ""); } catch { return new Response("bad url", { status: 400 }); }
       if (target.protocol !== "https:" || !/(^|\.)everlineshop\.com$/.test(target.hostname)) return new Response("host not allowed", { status: 403 });
-      const r = await fetch(target.toString(), { headers: {
-        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
-        "accept-language": "ko-KR,ko;q=0.9", accept: req.headers.get("accept") || "text/html,*/*" } });
-      return new Response(r.body, { status: r.status, headers: { "content-type": r.headers.get("content-type") || "application/octet-stream", "x-upstream-status": String(r.status) } });
+      // 에버라인이 응답을 안 주면 무한정 기다리지 않게 25초에서 끊음 (2026-12-01 ReadTimeout 연속)
+      const colo = (req.cf && req.cf.colo) || "";
+      const t0 = Date.now();
+      let r;
+      try {
+        r = await fetch(target.toString(), { signal: AbortSignal.timeout(25000), headers: {
+          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+          "accept-language": "ko-KR,ko;q=0.9", accept: req.headers.get("accept") || "text/html,*/*" } });
+      } catch (e) {
+        return new Response(`upstream timeout/error (${colo}, ${Date.now() - t0}ms): ${e}`, { status: 504, headers: { "x-colo": colo } });
+      }
+      return new Response(r.body, { status: r.status, headers: { "content-type": r.headers.get("content-type") || "application/octet-stream", "x-upstream-status": String(r.status), "x-colo": colo, "x-upstream-ms": String(Date.now() - t0) } });
     }
     if (url.pathname === "/subscribers") {
       if (!keyOk(req, env)) return new Response("forbidden", { status: 403 });
