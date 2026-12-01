@@ -64,7 +64,7 @@
   "alerted": false
  },
  "알라딘": {
-  "fails": 1,
+  "fails": 2,
   "alerted": false,
   "last": "HTTPError: 403 Client Error: Forbidden for url: https://www.aladin.co.kr/events/wevent_main_music.aspx"
  },

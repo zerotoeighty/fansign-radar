@@ -1069,16 +1069,6 @@
   "venue": null,
   "last": false
  },
- "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=a2x3UQ%3D%3D": {
-  "_t": 1795841911.0988064,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=aWh3UQ%3D%3D": {
   "_t": 1795963711.7178574,
   "gone": false,
@@ -1537,7 +1527,7 @@
   "last": false
  },
  "https://kr.ktown4u.com/eventinfo?eve_no=44553791&biz_no=967": {
-  "_t": 1796058044.391941,
+  "_t": 1796102774.9965537,
   "gone": false,
   "start": null,
   "end": null,
