@@ -704,7 +704,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996444&num2=00000": {
-  "_t": 1796080165.8169675,
+  "_t": 1796124380.0152204,
   "gone": false,
   "start": null,
   "end": null,
@@ -714,7 +714,7 @@
   "last": false
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998930&num2=00000&number=686&lock=N": {
-  "_t": 1796080165.8111827,
+  "_t": 1796124379.981537,
   "gone": false,
   "start": null,
   "end": null,
@@ -724,7 +724,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11602/": {
-  "_t": 1796080167.0660996,
+  "_t": 1796124381.2803876,
   "gone": false,
   "start": null,
   "end": null,
@@ -734,7 +734,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11630/": {
-  "_t": 1796080166.953631,
+  "_t": 1796124381.105377,
   "gone": false,
   "start": null,
   "end": null,
@@ -884,7 +884,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996441&num2=00000": {
-  "_t": 1796080165.8149538,
+  "_t": 1796124380.0132105,
   "gone": false,
   "start": null,
   "end": null,
@@ -934,7 +934,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=261755&board_no=1": {
-  "_t": 1796080165.8131943,
+  "_t": 1796124379.981537,
   "gone": false,
   "start": null,
   "end": null,
@@ -1095,7 +1095,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1746&mari_mode=view@view": {
-  "_t": 1796080165.8131943,
+  "_t": 1796124379.9835474,
   "event_date": "2026-12-04",
   "gone": false,
   "start": null,
@@ -1136,28 +1136,8 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1755&mari_mode=view@view": {
-  "_t": 1796080165.8149538,
+  "_t": 1796124379.9835474,
   "event_date": "2026-12-03",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bmh3UQ%3D%3D": {
-  "_t": 1795859516.07856,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm53UQ%3D%3D": {
-  "_t": 1795863079.3772602,
   "gone": false,
   "start": null,
   "end": null,
@@ -1707,7 +1687,7 @@
   "last": false
  },
  "https://whosfanstore.com/products/1216-1-1-%EC%98%81%EC%83%81%ED%86%B5%ED%99%94-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-alpha-drive-one-2nd-mini-album-unbreakable-%E5%B0%91%E5%B9%B4beast-calendar-ver": {
-  "_t": 1796080166.8707159,
+  "_t": 1796124381.0461135,
   "gone": false,
   "start": null,
   "end": null,
@@ -1717,7 +1697,7 @@
   "last": false
  },
  "https://whosfanstore.com/products/1216-%EB%8C%80%EB%A9%B4-%EC%82%AC%EC%9D%B8%ED%9A%8C-alpha-drive-one-2nd-mini-album-unbreakable-%E5%B0%91%E5%B9%B4beast-calendar-ver": {
-  "_t": 1796080166.8845434,
+  "_t": 1796124381.0817597,
   "gone": false,
   "start": null,
   "end": null,
