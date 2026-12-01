@@ -116,20 +116,6 @@
   "venue": null,
   "last": false
  },
- "https://hellolive.tv/ko/detail/1625": {
-  "_t": 1795828023.0045416,
-  "event_date": "2026-12-04",
-  "seg_formats": [
-   "영상통화"
-  ],
-  "gone": false,
-  "start": "2026-11-23T15:00+09:00",
-  "end": "2026-11-25T23:59+09:00",
-  "winner": "2026-11-27T17:00+09:00",
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://sound-wave.co.kr/board/free/read.html?no=261739&board_no=1": {
   "_t": 1795963706.8976512,
   "gone": false,
@@ -152,20 +138,6 @@
  },
  "https://sound-wave.co.kr/board/free/read.html?no=261318&board_no=1": {
   "_t": 1796007521.5494957,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1731&mari_mode=view@view": {
-  "_t": 1795828029.8137884,
-  "event_date": "2026-11-29",
-  "seg_formats": [
-   "대면"
-  ],
   "gone": false,
   "start": null,
   "end": null,
@@ -535,28 +507,6 @@
   "venue": null,
   "last": false
  },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1730&mari_mode=view@view": {
-  "_t": 1795828030.1005101,
-  "event_date": "2026-11-29",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1733&mari_mode=view@view": {
-  "_t": 1795828029.528278,
-  "event_date": "2026-12-03",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1739&mari_mode=view@view": {
   "_t": 1795874493.4348435,
   "event_date": "2026-11-28",
@@ -584,7 +534,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996447&num2=00000": {
-  "_t": 1796044331.1094666,
+  "_t": 1796088410.4878044,
   "gone": false,
   "start": null,
   "end": null,
@@ -1068,7 +1018,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996482&num2=00000": {
-  "_t": 1796044331.1094666,
+  "_t": 1796088410.4878044,
   "gone": false,
   "start": null,
   "end": null,
@@ -1078,7 +1028,7 @@
   "last": false
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998929&num2=00000&number=687&lock=N": {
-  "_t": 1796044331.0801783,
+  "_t": 1796088410.4837787,
   "gone": false,
   "start": null,
   "end": null,
