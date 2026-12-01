@@ -829,7 +829,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996443&num2=00000": {
-  "_t": 1796071861.8733985,
+  "_t": 1796117182.4046175,
   "gone": false,
   "start": null,
   "end": null,
@@ -839,7 +839,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996442&num2=00000": {
-  "_t": 1796071861.083443,
+  "_t": 1796117182.0047083,
   "gone": false,
   "start": null,
   "end": null,
@@ -849,7 +849,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1744&mari_mode=view@view": {
-  "_t": 1796071861.075849,
+  "_t": 1796117181.9744854,
   "event_date": "2026-12-17",
   "seg_formats": [
    "대면"
@@ -874,7 +874,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=262184&board_no=1": {
-  "_t": 1796071861.036033,
+  "_t": 1796117181.518963,
   "gone": false,
   "start": null,
   "end": null,
@@ -1070,7 +1070,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1749&mari_mode=view@view": {
-  "_t": 1796071861.0466125,
+  "_t": 1796117181.5460346,
   "event_date": "2026-12-26",
   "gone": false,
   "start": null,
@@ -1081,7 +1081,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1748&mari_mode=view@view": {
-  "_t": 1796071861.0599291,
+  "_t": 1796117181.6191792,
   "event_date": "2026-12-26",
   "seg_formats": [
    "영상통화"
@@ -1138,16 +1138,6 @@
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1755&mari_mode=view@view": {
   "_t": 1796080165.8149538,
   "event_date": "2026-12-03",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=aGx3UQ%3D%3D": {
-  "_t": 1795857983.2897408,
   "gone": false,
   "start": null,
   "end": null,
@@ -1327,7 +1317,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11159&cate_no=48&display_group=1": {
-  "_t": 1796071858.5910137,
+  "_t": 1796117180.1530533,
   "gone": false,
   "start": null,
   "end": null,
@@ -1337,7 +1327,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11157&cate_no=48&display_group=1": {
-  "_t": 1796071858.593027,
+  "_t": 1796117181.4336035,
   "gone": false,
   "start": null,
   "end": null,
@@ -1347,7 +1337,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11158&cate_no=48&display_group=1": {
-  "_t": 1796071858.5902345,
+  "_t": 1796117180.149027,
   "gone": false,
   "start": null,
   "end": null,
@@ -1357,7 +1347,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11160&cate_no=48&display_group=1": {
-  "_t": 1796071858.5890017,
+  "_t": 1796117180.1271873,
   "gone": false,
   "start": null,
   "end": null,
@@ -1367,7 +1357,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11155&cate_no=48&display_group=1": {
-  "_t": 1796071858.5890017,
+  "_t": 1796117180.1251745,
   "gone": false,
   "start": null,
   "end": null,
@@ -1377,7 +1367,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11154&cate_no=48&display_group=1": {
-  "_t": 1796071858.5890017,
+  "_t": 1796117180.1251745,
   "gone": false,
   "start": null,
   "end": null,
@@ -1387,7 +1377,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11152&cate_no=48&display_group=1": {
-  "_t": 1796071860.976612,
+  "_t": 1796117181.460816,
   "gone": false,
   "start": null,
   "end": null,
@@ -1836,6 +1826,16 @@
   "start": "2026-12-01T15:00+09:00",
   "end": "2026-12-03T11:59+09:00",
   "winner": "2026-12-03T16:00+09:00",
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://hellolive.tv/ko/detail/1644": {
+  "_t": 1796117180.1241915,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
   "public": false,
   "venue": null,
   "last": false
