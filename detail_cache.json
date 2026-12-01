@@ -1,0 +1,1899 @@
+{
+ "https://everlineshop.com/events/2929c869-87c8-4410-bf71-d8fac6e0af5e": {
+  "_t": 1795924592.3645458,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "대면"
+  ]
+ },
+ "https://everlineshop.com/events/b252d0dd-73a7-4f1f-b082-427ce25fe3c6": {
+  "_t": 1795924592.3625274,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "대면",
+   "영상통화"
+  ]
+ },
+ "https://everlineshop.com/events/8ce80762-f834-42d4-8d3c-ebb3ab58672b": {
+  "_t": 1795924592.3625274,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "대면",
+   "영상통화"
+  ]
+ },
+ "https://hellolive.tv/ko/detail/1634": {
+  "_t": 1795874490.5172005,
+  "event_date": "2026-11-28",
+  "seg_formats": [
+   "대면",
+   "영상통화"
+  ],
+  "gone": false,
+  "start": "2026-11-24T15:00+09:00",
+  "end": "2026-11-26T23:59+09:00",
+  "winner": "2026-11-27T15:00+09:00",
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998933&num2=00000&number=684&lock=N": {
+  "_t": 1796051004.208943,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://hellolive.tv/ko/detail/1626": {
+  "_t": 1796061767.1496367,
+  "event_date": "2026-12-19",
+  "gone": false,
+  "start": "2026-11-24T11:00+09:00",
+  "end": "2026-12-06T23:59+09:00",
+  "winner": "2026-12-07T18:00+09:00",
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998934&num2=00000&number=683&lock=N": {
+  "_t": 1796051004.2107031,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998937&num2=00000&number=680&lock=N": {
+  "_t": 1795963705.7200832,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998939&num2=00000&number=678&lock=N": {
+  "_t": 1795963705.7216654,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998935&num2=00000&number=682&lock=N": {
+  "_t": 1796051004.2107031,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://hellolive.tv/ko/detail/1625": {
+  "_t": 1795828023.0045416,
+  "event_date": "2026-12-04",
+  "seg_formats": [
+   "영상통화"
+  ],
+  "gone": false,
+  "start": "2026-11-23T15:00+09:00",
+  "end": "2026-11-25T23:59+09:00",
+  "winner": "2026-11-27T17:00+09:00",
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=261739&board_no=1": {
+  "_t": 1795963706.8976512,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=261392&board_no=1": {
+  "_t": 1796051004.2351391,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=261318&board_no=1": {
+  "_t": 1796007521.5494957,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1731&mari_mode=view@view": {
+  "_t": 1795828029.8137884,
+  "event_date": "2026-11-29",
+  "seg_formats": [
+   "대면"
+  ],
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999761&num2=00000&number=234&lock=N": {
+  "_t": 1795963707.138615,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996449&num2=00000": {
+  "_t": 1795963708.3154054,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996452&num2=00000": {
+  "_t": 1796051005.3738465,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996461&num2=00000": {
+  "_t": 1795963709.0685656,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996465&num2=00000": {
+  "_t": 1796051005.377876,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996468&num2=00000": {
+  "_t": 1796051005.502514,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996462&num2=00000": {
+  "_t": 1795963709.136048,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996469&num2=00000": {
+  "_t": 1796051006.2606642,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996470&num2=00000": {
+  "_t": 1796051006.2744827,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996471&num2=00000": {
+  "_t": 1796051006.3162057,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996473&num2=00000": {
+  "_t": 1795963709.7108688,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996474&num2=00000": {
+  "_t": 1795874500.2777267,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996476&num2=00000": {
+  "_t": 1796051006.3300042,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996483&num2=00000": {
+  "_t": 1795963709.934282,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996491&num2=00000": {
+  "_t": 1796051006.5593941,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996492&num2=00000": {
+  "_t": 1795963710.027746,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996494&num2=00000": {
+  "_t": 1796051006.5692213,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999764&num2=00000&number=231&lock=N": {
+  "_t": 1796051005.3479366,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999763&num2=00000&number=232&lock=N": {
+  "_t": 1796051004.2356107,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996511&num2=00000": {
+  "_t": 1796051006.6267982,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996529&num2=00000": {
+  "_t": 1796051006.8437645,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996538&num2=00000": {
+  "_t": 1796051006.8596282,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996503&num2=00000": {
+  "_t": 1795874501.1835027,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996519&num2=00000": {
+  "_t": 1796051006.6368284,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996521&num2=00000": {
+  "_t": 1795874501.7628126,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://dearmymuse.com/product/1203-11-영상통화-팬사인회-allhours올아워즈-미니-6집-unbound-버전-랜덤-출고/6631/category/65/display/1/": {
+  "_t": 1796051007.152714,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://hellolive.tv/ko/detail/1568": {
+  "_t": 1795874490.5192115,
+  "event_date": "2026-11-28",
+  "seg_formats": [
+   "대면",
+   "영상통화"
+  ],
+  "gone": false,
+  "start": "2026-11-23T12:00+09:00",
+  "end": "2026-11-26T23:59+09:00",
+  "winner": "2026-11-27T12:00+09:00",
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://dearmymuse.com/product/1205-대면-팬사인회-onewe원위-정규-3집-面-unknown-atlas-面-ver/6714/category/65/display/1/": {
+  "_t": 1796051006.9664688,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://dearmymuse.com/product/1205-단체-영상통화-팬사인회-onewe원위-정규-3집-面-unknown-atlas-面-ver/6715/category/65/display/1/": {
+  "_t": 1796051006.9546266,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://dearmymuse.com/product/1203-대면-팬사인회-allhours올아워즈-미니-6집-unbound-버전-랜덤-출고/6630/category/65/display/1/": {
+  "_t": 1796051007.1685655,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://dearmymuse.com/product/1129-11-영상통화-팬사인회-8turn에잇턴-싱글-3집-8x/6612/category/65/display/1/": {
+  "_t": 1795963710.874843,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://dearmymuse.com/product/1129-대면-팬사인회-8turn에잇턴-싱글-3집-8x/6611/category/65/display/1/": {
+  "_t": 1795963711.0163748,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1740&mari_mode=view@view": {
+  "_t": 1795874493.8795402,
+  "event_date": "2026-11-28",
+  "seg_formats": [
+   "대면"
+  ],
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1736&mari_mode=view@view": {
+  "_t": 1796007522.9231215,
+  "event_date": "2026-12-03",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1735&mari_mode=view@view": {
+  "_t": 1795970763.272857,
+  "event_date": "2026-12-03",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1730&mari_mode=view@view": {
+  "_t": 1795828030.1005101,
+  "event_date": "2026-11-29",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1733&mari_mode=view@view": {
+  "_t": 1795828029.528278,
+  "event_date": "2026-12-03",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1739&mari_mode=view@view": {
+  "_t": 1795874493.4348435,
+  "event_date": "2026-11-28",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://hellolive.tv/ko/detail/1630": {
+  "_t": 1795988776.2292254,
+  "event_date": "2026-12-04",
+  "seg_formats": [
+   "대면",
+   "영상통화"
+  ],
+  "gone": false,
+  "start": "2026-11-25T11:00+09:00",
+  "end": "2026-11-27T23:59+09:00",
+  "winner": "2026-11-28T15:00+09:00",
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996447&num2=00000": {
+  "_t": 1796044331.1094666,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11599/": {
+  "_t": 1796048781.289852,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11509/": {
+  "_t": 1795960974.92695,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11441/": {
+  "_t": 1796048781.2918737,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11532/": {
+  "_t": 1795866448.0169754,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11560/": {
+  "_t": 1796048781.2902865,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11510/": {
+  "_t": 1795960974.924937,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11385/": {
+  "_t": 1795960976.1833105,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11414/": {
+  "_t": 1795866449.1464138,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://store.frommyarti.com/bundle/31088": {
+  "_t": 1795960976.522956,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://store.frommyarti.com/bundle/31186": {
+  "_t": 1796048781.2926588,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://store.frommyarti.com/bundle/31024": {
+  "_t": 1796048781.2938907,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998931&num2=00000&number=685&lock=N": {
+  "_t": 1796051004.208943,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996446&num2=00000": {
+  "_t": 1796069147.8353622,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://whosfanstore.com/products/1213-%EB%8C%80%EB%A9%B4-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-%EC%9D%B4%EC%B0%BD%EC%84%AD-3rd-mini-album-lee-make-fragmenta-amoris": {
+  "_t": 1795940333.476541,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://whosfanstore.com/products/1130-%EB%8B%A8%EC%B2%B4-%EC%98%81%EC%83%81%ED%86%B5%ED%99%94-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-v01d%EB%B3%B4%EC%9D%B4%EB%93%9C-2nd-mini-album-youth-ver-quake-ver": {
+  "_t": 1795849634.5330966,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://whosfanstore.com/products/1130-1-1-%EC%98%81%EC%83%81%ED%86%B5%ED%99%94-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-v01d%EB%B3%B4%EC%9D%B4%EB%93%9C-2nd-mini-album-youth-ver-quake-ver": {
+  "_t": 1795849634.1733181,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://whosfanstore.com/products/1213-%EC%98%81%EC%83%81%ED%86%B5%ED%99%94-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-%EC%9D%B4%EC%B0%BD%EC%84%AD-3rd-mini-album-lee-make-fragmenta-amoris": {
+  "_t": 1795940333.7481515,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=262203&board_no=1": {
+  "_t": 1795940331.8606203,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996444&num2=00000": {
+  "_t": 1796080165.8169675,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998930&num2=00000&number=686&lock=N": {
+  "_t": 1796080165.8111827,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11602/": {
+  "_t": 1796080167.0660996,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11630/": {
+  "_t": 1796080166.953631,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/fan-sign-event-1206-dailydirection-데일리디렉션-the-1st-mini-album-which-way/1264/category/69/display/1/": {
+  "_t": 1795853922.72197,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/video-call-event-1206-dailydirection-데일리디렉션-the-1st-mini-album-which-w/1265/category/69/display/1/": {
+  "_t": 1795853922.335257,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://hellolive.tv/ko/detail/1633": {
+  "_t": 1796084823.6181097,
+  "event_date": "2026-12-02",
+  "seg_formats": [
+   "영상통화"
+  ],
+  "gone": false,
+  "start": "2026-11-26T15:00+09:00",
+  "end": "2026-11-28T23:59+09:00",
+  "winner": "2026-11-30T15:00+09:00",
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://dearmymuse.com/product/1220-13-스페셜-대면-이벤트-루시lucy-2027-seasons-greetings-our/6717/category/65/display/1/": {
+  "_t": 1796084823.6218927,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://dearmymuse.com/product/1227-11-영상통화-팬사인회-원어스oneus-2027-seasons-greetings-sunlit-pharmacy/6719/category/65/display/1/": {
+  "_t": 1796084823.6218927,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://dearmymuse.com/product/1227-대면-팬사인회-원어스oneus-2027-seasons-greetings-sunlit-pharmacy/6718/category/65/display/1/": {
+  "_t": 1796084823.6218927,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996448&num2=00000": {
+  "_t": 1796048781.2886164,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://hellolive.tv/ko/detail/1635": {
+  "_t": 1796061767.1496367,
+  "event_date": "2026-12-19",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": "2026-12-04T15:00+09:00",
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=262182&board_no=1": {
+  "_t": 1796061767.1557996,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://kr.ktown4u.com/eventinfo?eve_no=44635899&biz_no=967": {
+  "_t": 1795935913.4895022,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996443&num2=00000": {
+  "_t": 1796071861.8733985,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996442&num2=00000": {
+  "_t": 1796071861.083443,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1744&mari_mode=view@view": {
+  "_t": 1796071861.075849,
+  "event_date": "2026-12-17",
+  "seg_formats": [
+   "대면"
+  ],
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1743&mari_mode=view@view": {
+  "_t": 1795982017.336708,
+  "event_date": "2026-12-17",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=262184&board_no=1": {
+  "_t": 1796071861.036033,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996441&num2=00000": {
+  "_t": 1796080165.8149538,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://kr.ktown4u.com/eventinfo?eve_no=44636535&biz_no=967": {
+  "_t": 1796034084.77634,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11148&cate_no=48&display_group=1": {
+  "_t": 1795940331.858605,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11146&cate_no=48&display_group=1": {
+  "_t": 1795940331.8606203,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11147&cate_no=48&display_group=1": {
+  "_t": 1795940331.858605,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bmx7W1w%3D": {
+  "_t": 1795845382.6883585,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=261755&board_no=1": {
+  "_t": 1796080165.8131943,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://everlineshop.com/events/2bccb28a-63c5-4dd5-b311-6cbb6f2b5b70": {
+  "_t": 1795944375.0882854,
+  "gone": false,
+  "start": "2026-11-27T00:00+09:00",
+  "end": "2026-11-29T23:59+09:00",
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "대면",
+   "영상통화"
+  ]
+ },
+ "https://whosfanstore.com/products/videocallxnghanxoul-glowadventurepart2ver": {
+  "_t": 1795952951.130757,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996482&num2=00000": {
+  "_t": 1796044331.1094666,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998929&num2=00000&number=687&lock=N": {
+  "_t": 1796044331.0801783,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bWp3UQ%3D%3D": {
+  "_t": 1795870568.718194,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1760&mari_mode=view@view": {
+  "_t": 1796061769.9223855,
+  "event_date": "2026-12-08",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1761&mari_mode=view@view": {
+  "_t": 1796061768.9880044,
+  "event_date": "2026-12-08",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=a2x3UQ%3D%3D": {
+  "_t": 1795841911.0988064,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=aWh3UQ%3D%3D": {
+  "_t": 1795963711.7178574,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm90W1w%3D": {
+  "_t": 1795928615.0113099,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bmh8W1w%3D": {
+  "_t": 1795853922.287107,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=aWZ3UQ%3D%3D": {
+  "_t": 1795898824.0702634,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bmt%2FW1w%3D": {
+  "_t": 1795940333.1821177,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996440&num2=00000": {
+  "_t": 1796061769.9537807,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bmx6W1w%3D": {
+  "_t": 1795832460.774434,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bmt8W1w%3D": {
+  "_t": 1795836388.8362753,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bmp3UQ%3D%3D": {
+  "_t": 1795838095.0380864,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1749&mari_mode=view@view": {
+  "_t": 1796071861.0466125,
+  "event_date": "2026-12-26",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1748&mari_mode=view@view": {
+  "_t": 1796071861.0599291,
+  "event_date": "2026-12-26",
+  "seg_formats": [
+   "영상통화"
+  ],
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1746&mari_mode=view@view": {
+  "_t": 1796080165.8131943,
+  "event_date": "2026-12-04",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=aWV9": {
+  "_t": 1795849633.9986002,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/11-video-call-event-1218-artms아르테미스-hyper-ego/1269/category/69/display/1/": {
+  "_t": 1796034084.8685126,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/fan-signevent-1218-artms아르테미스-hyper-ego/1267/category/69/display/1/": {
+  "_t": 1796034085.0925272,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/relay-video-call-event-1218-artms아르테미스-hyper-ego/1268/category/69/display/1/": {
+  "_t": 1796034085.0539775,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1755&mari_mode=view@view": {
+  "_t": 1796080165.8149538,
+  "event_date": "2026-12-03",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=aGx3UQ%3D%3D": {
+  "_t": 1795857983.2897408,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bmh3UQ%3D%3D": {
+  "_t": 1795859516.07856,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm53UQ%3D%3D": {
+  "_t": 1795863079.3772602,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm55W1w%3D": {
+  "_t": 1795874504.0837739,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=a293UQ%3D%3D": {
+  "_t": 1795877304.539119,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm99W1w%3D": {
+  "_t": 1795880717.3448706,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bml7W1w%3D": {
+  "_t": 1795884469.790803,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bmp0W1w%3D": {
+  "_t": 1795887795.0803645,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm10W1w%3D": {
+  "_t": 1795891608.4711156,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=Zmh3UQ%3D%3D": {
+  "_t": 1795902224.6642137,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=Z2x3UQ%3D%3D": {
+  "_t": 1795905746.0431004,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=aGZ3UQ%3D%3D": {
+  "_t": 1795909272.9187229,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm93UQ%3D%3D": {
+  "_t": 1795914070.3596268,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996439&num2=00000": {
+  "_t": 1796051005.3698204,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=aWp3UQ%3D%3D": {
+  "_t": 1795918324.8794122,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm95W1w%3D": {
+  "_t": 1795924595.5644195,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11607/": {
+  "_t": 1796061771.0380456,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm11W1w%3D": {
+  "_t": 1795931895.351727,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11159&cate_no=48&display_group=1": {
+  "_t": 1796071858.5910137,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11157&cate_no=48&display_group=1": {
+  "_t": 1796071858.593027,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11158&cate_no=48&display_group=1": {
+  "_t": 1796071858.5902345,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11160&cate_no=48&display_group=1": {
+  "_t": 1796071858.5890017,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11155&cate_no=48&display_group=1": {
+  "_t": 1796071858.5890017,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11154&cate_no=48&display_group=1": {
+  "_t": 1796071858.5890017,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11152&cate_no=48&display_group=1": {
+  "_t": 1796071860.976612,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=Z293UQ%3D%3D": {
+  "_t": 1795935913.5231645,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=ZmV9": {
+  "_t": 1795944376.235938,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm5%2FW1w%3D": {
+  "_t": 1795945996.7884772,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm16W1w%3D": {
+  "_t": 1795949532.154707,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=Zmt3UQ%3D%3D": {
+  "_t": 1795952951.130757,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bml8W1w%3D": {
+  "_t": 1795956994.0743287,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://kr.ktown4u.com/eventinfo?eve_no=44553791&biz_no=967": {
+  "_t": 1796058044.391941,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11180&cate_no=48&display_group=1": {
+  "_t": 1796061767.1516466,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11181&cate_no=48&display_group=1": {
+  "_t": 1796061767.1516466,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://hellolive.tv/ko/detail/1639": {
+  "_t": 1796061767.1493247,
+  "event_date": "2026-12-18",
+  "seg_formats": [
+   "대면"
+  ],
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": "2026-12-03T15:00+09:00",
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1757&mari_mode=view@view": {
+  "_t": 1796061768.9789133,
+  "event_date": "2026-12-23",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1758&mari_mode=view@view": {
+  "_t": 1796061768.887132,
+  "event_date": "2026-12-23",
+  "seg_formats": [
+   "대면"
+  ],
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://dearmymuse.com/product/1210-대면-팬사인회-jung-dae-hyun정대현-미니-2집-puzzlove-squishy-badge-ver/6738/category/65/display/1/": {
+  "_t": 1796061770.123988,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://dearmymuse.com/product/1210-영상통화-팬사인회-jung-dae-hyun정대현-미니-2집-puzzlove-squishy-badge-ver/6736/category/65/display/1/": {
+  "_t": 1796061770.1976144,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://everlineshop.com/events/603a5030-45d3-4ac9-b560-cc4f0f7e1ceb": {
+  "_t": 1796065498.805824,
+  "gone": false,
+  "start": "2026-11-30T00:00+09:00",
+  "end": "2026-12-02T23:59+09:00",
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "대면",
+   "영상통화"
+  ]
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998926&num2=00000&number=690&lock=N": {
+  "_t": 1796065498.810127,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998927&num2=00000&number=689&lock=N": {
+  "_t": 1796065498.810127,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://everlineshop.com/events/8dacab4d-295d-4245-8200-2677714f6cfb": {
+  "_t": 1796065498.805824,
+  "gone": false,
+  "start": "2026-11-30T00:00+09:00",
+  "end": "2026-12-02T23:59+09:00",
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "대면",
+   "영상통화"
+  ]
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11194&cate_no=48&display_group=1": {
+  "_t": 1796065498.814164,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11191&cate_no=48&display_group=1": {
+  "_t": 1796065498.814164,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11183&cate_no=48&display_group=1": {
+  "_t": 1796065500.3725877,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11190&cate_no=48&display_group=1": {
+  "_t": 1796065499.8846107,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996438&num2=00000": {
+  "_t": 1796065500.3983128,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11185&cate_no=48&display_group=1": {
+  "_t": 1796065499.8866315,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11189&cate_no=48&display_group=1": {
+  "_t": 1796065500.3645406,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/11-video-call-event-1212-whib-휘브-the-2nd-mini-album-cherry-pie-random-/1273/category/69/display/1/": {
+  "_t": 1796065500.4865777,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/fan-sign-event-1212-whib-휘브-the-2nd-mini-album-cherry-pie-random-ver/1271/category/69/display/1/": {
+  "_t": 1796065501.0128438,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1753&mari_mode=view@view": {
+  "_t": 1796069147.833347,
+  "event_date": "2026-12-06",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1752&mari_mode=view@view": {
+  "_t": 1796069147.833347,
+  "event_date": "2026-12-06",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1751&mari_mode=view@view": {
+  "_t": 1796069147.833347,
+  "event_date": "2026-10-24",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://whosfanstore.com/products/1216-1-1-%EC%98%81%EC%83%81%ED%86%B5%ED%99%94-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-alpha-drive-one-2nd-mini-album-unbreakable-%E5%B0%91%E5%B9%B4beast-calendar-ver": {
+  "_t": 1796080166.8707159,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://whosfanstore.com/products/1216-%EB%8C%80%EB%A9%B4-%EC%82%AC%EC%9D%B8%ED%9A%8C-alpha-drive-one-2nd-mini-album-unbreakable-%E5%B0%91%E5%B9%B4beast-calendar-ver": {
+  "_t": 1796080166.8845434,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ }
+}
