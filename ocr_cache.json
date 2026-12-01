@@ -3001,7 +3001,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1758&mari_mode=view@view": {
-  "_t": 1796017257.1894388,
+  "_t": 1796106420.5201845,
   "images": 2,
   "formats": [],
   "last": false,
@@ -3009,7 +3009,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1757&mari_mode=view@view": {
-  "_t": 1796017257.1894388,
+  "_t": 1796106420.5201845,
   "images": 1,
   "formats": [],
   "last": false,
@@ -3209,6 +3209,89 @@
   "apply_start": "2026-11-30T18:00+09:00",
   "apply_end": "2026-12-02T17:59+09:00",
   "winner": "2026-12-02T19:59+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11187&cate_no=48&display_group=1": {
+  "_t": 1796106420.4769,
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11186&cate_no=48&display_group=1": {
+  "_t": 1796106420.478911,
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11759/": {
+  "_t": 1796106420.4844813,
+  "images": 2,
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/11-video-call-event-1210-flare-u-플레어-유-2nd-mini-album-lovehood-photobo/1275/category/69/display/1/": {
+  "_t": 1796106420.4945405,
+  "images": 3,
+  "apply_start": "2026-12-01T15:00+09:00",
+  "apply_end": "2026-12-03T23:59+09:00",
+  "winner": "2026-12-04T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/fan-sign-event-1210-flare-u-플레어-유-2nd-mini-album-lovehood-photobook-ve/1274/category/69/display/1/": {
+  "_t": 1796106420.5043445,
+  "images": 3,
+  "apply_start": "2026-12-01T15:00+09:00",
+  "apply_end": "2026-12-03T23:59+09:00",
+  "winner": "2026-12-04T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://withmuu.com/goods/event_sale.php?sno=1703&type=ing": {
+  "_t": 1796106420.5123909,
+  "images": 4,
+  "apply_start": "2026-12-01T15:00+09:00",
+  "apply_end": "2026-12-03T23:59+09:00",
+  "winner": "2026-12-07T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/4502485d-5a4c-4d02-99dc-c9e64000c120": {
+  "_t": 1796106420.5181727,
+  "images": 2,
+  "apply_start": "2026-12-01T15:00+09:00",
+  "apply_end": "2026-12-03T23:59+09:00",
+  "winner": "2026-12-04T17:00+09:00",
   "formats": [
    "대면",
    "영상통화"
