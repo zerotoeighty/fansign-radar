@@ -3326,5 +3326,33 @@
   "last": false,
   "public": false,
   "venue": null
+ },
+ "https://starlikemusic.com/product/fan-sign-event-1211-정대현jung-dae-hyun-the-2nd-mini-album-puzzlove-photo/1278/category/69/display/1/": {
+  "_t": 1796189963.7623537,
+  "images": 3,
+  "apply_start": "2026-12-02T14:00+09:00",
+  "apply_end": "2026-12-04T11:59+09:00",
+  "winner": "2026-12-04T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/video-call-event-1211-정대현jung-dae-hyun-the-2nd-mini-album-puzzlove-pho/1276/category/69/display/1/": {
+  "_t": 1796189963.7742739,
+  "images": 3,
+  "apply_start": "2026-12-02T14:00+09:00",
+  "apply_end": "2026-12-04T11:59+09:00",
+  "winner": "2026-12-04T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
  }
 }
