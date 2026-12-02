@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-03T07:25+09:00",
- "took_seconds": 112.9,
+ "checked_at": "2026-12-03T07:48+09:00",
+ "took_seconds": 64.2,
  "events": [
   {
    "id": "c4531cd64753",
@@ -2985,7 +2985,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.3,
+   "seconds": 0.6,
    "status": "ok",
    "found": 12,
    "fansign": 6,
@@ -2995,7 +2995,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.3,
+   "seconds": 1.1,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -3005,7 +3005,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.8,
+   "seconds": 1.3,
    "status": "empty",
    "found": 2,
    "fansign": 0,
@@ -3015,17 +3015,19 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 30.1,
-   "status": "ok",
-   "found": 32,
-   "fansign": 10,
+   "seconds": 40.7,
+   "status": "parse_error",
+   "found": 0,
+   "fansign": 0,
    "empty_ok": false,
-   "count": 6
+   "carried": 6,
+   "count": 6,
+   "message": "목록 구조를 못 찾았어요 (사이트가 바뀌었을 수 있어요)"
   },
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 1.3,
+   "seconds": 1.5,
    "status": "ok",
    "found": 10,
    "fansign": 8,
@@ -3035,7 +3037,7 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 21.9,
+   "seconds": 35.4,
    "status": "ok",
    "found": 57,
    "fansign": 46,
@@ -3045,7 +3047,7 @@
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 0.5,
+   "seconds": 0.4,
    "status": "ok",
    "found": 16,
    "fansign": 6,
@@ -3055,7 +3057,7 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.1,
+   "seconds": 1.0,
    "status": "ok",
    "found": 6,
    "fansign": 4,
@@ -3065,7 +3067,7 @@
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.4,
+   "seconds": 1.2,
    "status": "ok",
    "found": 15,
    "fansign": 6,
@@ -3075,7 +3077,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.4,
+   "seconds": 1.2,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -3085,16 +3087,17 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 64.9,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='www.kpop2gether.com', port=443): Max retries exceeded with url: /board/board.html?code=912enter_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='w",
-   "count": 0,
-   "carried": 2
+   "seconds": 1.0,
+   "status": "ok",
+   "found": 11,
+   "fansign": 7,
+   "empty_ok": false,
+   "count": 2
   },
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.6,
+   "seconds": 1.3,
    "status": "ok",
    "found": 58,
    "fansign": 25,
@@ -3104,7 +3107,7 @@
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.6,
+   "seconds": 1.4,
    "status": "ok",
    "found": 20,
    "fansign": 9,
@@ -3114,7 +3117,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 1.3,
+   "seconds": 0.5,
    "status": "ok",
    "found": 19,
    "fansign": 1,
@@ -3124,7 +3127,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 1.6,
+   "seconds": 1.7,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -3134,7 +3137,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 1.4,
+   "seconds": 1.2,
    "status": "ok",
    "found": 8,
    "fansign": 6,
@@ -3144,7 +3147,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 30.8,
+   "seconds": 47.2,
    "status": "empty",
    "found": 35,
    "fansign": 20,
@@ -3154,7 +3157,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 11.3,
+   "seconds": 3.0,
    "status": "empty",
    "found": 308,
    "fansign": 0,
@@ -3164,7 +3167,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 1.3,
+   "seconds": 2.6,
    "status": "ok",
    "found": 14,
    "fansign": 9,
@@ -3174,10 +3177,10 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 5.1,
+   "seconds": 17.1,
    "status": "ok",
-   "found": 4,
-   "fansign": 4,
+   "found": 11,
+   "fansign": 11,
    "empty_ok": true,
    "count": 1
   }
