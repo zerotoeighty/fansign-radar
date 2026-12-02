@@ -663,17 +663,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=262182&board_no=1": {
-  "_t": 1796149587.0290868,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://kr.ktown4u.com/eventinfo?eve_no=44635899&biz_no=967": {
-  "_t": 1795935913.4895022,
+  "_t": 1796196382.2654083,
   "gone": false,
   "start": null,
   "end": null,
@@ -842,7 +832,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1760&mari_mode=view@view": {
-  "_t": 1796149588.6820679,
+  "_t": 1796196382.4854894,
   "event_date": "2026-12-08",
   "gone": false,
   "start": null,
@@ -853,7 +843,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1761&mari_mode=view@view": {
-  "_t": 1796149588.6604333,
+  "_t": 1796196382.459114,
   "event_date": "2026-12-08",
   "gone": false,
   "start": null,
@@ -981,7 +971,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11607/": {
-  "_t": 1796149589.836613,
+  "_t": 1796196383.786302,
   "gone": false,
   "start": null,
   "end": null,
@@ -1060,16 +1050,6 @@
   "venue": null,
   "last": false
  },
- "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=Z293UQ%3D%3D": {
-  "_t": 1795935913.5231645,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=ZmV9": {
   "_t": 1795944376.235938,
   "gone": false,
@@ -1121,7 +1101,7 @@
   "last": false
  },
  "https://kr.ktown4u.com/eventinfo?eve_no=44553791&biz_no=967": {
-  "_t": 1796149588.7335396,
+  "_t": 1796196383.3314507,
   "gone": false,
   "start": null,
   "end": null,
@@ -1131,7 +1111,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11180&cate_no=48&display_group=1": {
-  "_t": 1796149587.0290868,
+  "_t": 1796196381.0532749,
   "gone": false,
   "start": null,
   "end": null,
@@ -1141,7 +1121,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11181&cate_no=48&display_group=1": {
-  "_t": 1796149587.0270698,
+  "_t": 1796196381.0512593,
   "gone": false,
   "start": null,
   "end": null,
@@ -1165,7 +1145,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1757&mari_mode=view@view": {
-  "_t": 1796149588.3838713,
+  "_t": 1796196382.3761594,
   "event_date": "2026-12-23",
   "gone": false,
   "start": null,
@@ -1176,7 +1156,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1758&mari_mode=view@view": {
-  "_t": 1796149587.7817326,
+  "_t": 1796196382.3561685,
   "event_date": "2026-12-23",
   "seg_formats": [
    "대면"
@@ -1190,7 +1170,7 @@
   "last": false
  },
  "https://dearmymuse.com/product/1210-대면-팬사인회-jung-dae-hyun정대현-미니-2집-puzzlove-squishy-badge-ver/6738/category/65/display/1/": {
-  "_t": 1796149588.692127,
+  "_t": 1796196382.5108473,
   "gone": false,
   "start": null,
   "end": null,
@@ -1200,7 +1180,7 @@
   "last": false
  },
  "https://dearmymuse.com/product/1210-영상통화-팬사인회-jung-dae-hyun정대현-미니-2집-puzzlove-squishy-badge-ver/6736/category/65/display/1/": {
-  "_t": 1796149588.7237172,
+  "_t": 1796196382.6877887,
   "gone": false,
   "start": null,
   "end": null,
@@ -1401,7 +1381,7 @@
   "last": false
  },
  "https://everlineshop.com/events/4502485d-5a4c-4d02-99dc-c9e64000c120": {
-  "_t": 1796149587.0230358,
+  "_t": 1796196381.0472307,
   "gone": false,
   "start": "2026-12-01T00:00+09:00",
   "end": "2026-12-03T23:59+09:00",
@@ -1415,7 +1395,7 @@
   ]
  },
  "https://jumpupent.com/product/detail.html?product_no=11186&cate_no=48&display_group=1": {
-  "_t": 1796149587.0270698,
+  "_t": 1796196381.0512593,
   "gone": false,
   "start": null,
   "end": null,
@@ -1425,7 +1405,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11187&cate_no=48&display_group=1": {
-  "_t": 1796149587.0270698,
+  "_t": 1796196381.0512593,
   "gone": false,
   "start": null,
   "end": null,
@@ -1435,7 +1415,7 @@
   "last": false
  },
  "https://starlikemusic.com/product/11-video-call-event-1210-flare-u-플레어-유-2nd-mini-album-lovehood-photobo/1275/category/69/display/1/": {
-  "_t": 1796149589.1773584,
+  "_t": 1796196383.3395035,
   "gone": false,
   "start": null,
   "end": null,
@@ -1445,7 +1425,7 @@
   "last": false
  },
  "https://starlikemusic.com/product/fan-sign-event-1210-flare-u-플레어-유-2nd-mini-album-lovehood-photobook-ve/1274/category/69/display/1/": {
-  "_t": 1796149589.376912,
+  "_t": 1796196383.4326797,
   "gone": false,
   "start": null,
   "end": null,
@@ -1455,7 +1435,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11759/": {
-  "_t": 1796149589.7159367,
+  "_t": 1796196383.5658329,
   "gone": false,
   "start": null,
   "end": null,
@@ -1580,6 +1560,16 @@
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11610/": {
   "_t": 1796191582.4299326,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=262844&board_no=1": {
+  "_t": 1796196381.055551,
   "gone": false,
   "start": null,
   "end": null,
