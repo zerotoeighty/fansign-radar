@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-02T19:25+09:00",
- "took_seconds": 831.2,
+ "checked_at": "2026-12-02T20:14+09:00",
+ "took_seconds": 49.9,
  "events": [
   {
    "id": "216175632e16",
@@ -94,10 +94,10 @@
    "winner": "2026-11-27T19:00+09:00",
    "posted": null,
    "winner_posted": false,
+   "schedule_src": "image",
    "status": "closed",
    "artist_raw": "EXO-KASE",
-   "first_seen": "2026-11-25T19:09+09:00",
-   "schedule_src": "image"
+   "first_seen": "2026-11-25T19:09+09:00"
   },
   {
    "id": "c4531cd64753",
@@ -364,6 +364,32 @@
    "first_seen": "base@2026-11-25T06:07+09:00"
   },
   {
+   "id": "ccf44703bb58",
+   "store": "점프업이엔티",
+   "artist": "KEYVITUP (키빗업)",
+   "title": "KEYVITUP(키빗업) 2ND EP [NA-GARI] MEET& CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2123302754466550184",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-05",
+   "apply_start": null,
+   "apply_end": "2026-11-19T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2123302754466550184",
+   "status": "closed",
+   "artist_raw": "KEYVITUP(키빗업)",
+   "first_seen": "base@2026-11-25T06:20+09:00"
+  },
+  {
    "id": "915ba7469317",
    "store": "애플뮤직",
    "artist": "hrtz.wav (하츠웨이브)",
@@ -413,6 +439,32 @@
    "status": "closed",
    "artist_raw": "iii(아이아이아이)",
    "first_seen": "2026-11-25T17:45+09:00"
+  },
+  {
+   "id": "9a2a691c4147",
+   "store": "점프업이엔티",
+   "artist": "USPEER (유스피어)",
+   "title": "USPEER (유스피어) - 1st MINI ALBUM [BITE DISTRICT] MEET&CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2124744757226479705",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-05",
+   "apply_start": null,
+   "apply_end": "2026-11-25T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2124744757226479705",
+   "status": "closed",
+   "artist_raw": "USPEER (유스피어)",
+   "first_seen": "base@2026-11-26T00:00+09:00"
   },
   {
    "id": "02630bed5be7",
@@ -3452,7 +3504,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.0,
+   "seconds": 1.2,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -3472,7 +3524,7 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 32.9,
+   "seconds": 29.9,
    "status": "ok",
    "found": 33,
    "fansign": 11,
@@ -3482,7 +3534,7 @@
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 1.2,
+   "seconds": 1.1,
    "status": "ok",
    "found": 10,
    "fansign": 8,
@@ -3492,7 +3544,7 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 22.2,
+   "seconds": 22.1,
    "status": "ok",
    "found": 58,
    "fansign": 46,
@@ -3502,7 +3554,7 @@
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 0.5,
+   "seconds": 0.9,
    "status": "ok",
    "found": 22,
    "fansign": 12,
@@ -3512,17 +3564,17 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.3,
+   "seconds": 1.1,
    "status": "ok",
    "found": 13,
    "fansign": 9,
    "empty_ok": false,
-   "count": 16
+   "count": 18
   },
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.2,
+   "seconds": 1.0,
    "status": "ok",
    "found": 15,
    "fansign": 6,
@@ -3542,7 +3594,7 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 1.1,
+   "seconds": 0.9,
    "status": "ok",
    "found": 11,
    "fansign": 7,
@@ -3552,7 +3604,7 @@
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.3,
+   "seconds": 1.6,
    "status": "ok",
    "found": 58,
    "fansign": 25,
@@ -3562,7 +3614,7 @@
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.4,
+   "seconds": 1.6,
    "status": "ok",
    "found": 20,
    "fansign": 9,
@@ -3572,7 +3624,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 0.9,
+   "seconds": 0.6,
    "status": "ok",
    "found": 19,
    "fansign": 1,
@@ -3582,7 +3634,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 1.3,
+   "seconds": 1.9,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -3592,7 +3644,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 1.3,
+   "seconds": 1.5,
    "status": "ok",
    "found": 8,
    "fansign": 6,
@@ -3602,7 +3654,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 27.8,
+   "seconds": 29.0,
    "status": "empty",
    "found": 36,
    "fansign": 20,
@@ -3612,7 +3664,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 6.5,
+   "seconds": 3.7,
    "status": "empty",
    "found": 308,
    "fansign": 0,
@@ -3622,7 +3674,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 1.3,
+   "seconds": 3.1,
    "status": "ok",
    "found": 14,
    "fansign": 9,
@@ -3632,7 +3684,7 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 17.0,
+   "seconds": 10.9,
    "status": "ok",
    "found": 11,
    "fansign": 11,
