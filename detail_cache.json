@@ -990,16 +990,6 @@
   "venue": null,
   "last": false
  },
- "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm11W1w%3D": {
-  "_t": 1795931895.351727,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://jumpupent.com/product/detail.html?product_no=11159&cate_no=48&display_group=1": {
   "_t": 1796117180.1530533,
   "gone": false,
@@ -1536,6 +1526,60 @@
  },
  "https://starlikemusic.com/product/fan-sign-event-1211-정대현jung-dae-hyun-the-2nd-mini-album-puzzlove-photo/1278/category/69/display/1/": {
   "_t": 1796189182.2432158,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://everlineshop.com/events/53b23936-8257-4960-979a-3392baf462e5": {
+  "_t": 1796191582.423875,
+  "gone": false,
+  "start": "2026-12-02T00:00+09:00",
+  "end": "2026-12-04T23:59+09:00",
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "대면",
+   "영상통화"
+  ]
+ },
+ "https://starlikemusic.com/product/fan-sign-event-1209-앰퍼샌드원-ampersone-1st-album-pathfinder-episode-ver-r/1281/category/69/display/1/": {
+  "_t": 1796191582.42792,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/11-video-call-event-1209-앰퍼샌드원-ampersone-1st-album-pathfinder-episode-/1279/category/69/display/1/": {
+  "_t": 1796191582.42792,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11787/": {
+  "_t": 1796191582.4299326,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11610/": {
+  "_t": 1796191582.4299326,
   "gone": false,
   "start": null,
   "end": null,

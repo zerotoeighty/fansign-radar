@@ -1553,7 +1553,7 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1694&type=ing": {
-  "_t": 1795586442.2558458,
+  "_t": 1796192464.322727,
   "images": 4,
   "apply_start": "2026-11-25T15:00+09:00",
   "apply_end": "2026-11-27T23:59+09:00",
@@ -1567,7 +1567,7 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1695&type=ing": {
-  "_t": 1795586442.2558458,
+  "_t": 1796192464.368195,
   "images": 4,
   "apply_start": "2026-11-25T15:00+09:00",
   "apply_end": "2026-11-29T23:59+09:00",
@@ -3347,6 +3347,76 @@
   "apply_start": "2026-12-02T14:00+09:00",
   "apply_end": "2026-12-04T11:59+09:00",
   "winner": "2026-12-04T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/fan-sign-event-1209-앰퍼샌드원-ampersone-1st-album-pathfinder-episode-ver-r/1281/category/69/display/1/": {
+  "_t": 1796192464.3365383,
+  "images": 3,
+  "apply_start": "2026-12-02T15:00+09:00",
+  "apply_end": "2026-12-04T23:59+09:00",
+  "winner": "2026-12-05T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/11-video-call-event-1209-앰퍼샌드원-ampersone-1st-album-pathfinder-episode-/1279/category/69/display/1/": {
+  "_t": 1796192464.3503537,
+  "images": 3,
+  "apply_start": "2026-12-02T15:00+09:00",
+  "apply_end": "2026-12-04T23:59+09:00",
+  "winner": "2026-12-05T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/53b23936-8257-4960-979a-3392baf462e5": {
+  "_t": 1796192464.3604083,
+  "images": 2,
+  "apply_start": "2026-12-02T15:00+09:00",
+  "apply_end": "2026-12-04T23:59+09:00",
+  "winner": "2026-12-07T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11610/": {
+  "_t": 1796192464.3762343,
+  "images": 2,
+  "apply_start": "2026-12-02T15:00+09:00",
+  "apply_end": "2026-12-04T23:59+09:00",
+  "winner": "2026-12-07T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11787/": {
+  "_t": 1796192464.3820095,
+  "images": 2,
+  "apply_start": "2026-12-02T15:00+09:00",
+  "apply_end": "2026-12-04T23:59+09:00",
+  "winner": "2026-12-07T17:00+09:00",
   "formats": [
    "대면",
    "영상통화"
