@@ -2056,8 +2056,8 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996448&num2=00000": {
-  "_t": 1795684613.0406847,
-  "images": 4,
+  "_t": 1796290901.2752013,
+  "images": 1,
   "apply_start": "2026-11-26T18:00+09:00",
   "apply_end": "2026-11-28T23:59+09:00",
   "winner": "2026-11-29T11:00+09:00",
@@ -2083,7 +2083,7 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996443&num2=00000": {
-  "_t": 1796200853.4903133,
+  "_t": 1796290901.2671683,
   "images": 1,
   "formats": [
    "영상통화"
@@ -3118,7 +3118,7 @@
   "venue": null
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998927&num2=00000&number=689&lock=N": {
-  "_t": 1796200853.4903133,
+  "_t": 1796290901.2752013,
   "images": 4,
   "formats": [
    "영상통화"
@@ -3677,6 +3677,19 @@
   "winner": "2026-12-08T15:00+09:00",
   "formats": [
    "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://dearmymuse.com/product/1213-영상통화-팬사인회-윤서빈-yoon-seobin-special-event/6750/category/65/display/1/": {
+  "_t": 1796290901.2890177,
+  "images": 4,
+  "apply_start": "2026-12-04T20:00+09:00",
+  "apply_end": "2026-12-09T23:59+09:00",
+  "winner": "2026-12-10T15:00+09:00",
+  "formats": [
    "영상통화"
   ],
   "last": false,
