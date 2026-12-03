@@ -3452,5 +3452,16 @@
   "last": false,
   "public": false,
   "venue": null
+ },
+ "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999759&num2=00000&number=236&lock=N": {
+  "_t": 1796265536.524975,
+  "images": 1,
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
  }
 }

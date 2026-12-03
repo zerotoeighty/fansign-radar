@@ -1226,5 +1226,15 @@
   "public": false,
   "venue": null,
   "last": false
+ },
+ "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999759&num2=00000&number=236&lock=N": {
+  "_t": 1796264782.1577313,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
  }
 }
