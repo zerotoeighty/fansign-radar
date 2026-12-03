@@ -20,9 +20,8 @@
   "alerted": false
  },
  "메이크스타": {
-  "fails": 1,
-  "alerted": false,
-  "last": "ConnectionError: HTTPSConnectionPool(host='new-commerce-api.makestar.com', port=443): Max retries exceeded with url: /v2/commerce/product_event/events/?saleStatus=ON_SALE&size=100 (Caused by NameResol"
+  "fails": 0,
+  "alerted": false
  },
  "점프업이엔티": {
   "fails": 0,
