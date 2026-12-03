@@ -64,9 +64,8 @@
   "alerted": false
  },
  "알라딘": {
-  "fails": 1,
-  "alerted": false,
-  "last": "ReadTimeout: HTTPSConnectionPool(host='www.aladin.co.kr', port=443): Read timed out. (read timeout=20)"
+  "fails": 0,
+  "alerted": false
  },
  "에버라인": {
   "fails": 0,
