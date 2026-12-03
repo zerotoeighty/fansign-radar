@@ -50,16 +50,6 @@
   "venue": null,
   "last": false
  },
- "https://sound-wave.co.kr/board/free/read.html?no=261318&board_no=1": {
-  "_t": 1796007521.5494957,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996452&num2=00000": {
   "_t": 1796232388.6351528,
   "gone": false,
@@ -242,17 +232,6 @@
  },
  "https://dearmymuse.com/product/1203-대면-팬사인회-allhours올아워즈-미니-6집-unbound-버전-랜덤-출고/6630/category/65/display/1/": {
   "_t": 1796232389.875943,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1736&mari_mode=view@view": {
-  "_t": 1796007522.9231215,
-  "event_date": "2026-12-03",
   "gone": false,
   "start": null,
   "end": null,
@@ -1229,6 +1208,16 @@
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999759&num2=00000&number=236&lock=N": {
   "_t": 1796264782.1577313,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996434&num2=00000": {
+  "_t": 1796268379.0938053,
   "gone": false,
   "start": null,
   "end": null,

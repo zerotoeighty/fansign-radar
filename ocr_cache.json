@@ -1841,8 +1841,8 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996446&num2=00000": {
-  "_t": 1795660485.1791203,
-  "images": 3,
+  "_t": 1796269076.2524097,
+  "images": 1,
   "apply_start": "2026-11-26T11:00+09:00",
   "apply_end": "2026-11-30T23:59+09:00",
   "winner": "2026-12-01T14:00+09:00",
@@ -3460,6 +3460,16 @@
    "대면",
    "영상통화"
   ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996434&num2=00000": {
+  "_t": 1796269076.2544196,
+  "images": 1,
+  "apply_start": "2026-12-04T10:30+09:00",
+  "apply_end": "2026-12-06T22:00+09:00",
+  "formats": [],
   "last": false,
   "public": false,
   "venue": null
