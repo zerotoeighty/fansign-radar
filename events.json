@@ -1,54 +1,7 @@
 {
- "checked_at": "2026-12-03T23:25+09:00",
- "took_seconds": 40.4,
+ "checked_at": "2026-12-04T00:24+09:00",
+ "took_seconds": 594.5,
  "events": [
-  {
-   "id": "0d0685c3ccf0",
-   "store": "뮤직아트",
-   "artist": "EXO-KASE (엑소 카이세훈)",
-   "title": "[온라인몰] 1203 EXO-KASE 미니 1집 'Waking Up The City' 발매기념 VIDEO CALL EVENT",
-   "url": "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998931&num2=00000&number=685&lock=N",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-03",
-   "apply_start": "2026-11-25T18:00+09:00",
-   "apply_end": "2026-11-27T17:59+09:00",
-   "winner": "2026-11-27T19:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "image",
-   "status": "closed",
-   "artist_raw": "EXO-KASE",
-   "first_seen": "2026-11-25T19:09+09:00"
-  },
-  {
-   "id": "8633b59022cc",
-   "store": "뮤직플랜트",
-   "artist": "MW:MEU (뮤)",
-   "title": "[12/3 ONLINE] MW:MEU (뮤) - 미니 1집 [With U] 발매기념 영상통화 이벤트 당첨자 발표",
-   "url": "https://m.musicplant.co.kr/board/?db=gallery_1&no=1755&mari_mode=view@view",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-03",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": null,
-   "winner_posted": true,
-   "status": "closed",
-   "artist_raw": "MW:MEU (뮤)",
-   "first_seen": "base@2026-11-28T17:18+09:00"
-  },
   {
    "id": "9f944e89369d",
    "store": "애플뮤직",
@@ -766,12 +719,13 @@
    "first_seen": "2026-12-01T17:25+09:00"
   },
   {
-   "id": "034aec9a69ca",
+   "id": "e63e32aa70c2",
    "store": "점프업이엔티",
    "artist": "idntt (아이덴티티)",
-   "title": "[12/6 1:1 영상통화 EVENT] idntt (아이덴티티) - [itsnotover] (Objekt Music Album ver.)",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11187&cate_no=48&display_group=1",
+   "title": "idntt <itsnotover> MEET&CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2127649138749915345",
    "formats": [
+    "대면",
     "영상통화"
    ],
    "overseas": false,
@@ -786,34 +740,9 @@
    "winner_posted": false,
    "schedule_src": "x",
    "schedule_url": "https://x.com/JumpUp_ent/status/2127649138749915345",
-   "status": "open",
-   "artist_raw": "idntt (아이덴티티)",
-   "first_seen": "2026-12-01T15:12+09:00"
-  },
-  {
-   "id": "ad36ccad969c",
-   "store": "점프업이엔티",
-   "artist": "idntt (아이덴티티)",
-   "title": "[12/6 대면 EVENT] idntt (아이덴티티) - [itsnotover] (Objekt Music Album ver.)",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11186&cate_no=48&display_group=1",
-   "formats": [
-    "대면"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-06",
-   "apply_start": null,
-   "apply_end": "2026-12-03T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2127649138749915345",
-   "status": "open",
-   "artist_raw": "idntt (아이덴티티)",
-   "first_seen": "2026-12-01T15:12+09:00"
+   "status": "closed",
+   "artist_raw": "idntt",
+   "first_seen": "base@2026-12-04T00:24+09:00"
   },
   {
    "id": "3d56972af430",
@@ -837,7 +766,7 @@
    "winner_posted": false,
    "schedule_src": "x",
    "schedule_url": "https://x.com/1stmusicx/status/2127643859811451071",
-   "status": "open",
+   "status": "closed",
    "artist_raw": "WOOAH(우아)",
    "first_seen": "2026-12-01T15:12+09:00"
   },
@@ -1843,7 +1772,7 @@
    "posted": null,
    "winner_posted": false,
    "schedule_src": "image",
-   "status": "open",
+   "status": "closed",
    "artist_raw": "JAY B",
    "first_seen": "2026-12-01T15:12+09:00"
   },
@@ -2113,11 +2042,11 @@
    "first_seen": "2026-11-26T20:00+09:00"
   },
   {
-   "id": "fbf4af8ff650",
-   "store": "에버라인",
-   "artist": "ARTMS (아르테미스)",
-   "title": "[261219] 아르테미스 (ARTMS) [Hyper-Ego] 사인회 이벤트",
-   "url": "https://everlineshop.com/events/4502485d-5a4c-4d02-99dc-c9e64000c120",
+   "id": "25258ebfce3a",
+   "store": "점프업이엔티",
+   "artist": "ChRocktikal (크록티칼)",
+   "title": "ChRocktikal (크록티칼) 1st Mini Album [Bloom & Gloom] MEET&CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2128398846271123508",
    "formats": [
     "대면",
     "영상통화"
@@ -2127,29 +2056,6 @@
    "last_fansign": false,
    "venue": null,
    "event_date": "2026-12-19",
-   "apply_start": "2026-12-01T00:00+09:00",
-   "apply_end": "2026-12-03T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "open",
-   "artist_raw": "아르테미스 (ARTMS)",
-   "first_seen": "2026-12-01T15:12+09:00"
-  },
-  {
-   "id": "9f16408af116",
-   "store": "점프업이엔티",
-   "artist": "ChRocktikal (크록티칼)",
-   "title": "[12/19 단체 영상통화 EVENT] ChRocktikal (크록티칼) - 미니1집 [Bloom & Gloom] (Bloom ver)",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11185&cate_no=48&display_group=1",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-19",
    "apply_start": null,
    "apply_end": "2026-12-03T23:59+09:00",
    "winner": null,
@@ -2157,57 +2063,9 @@
    "winner_posted": false,
    "schedule_src": "x",
    "schedule_url": "https://x.com/JumpUp_ent/status/2128398846271123508",
-   "status": "open",
+   "status": "closed",
    "artist_raw": "ChRocktikal (크록티칼)",
-   "first_seen": "2026-11-30T15:13+09:00"
-  },
-  {
-   "id": "a601a63ea834",
-   "store": "점프업이엔티",
-   "artist": "ChRocktikal (크록티칼)",
-   "title": "[12/19 대면 EVENT] ChRocktikal (크록티칼) - 미니1집 [Bloom & Gloom] (Bloom ver)",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11183&cate_no=48&display_group=1",
-   "formats": [
-    "대면"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-19",
-   "apply_start": null,
-   "apply_end": "2026-12-03T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2128398846271123508",
-   "status": "open",
-   "artist_raw": "ChRocktikal (크록티칼)",
-   "first_seen": "2026-11-30T15:13+09:00"
-  },
-  {
-   "id": "9943fd276437",
-   "store": "메이크스타",
-   "artist": "SUNGHANBIN (성한빈)",
-   "title": "SUNGHANBIN (성한빈) 1st EP [DEAD:ALIVE] HI-TOUCH EVENT IN TOKYO",
-   "url": "https://www.makestar.com/product/22225",
-   "formats": [
-    "대면"
-   ],
-   "overseas": true,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-19",
-   "apply_start": "2026-12-02T15:00+09:00",
-   "apply_end": "2026-12-03T23:59+09:00",
-   "winner": "2026-12-04T15:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "status": "open",
-   "artist_raw": "Sung Han Bin (성한빈)",
-   "first_seen": "2026-12-02T15:05+09:00"
+   "first_seen": "base@2026-12-04T00:24+09:00"
   },
   {
    "id": "484fee687296",
@@ -2403,29 +2261,6 @@
    "status": "closed",
    "artist_raw": "비원에이포 (B1A4)",
    "first_seen": "2026-11-26T11:22+09:00"
-  },
-  {
-   "id": "3f9b1312b420",
-   "store": "메이크스타",
-   "artist": "WENDY (웬디)",
-   "title": "WENDY The 4th Mini Album [Gleam Hour] MEET&CALL EVENT",
-   "url": "https://www.makestar.com/product/22766",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-20",
-   "apply_start": "2026-12-01T12:00+09:00",
-   "apply_end": "2026-12-03T23:59+09:00",
-   "winner": "2026-12-04T14:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "status": "open",
-   "artist_raw": "WENDY (웬디)",
-   "first_seen": "2026-12-01T12:25+09:00"
   },
   {
    "id": "360fb8332d35",
@@ -2691,6 +2526,29 @@
    "status": "open",
    "artist_raw": "KEYVITUP(키빗업)",
    "first_seen": "2026-12-03T16:25+09:00"
+  },
+  {
+   "id": "8e20521347b1",
+   "store": "뮤직플랜트",
+   "artist": "OH MY GIRL (오마이걸)",
+   "title": "[12/26 ONLINE] 오마이걸(OH MY GIRL) - 2027 SEASON'S GREETINGS [OH MY GIRL’s NIGHT] 발매기념S 팬사인회 이벤트",
+   "url": "https://m.musicplant.co.kr/board/?db=gallery_1&no=1749&mari_mode=view@view",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-26",
+   "apply_start": null,
+   "apply_end": null,
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "status": "unknown",
+   "artist_raw": "오마이걸(OH MY GIRL)",
+   "first_seen": "2026-11-28T14:55+09:00"
   },
   {
    "id": "4ca7ba07f09a",
@@ -3375,17 +3233,17 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.4,
+   "seconds": 0.9,
    "status": "ok",
    "found": 12,
-   "fansign": 8,
+   "fansign": 7,
    "empty_ok": false,
-   "count": 4
+   "count": 3
   },
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.3,
+   "seconds": 1.6,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -3405,57 +3263,57 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 35.4,
+   "seconds": 34.2,
    "status": "ok",
-   "found": 32,
-   "fansign": 10,
+   "found": 30,
+   "fansign": 9,
    "empty_ok": false,
    "count": 6
   },
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 1.9,
+   "seconds": 1.8,
    "status": "ok",
    "found": 10,
    "fansign": 8,
    "empty_ok": false,
-   "count": 7
+   "count": 6
   },
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 27.6,
+   "seconds": 26.0,
    "status": "ok",
-   "found": 59,
-   "fansign": 47,
+   "found": 55,
+   "fansign": 44,
    "empty_ok": false,
    "count": 29
   },
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 0.6,
+   "seconds": 0.5,
    "status": "ok",
-   "found": 19,
-   "fansign": 9,
+   "found": 16,
+   "fansign": 7,
    "empty_ok": false,
-   "count": 9
+   "count": 7
   },
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.2,
+   "seconds": 1.3,
    "status": "ok",
-   "found": 12,
-   "fansign": 9,
+   "found": 7,
+   "fansign": 5,
    "empty_ok": false,
-   "count": 13
+   "count": 11
   },
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.4,
+   "seconds": 1.6,
    "status": "ok",
    "found": 15,
    "fansign": 9,
@@ -3485,7 +3343,7 @@
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.6,
+   "seconds": 1.3,
    "status": "ok",
    "found": 58,
    "fansign": 24,
@@ -3505,7 +3363,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 0.6,
+   "seconds": 1.1,
    "status": "ok",
    "found": 19,
    "fansign": 1,
@@ -3515,7 +3373,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 3.6,
+   "seconds": 1.4,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -3525,7 +3383,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 1.6,
+   "seconds": 3.1,
    "status": "ok",
    "found": 8,
    "fansign": 5,
@@ -3535,7 +3393,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 28.1,
+   "seconds": 29.1,
    "status": "empty",
    "found": 35,
    "fansign": 20,
@@ -3545,7 +3403,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 3.0,
+   "seconds": 2.3,
    "status": "empty",
    "found": 309,
    "fansign": 0,
@@ -3555,7 +3413,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 2.5,
+   "seconds": 2.3,
    "status": "ok",
    "found": 14,
    "fansign": 9,
@@ -3565,10 +3423,10 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 21.9,
+   "seconds": 11.7,
    "status": "ok",
-   "found": 11,
-   "fansign": 11,
+   "found": 7,
+   "fansign": 7,
    "empty_ok": true,
    "count": 2
   }
