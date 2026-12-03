@@ -426,7 +426,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=262182&board_no=1": {
-  "_t": 1796243180.648735,
+  "_t": 1796286386.5067258,
   "gone": false,
   "start": null,
   "end": null,
@@ -649,7 +649,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11607/": {
-  "_t": 1796243182.9304852,
+  "_t": 1796286388.4595218,
   "gone": false,
   "start": null,
   "end": null,
@@ -729,7 +729,7 @@
   "last": false
  },
  "https://kr.ktown4u.com/eventinfo?eve_no=44553791&biz_no=967": {
-  "_t": 1796243182.0558436,
+  "_t": 1796286388.2705166,
   "gone": false,
   "start": null,
   "end": null,
@@ -773,7 +773,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1757&mari_mode=view@view": {
-  "_t": 1796243181.6735077,
+  "_t": 1796286388.1538913,
   "event_date": "2026-12-23",
   "gone": false,
   "start": null,
@@ -784,7 +784,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1758&mari_mode=view@view": {
-  "_t": 1796243180.648735,
+  "_t": 1796286387.4834464,
   "event_date": "2026-12-23",
   "seg_formats": [
    "대면"
@@ -798,7 +798,7 @@
   "last": false
  },
  "https://dearmymuse.com/product/1210-대면-팬사인회-jung-dae-hyun정대현-미니-2집-puzzlove-squishy-badge-ver/6738/category/65/display/1/": {
-  "_t": 1796243181.9565156,
+  "_t": 1796286388.1911876,
   "gone": false,
   "start": null,
   "end": null,
@@ -808,7 +808,7 @@
   "last": false
  },
  "https://dearmymuse.com/product/1210-영상통화-팬사인회-jung-dae-hyun정대현-미니-2집-puzzlove-squishy-badge-ver/6736/category/65/display/1/": {
-  "_t": 1796243182.0201662,
+  "_t": 1796286388.209092,
   "gone": false,
   "start": null,
   "end": null,
@@ -1009,7 +1009,7 @@
   "last": false
  },
  "https://everlineshop.com/events/4502485d-5a4c-4d02-99dc-c9e64000c120": {
-  "_t": 1796243180.64269,
+  "_t": 1796286386.4986491,
   "gone": false,
   "start": "2026-12-01T00:00+09:00",
   "end": "2026-12-03T23:59+09:00",
@@ -1023,7 +1023,7 @@
   ]
  },
  "https://jumpupent.com/product/detail.html?product_no=11186&cate_no=48&display_group=1": {
-  "_t": 1796243180.6467185,
+  "_t": 1796286386.5038195,
   "gone": false,
   "start": null,
   "end": null,
@@ -1033,7 +1033,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11187&cate_no=48&display_group=1": {
-  "_t": 1796243180.6467185,
+  "_t": 1796286386.5038195,
   "gone": false,
   "start": null,
   "end": null,
@@ -1063,7 +1063,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11759/": {
-  "_t": 1796243182.8519692,
+  "_t": 1796286388.2786007,
   "gone": false,
   "start": null,
   "end": null,
@@ -1197,7 +1197,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=262844&board_no=1": {
-  "_t": 1796243180.6467185,
+  "_t": 1796286386.5047095,
   "gone": false,
   "start": null,
   "end": null,
@@ -1416,6 +1416,16 @@
  },
  "https://starlikemusic.com/product/fan-sign-event-1226-keyvitup키빗업-2nd-ep-na-gari-na-gari-ver/1282/category/69/display/1/": {
   "_t": 1796282778.797175,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=263017&board_no=1": {
+  "_t": 1796286386.5047095,
   "gone": false,
   "start": null,
   "end": null,
