@@ -1143,7 +1143,7 @@
   "last": false
  },
  "https://everlineshop.com/events/53b23936-8257-4960-979a-3392baf462e5": {
-  "_t": 1796236023.1089683,
+  "_t": 1796282778.793622,
   "gone": false,
   "start": "2026-12-02T00:00+09:00",
   "end": "2026-12-04T23:59+09:00",
@@ -1157,7 +1157,7 @@
   ]
  },
  "https://starlikemusic.com/product/fan-sign-event-1209-앰퍼샌드원-ampersone-1st-album-pathfinder-episode-ver-r/1281/category/69/display/1/": {
-  "_t": 1796236023.1130095,
+  "_t": 1796282778.7986789,
   "gone": false,
   "start": null,
   "end": null,
@@ -1167,7 +1167,7 @@
   "last": false
  },
  "https://starlikemusic.com/product/11-video-call-event-1209-앰퍼샌드원-ampersone-1st-album-pathfinder-episode-/1279/category/69/display/1/": {
-  "_t": 1796236023.1130095,
+  "_t": 1796282778.7991972,
   "gone": false,
   "start": null,
   "end": null,
@@ -1177,7 +1177,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11787/": {
-  "_t": 1796236023.1130095,
+  "_t": 1796282778.8019881,
   "gone": false,
   "start": null,
   "end": null,
@@ -1187,7 +1187,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11610/": {
-  "_t": 1796236023.1150396,
+  "_t": 1796282779.8848128,
   "gone": false,
   "start": null,
   "end": null,
@@ -1396,6 +1396,26 @@
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1766&mari_mode=view@view": {
   "_t": 1796278784.5387952,
   "event_date": "2026-12-29",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/11-video-call-event-1226-keyvitup키빗업-2nd-ep-na-gari-na-gari-ver/1284/category/69/display/1/": {
+  "_t": 1796282778.797175,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/fan-sign-event-1226-keyvitup키빗업-2nd-ep-na-gari-na-gari-ver/1282/category/69/display/1/": {
+  "_t": 1796282778.797175,
   "gone": false,
   "start": null,
   "end": null,

@@ -3640,5 +3640,33 @@
   "last": false,
   "public": false,
   "venue": null
+ },
+ "https://starlikemusic.com/product/11-video-call-event-1226-keyvitup키빗업-2nd-ep-na-gari-na-gari-ver/1284/category/69/display/1/": {
+  "_t": 1796283498.645994,
+  "images": 3,
+  "apply_start": "2026-12-03T15:00+09:00",
+  "apply_end": "2026-12-05T23:59+09:00",
+  "winner": "2026-12-07T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/fan-sign-event-1226-keyvitup키빗업-2nd-ep-na-gari-na-gari-ver/1282/category/69/display/1/": {
+  "_t": 1796283498.6540623,
+  "images": 3,
+  "apply_start": "2026-12-03T15:00+09:00",
+  "apply_end": "2026-12-05T23:59+09:00",
+  "winner": "2026-12-07T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
  }
 }
