@@ -1225,5 +1225,63 @@
   "public": false,
   "venue": null,
   "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996433&num2=00000": {
+  "_t": 1796275582.8359702,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://everlineshop.com/events/82b22505-9676-4480-b6ed-124511fc57e1": {
+  "_t": 1796275582.8299112,
+  "gone": false,
+  "start": "2026-12-03T00:00+09:00",
+  "end": "2026-12-04T23:59+09:00",
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "영상통화"
+  ]
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1764&mari_mode=view@view": {
+  "_t": 1796275582.8354475,
+  "event_date": "2026-12-24",
+  "seg_formats": [
+   "대면"
+  ],
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1763&mari_mode=view@view": {
+  "_t": 1796275582.8359702,
+  "event_date": "2026-12-24",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://store.frommyarti.com/bundle/31286": {
+  "_t": 1796275582.837465,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
  }
 }
