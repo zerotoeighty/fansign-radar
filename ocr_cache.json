@@ -1923,7 +1923,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1768&mari_mode=view@view": {
-  "_t": 1795670269.1111836,
+  "_t": 1796279709.356373,
   "images": 1,
   "formats": [],
   "last": false,
@@ -1959,8 +1959,8 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996444&num2=00000": {
-  "_t": 1795673751.8901637,
-  "images": 4,
+  "_t": 1796279709.328488,
+  "images": 1,
   "apply_start": "2026-11-26T15:00+09:00",
   "apply_end": "2026-11-28T23:59+09:00",
   "winner": "2026-11-30T17:00+09:00",
@@ -3526,6 +3526,116 @@
   "event_date": "2026-12-19",
   "formats": [
    "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11202&cate_no=48&display_group=1": {
+  "_t": 1796279709.328488,
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11201&cate_no=48&display_group=1": {
+  "_t": 1796279709.3304994,
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/dd06dd35-9681-4cec-8cdd-04f5f4dfd54f": {
+  "_t": 1796279709.3385396,
+  "images": 2,
+  "apply_start": "2026-12-03T00:00+09:00",
+  "apply_end": "2026-12-05T23:59+09:00",
+  "winner": "2026-12-06T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11206&cate_no=48&display_group=1": {
+  "_t": 1796279709.34055,
+  "images": 3,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11205&cate_no=48&display_group=1": {
+  "_t": 1796279709.3425605,
+  "images": 3,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11204&cate_no=48&display_group=1": {
+  "_t": 1796279709.3443167,
+  "images": 3,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://withmuu.com/goods/event_sale.php?sno=1707&type=ing": {
+  "_t": 1796279709.356373,
+  "images": 4,
+  "apply_start": "2026-12-03T15:00+09:00",
+  "apply_end": "2026-12-05T23:59+09:00",
+  "winner": "2026-12-07T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1767&mari_mode=view@view": {
+  "_t": 1796279709.356373,
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1766&mari_mode=view@view": {
+  "_t": 1796279709.356373,
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=262980&board_no=1": {
+  "_t": 1796279709.3649328,
+  "images": 3,
+  "apply_start": "2026-12-03T15:00+09:00",
+  "apply_end": "2026-12-05T23:59+09:00",
+  "winner": "2026-12-08T14:00+09:00",
+  "formats": [
+   "대면"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=262981&board_no=1": {
+  "_t": 1796279709.3730054,
+  "images": 2,
+  "apply_start": "2026-12-03T15:00+09:00",
+  "apply_end": "2026-12-05T23:59+09:00",
+  "winner": "2026-12-08T14:00+09:00",
+  "formats": [
+   "대면"
   ],
   "last": false,
   "public": false,
