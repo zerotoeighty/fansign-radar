@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-04T17:25+09:00",
- "took_seconds": 814.7,
+ "checked_at": "2026-12-04T18:06+09:00",
+ "took_seconds": 796.5,
  "events": [
   {
    "id": "9f944e89369d",
@@ -100,6 +100,32 @@
    "status": "closed",
    "artist_raw": "NCT 127",
    "first_seen": "2026-11-27T19:04+09:00"
+  },
+  {
+   "id": "52e4bb66c392",
+   "store": "점프업이엔티",
+   "artist": "idntt (아이덴티티)",
+   "title": "idntt <itsnotover> MEET&CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2126194317576319386",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-04",
+   "apply_start": null,
+   "apply_end": "2026-11-29T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2126194317576319386",
+   "status": "closed",
+   "artist_raw": "idntt",
+   "first_seen": "base@2026-11-30T00:43+09:00"
   },
   {
    "id": "621642df30e7",
@@ -256,6 +282,30 @@
    "url": "https://dearmymuse.com/product/1205-단체-영상통화-팬사인회-onewe원위-정규-3집-面-unknown-atlas-面-ver/6715/category/65/display/1/",
    "formats": [
     "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-05",
+   "apply_start": "2026-11-23T15:00+09:00",
+   "apply_end": "2026-11-26T23:59+09:00",
+   "winner": "2026-11-27T18:00+09:00",
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "image",
+   "status": "closed",
+   "artist_raw": "ONEWE(원위)",
+   "first_seen": "base@2026-11-25T06:07+09:00"
+  },
+  {
+   "id": "02e124e590cc",
+   "store": "디어마이뮤즈",
+   "artist": "ONEWE (원위)",
+   "title": "[12/05 대면 팬사인회] ONEWE(원위) - 정규 3집 [面 : Unknown Atlas] (面 ver.)",
+   "url": "https://dearmymuse.com/product/1205-대면-팬사인회-onewe원위-정규-3집-面-unknown-atlas-面-ver/6714/category/65/display/1/",
+   "formats": [
+    "대면"
    ],
    "overseas": false,
    "public": false,
@@ -589,10 +639,10 @@
    "winner": "2026-12-02T14:00+09:00",
    "posted": "2026-11-23",
    "winner_posted": false,
+   "schedule_src": "image",
    "status": "closed",
    "artist_raw": "ONEWE(원위)",
-   "first_seen": "2026-11-27T16:14+09:00",
-   "schedule_src": "image"
+   "first_seen": "2026-11-27T16:14+09:00"
   },
   {
    "id": "0740f0e5f3dd",
@@ -1035,7 +1085,7 @@
    "posted": null,
    "winner_posted": false,
    "schedule_src": "image",
-   "status": "open",
+   "status": "closed",
    "artist_raw": "Mark Lee Studio",
    "first_seen": "2026-12-02T18:25+09:00"
   },
@@ -1552,10 +1602,10 @@
    "winner": "2026-12-06T15:00+09:00",
    "posted": "2026-12-04",
    "winner_posted": false,
+   "schedule_src": "image",
    "status": "open",
    "artist_raw": "모디세이 (MODYSSEY)",
-   "first_seen": "2026-12-04T17:25+09:00",
-   "schedule_src": "image"
+   "first_seen": "2026-12-04T17:25+09:00"
   },
   {
    "id": "a61e2131d748",
@@ -1829,6 +1879,31 @@
    "first_seen": "2026-12-03T15:19+09:00"
   },
   {
+   "id": "dd820de10cf7",
+   "store": "점프업이엔티",
+   "artist": "EXO-KASE (엑소 카이세훈)",
+   "title": "[12/12 대면 사인회 EVENT] EXO-KASE - 미니 1집 [Waking Up The City] (Poster Ver.)",
+   "url": "https://jumpupent.com/product/detail.html?product_no=11212&cate_no=48&display_group=1",
+   "formats": [
+    "대면"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-12",
+   "apply_start": null,
+   "apply_end": "2026-12-06T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2128776332112752977",
+   "status": "open",
+   "artist_raw": "EXO-KASE",
+   "first_seen": "2026-12-04T18:06+09:00"
+  },
+  {
    "id": "a459679204a8",
    "store": "메이크스타",
    "artist": "LIGHTSUM (라잇썸)",
@@ -1995,6 +2070,29 @@
    "first_seen": "2026-12-04T16:15+09:00"
   },
   {
+   "id": "e62133c47c4c",
+   "store": "메이크스타",
+   "artist": "NCT DREAM (엔시티 드림)",
+   "title": "NCT DREAM 'DREAM AFTER DREAM' 발매기념 VIDEO CALL EVENT",
+   "url": "https://www.makestar.com/product/22921",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-13",
+   "apply_start": "2026-12-04T18:00+09:00",
+   "apply_end": "2026-12-06T23:59+09:00",
+   "winner": "2026-12-07T11:00+09:00",
+   "posted": null,
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "NCT DREAM",
+   "first_seen": "2026-12-04T18:06+09:00"
+  },
+  {
    "id": "57b8e5ad0c07",
    "store": "디어마이뮤즈",
    "artist": "Yoon Seobin (윤서빈)",
@@ -2017,6 +2115,31 @@
    "status": "soon",
    "artist_raw": "윤서빈 (Yoon Seobin)",
    "first_seen": "2026-12-03T18:25+09:00"
+  },
+  {
+   "id": "53bc82c34292",
+   "store": "점프업이엔티",
+   "artist": "ARTMS (아르테미스)",
+   "title": "ARTMS <Hyper-Ego> VIDEO CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2125470144881402319",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-15",
+   "apply_start": null,
+   "apply_end": "2026-11-27T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2125470144881402319",
+   "status": "closed",
+   "artist_raw": "ARTMS",
+   "first_seen": "base@2026-11-28T00:57+09:00"
   },
   {
    "id": "b138d19adbdd",
@@ -3527,7 +3650,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 0.9,
+   "seconds": 1.5,
    "status": "ok",
    "found": 12,
    "fansign": 7,
@@ -3537,7 +3660,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.1,
+   "seconds": 1.5,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -3547,7 +3670,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.2,
+   "seconds": 1.6,
    "status": "empty",
    "found": 2,
    "fansign": 0,
@@ -3557,17 +3680,19 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 35.2,
-   "status": "ok",
-   "found": 32,
-   "fansign": 11,
+   "seconds": 35.4,
+   "status": "parse_error",
+   "found": 0,
+   "fansign": 0,
    "empty_ok": false,
-   "count": 8
+   "carried": 8,
+   "count": 8,
+   "message": "목록 구조를 못 찾았어요 (사이트가 바뀌었을 수 있어요)"
   },
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 1.2,
+   "seconds": 1.9,
    "status": "ok",
    "found": 10,
    "fansign": 8,
@@ -3577,9 +3702,9 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 26.0,
+   "seconds": 28.7,
    "status": "ok",
-   "found": 56,
+   "found": 57,
    "fansign": 44,
    "empty_ok": false,
    "count": 29
@@ -3587,27 +3712,27 @@
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 0.5,
+   "seconds": 1.1,
    "status": "ok",
-   "found": 24,
-   "fansign": 11,
+   "found": 26,
+   "fansign": 12,
    "empty_ok": false,
-   "count": 11
+   "count": 12
   },
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.0,
+   "seconds": 1.4,
    "status": "ok",
    "found": 12,
-   "fansign": 8,
+   "fansign": 9,
    "empty_ok": false,
-   "count": 17
+   "count": 20
   },
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.2,
+   "seconds": 1.8,
    "status": "ok",
    "found": 15,
    "fansign": 9,
@@ -3617,7 +3742,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.1,
+   "seconds": 1.7,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -3627,7 +3752,7 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 0.9,
+   "seconds": 1.2,
    "status": "ok",
    "found": 11,
    "fansign": 7,
@@ -3637,7 +3762,7 @@
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.1,
+   "seconds": 2.5,
    "status": "ok",
    "found": 59,
    "fansign": 25,
@@ -3647,17 +3772,17 @@
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.3,
+   "seconds": 2.1,
    "status": "ok",
    "found": 20,
-   "fansign": 7,
+   "fansign": 8,
    "empty_ok": false,
-   "count": 7
+   "count": 8
   },
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 0.9,
+   "seconds": 1.1,
    "status": "ok",
    "found": 19,
    "fansign": 1,
@@ -3667,7 +3792,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 1.5,
+   "seconds": 1.7,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -3677,7 +3802,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 3.1,
+   "seconds": 3.8,
    "status": "ok",
    "found": 8,
    "fansign": 4,
@@ -3687,7 +3812,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 36.4,
+   "seconds": 30.7,
    "status": "empty",
    "found": 35,
    "fansign": 20,
@@ -3697,7 +3822,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 2.6,
+   "seconds": 2.9,
    "status": "empty",
    "found": 310,
    "fansign": 0,
@@ -3707,7 +3832,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 2.3,
+   "seconds": 2.9,
    "status": "ok",
    "found": 15,
    "fansign": 10,
@@ -3717,7 +3842,7 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 13.9,
+   "seconds": 10.4,
    "status": "ok",
    "found": 10,
    "fansign": 10,
