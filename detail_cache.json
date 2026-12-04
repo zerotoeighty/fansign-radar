@@ -30,16 +30,6 @@
   "venue": null,
   "last": false
  },
- "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998935&num2=00000&number=682&lock=N": {
-  "_t": 1796095588.2856338,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996452&num2=00000": {
   "_t": 1796325978.3545337,
   "gone": false,
@@ -262,16 +252,6 @@
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11560/": {
   "_t": 1796325981.736573,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://store.frommyarti.com/bundle/31186": {
-  "_t": 1796095592.8997622,
   "gone": false,
   "start": null,
   "end": null,
