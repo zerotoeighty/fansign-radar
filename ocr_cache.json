@@ -2083,7 +2083,7 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996443&num2=00000": {
-  "_t": 1796290901.2671683,
+  "_t": 1796379797.0630262,
   "images": 1,
   "formats": [
    "영상통화"
@@ -2286,8 +2286,8 @@
   "venue": null
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998929&num2=00000&number=687&lock=N": {
-  "_t": 1795770634.2570555,
-  "images": 3,
+  "_t": 1796379797.0687172,
+  "images": 1,
   "apply_start": "2026-11-27T18:00+09:00",
   "apply_end": "2026-11-29T23:59+09:00",
   "winner": "2026-11-30T13:59+09:00",
@@ -2300,8 +2300,8 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996482&num2=00000": {
-  "_t": 1795770634.2591162,
-  "images": 2,
+  "_t": 1796379797.070726,
+  "images": 1,
   "apply_start": "2026-11-27T18:00+09:00",
   "apply_end": "2026-11-29T23:59+09:00",
   "winner": "2026-11-30T11:00+09:00",
@@ -3118,9 +3118,13 @@
   "venue": null
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998927&num2=00000&number=689&lock=N": {
-  "_t": 1796290901.2752013,
-  "images": 4,
+  "_t": 1796379797.0753145,
+  "images": 1,
+  "apply_start": "2026-11-30T15:00+09:00",
+  "apply_end": "2026-12-03T23:59+09:00",
+  "winner": "2026-12-04T15:00+09:00",
   "formats": [
+   "대면",
    "영상통화"
   ],
   "last": false,
@@ -3166,7 +3170,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1753&mari_mode=view@view": {
-  "_t": 1796291804.042501,
+  "_t": 1796379797.0630262,
   "images": 1,
   "formats": [],
   "last": false,
@@ -3174,7 +3178,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1752&mari_mode=view@view": {
-  "_t": 1796291804.042501,
+  "_t": 1796379797.0630262,
   "images": 0,
   "formats": [],
   "last": false,
@@ -3182,7 +3186,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1751&mari_mode=view@view": {
-  "_t": 1796291804.042501,
+  "_t": 1796379797.0630262,
   "images": 1,
   "formats": [],
   "last": false,
