@@ -1760,7 +1760,7 @@
   "venue": null
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11560/": {
-  "_t": 1795597383.0490158,
+  "_t": 1796364981.1878145,
   "images": 2,
   "apply_start": "2026-11-21T14:00+09:00",
   "apply_end": "2026-11-23T23:59+09:00",
@@ -3502,7 +3502,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1764&mari_mode=view@view": {
-  "_t": 1796276492.9877038,
+  "_t": 1796364981.1898282,
   "images": 2,
   "formats": [],
   "last": false,
@@ -3510,7 +3510,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1763&mari_mode=view@view": {
-  "_t": 1796276492.989716,
+  "_t": 1796364981.1898282,
   "images": 1,
   "formats": [],
   "last": false,
@@ -3690,6 +3690,33 @@
   "apply_end": "2026-12-09T23:59+09:00",
   "winner": "2026-12-10T15:00+09:00",
   "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11858/": {
+  "_t": 1796364981.166709,
+  "images": 2,
+  "apply_start": "2026-12-04T15:00+09:00",
+  "apply_end": "2026-12-06T23:59+09:00",
+  "winner": "2026-12-07T17:00+09:00",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=262362&board_no=1": {
+  "_t": 1796364981.181778,
+  "images": 3,
+  "apply_start": "2026-12-04T15:00+09:00",
+  "apply_end": "2026-12-06T23:59+09:00",
+  "winner": "2026-12-07T17:00+09:00",
+  "formats": [
+   "대면",
    "영상통화"
   ],
   "last": false,

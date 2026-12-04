@@ -1133,7 +1133,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996433&num2=00000": {
-  "_t": 1796318820.820088,
+  "_t": 1796364032.2,
   "gone": false,
   "start": null,
   "end": null,
@@ -1143,7 +1143,7 @@
   "last": false
  },
  "https://everlineshop.com/events/82b22505-9676-4480-b6ed-124511fc57e1": {
-  "_t": 1796318820.8140352,
+  "_t": 1796364030.3624833,
   "gone": false,
   "start": "2026-12-03T00:00+09:00",
   "end": "2026-12-04T23:59+09:00",
@@ -1152,11 +1152,12 @@
   "venue": null,
   "last": false,
   "formats": [
+   "대면",
    "영상통화"
   ]
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1764&mari_mode=view@view": {
-  "_t": 1796318820.8188362,
+  "_t": 1796364030.3682966,
   "event_date": "2026-12-24",
   "seg_formats": [
    "대면"
@@ -1170,7 +1171,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1763&mari_mode=view@view": {
-  "_t": 1796318820.8188362,
+  "_t": 1796364030.3703227,
   "event_date": "2026-12-24",
   "gone": false,
   "start": null,
@@ -1181,7 +1182,7 @@
   "last": false
  },
  "https://store.frommyarti.com/bundle/31286": {
-  "_t": 1796318820.8208573,
+  "_t": 1796364032.3010066,
   "gone": false,
   "start": null,
   "end": null,
@@ -1346,6 +1347,56 @@
   "start": null,
   "end": null,
   "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=262362&board_no=1": {
+  "_t": 1796364030.3662775,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11858/": {
+  "_t": 1796364032.2747922,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://hellolive.tv/ko/detail/1641": {
+  "_t": 1796364030.3649745,
+  "event_date": "2026-12-10",
+  "seg_formats": [
+   "대면",
+   "영상통화"
+  ],
+  "gone": false,
+  "start": "2026-12-04T15:00+09:00",
+  "end": "2026-12-06T23:59+09:00",
+  "winner": "2026-12-07T15:00+09:00",
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://hellolive.tv/ko/detail/1643": {
+  "_t": 1796364030.3629608,
+  "event_date": "2026-12-11",
+  "seg_formats": [
+   "대면",
+   "영상통화"
+  ],
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": "2026-12-07T15:00+09:00",
   "public": false,
   "venue": null,
   "last": false
