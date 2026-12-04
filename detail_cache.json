@@ -311,7 +311,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996444&num2=00000": {
-  "_t": 1796304393.630844,
+  "_t": 1796347664.607947,
   "gone": false,
   "start": null,
   "end": null,
@@ -321,7 +321,7 @@
   "last": false
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998930&num2=00000&number=686&lock=N": {
-  "_t": 1796304391.9087958,
+  "_t": 1796347663.0004425,
   "gone": false,
   "start": null,
   "end": null,
@@ -331,7 +331,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11602/": {
-  "_t": 1796304394.3161259,
+  "_t": 1796347664.6699822,
   "gone": false,
   "start": null,
   "end": null,
@@ -341,25 +341,11 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11630/": {
-  "_t": 1796304393.675364,
+  "_t": 1796347664.6257863,
   "gone": false,
   "start": null,
   "end": null,
   "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://hellolive.tv/ko/detail/1633": {
-  "_t": 1796084823.6181097,
-  "event_date": "2026-12-02",
-  "seg_formats": [
-   "영상통화"
-  ],
-  "gone": false,
-  "start": "2026-11-26T15:00+09:00",
-  "end": "2026-11-28T23:59+09:00",
-  "winner": "2026-11-30T15:00+09:00",
   "public": false,
   "venue": null,
   "last": false
@@ -426,7 +412,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996443&num2=00000": {
-  "_t": 1796304393.6189165,
+  "_t": 1796347664.3773763,
   "gone": false,
   "start": null,
   "end": null,
@@ -436,7 +422,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996442&num2=00000": {
-  "_t": 1796304393.4434888,
+  "_t": 1796347664.2686143,
   "gone": false,
   "start": null,
   "end": null,
@@ -460,7 +446,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=262184&board_no=1": {
-  "_t": 1796304391.9123807,
+  "_t": 1796347663.0024686,
   "gone": false,
   "start": null,
   "end": null,
@@ -470,7 +456,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996441&num2=00000": {
-  "_t": 1796304393.2611036,
+  "_t": 1796347663.0057383,
   "gone": false,
   "start": null,
   "end": null,
@@ -480,7 +466,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=261755&board_no=1": {
-  "_t": 1796304391.912837,
+  "_t": 1796347663.0044947,
   "gone": false,
   "start": null,
   "end": null,
@@ -557,7 +543,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1746&mari_mode=view@view": {
-  "_t": 1796304391.912837,
+  "_t": 1796347663.0044947,
   "event_date": "2026-12-04",
   "gone": false,
   "start": null,
@@ -1053,7 +1039,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1644": {
-  "_t": 1796304391.9067786,
+  "_t": 1796347662.9996853,
   "gone": false,
   "start": null,
   "end": null,
