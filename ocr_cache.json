@@ -2229,7 +2229,7 @@
   "venue": null
  },
  "https://sound-wave.co.kr/board/free/read.html?no=261755&board_no=1": {
-  "_t": 1795764612.282163,
+  "_t": 1796373563.6457746,
   "images": 2,
   "apply_start": "2026-11-27T16:00+09:00",
   "apply_end": "2026-11-30T23:59+09:00",
@@ -3743,6 +3743,20 @@
   "_t": 1796369512.0017047,
   "images": 2,
   "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996431&num2=00000": {
+  "_t": 1796373563.651805,
+  "images": 4,
+  "apply_start": "2026-12-04T17:00+09:00",
+  "apply_end": "2026-12-05T23:59+09:00",
+  "winner": "2026-12-06T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
   "last": false,
   "public": false,
   "venue": null

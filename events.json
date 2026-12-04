@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-04T16:15+09:00",
- "took_seconds": 963.7,
+ "checked_at": "2026-12-04T17:25+09:00",
+ "took_seconds": 814.7,
  "events": [
   {
    "id": "9f944e89369d",
@@ -256,30 +256,6 @@
    "url": "https://dearmymuse.com/product/1205-단체-영상통화-팬사인회-onewe원위-정규-3집-面-unknown-atlas-面-ver/6715/category/65/display/1/",
    "formats": [
     "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-05",
-   "apply_start": "2026-11-23T15:00+09:00",
-   "apply_end": "2026-11-26T23:59+09:00",
-   "winner": "2026-11-27T18:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "image",
-   "status": "closed",
-   "artist_raw": "ONEWE(원위)",
-   "first_seen": "base@2026-11-25T06:07+09:00"
-  },
-  {
-   "id": "02e124e590cc",
-   "store": "디어마이뮤즈",
-   "artist": "ONEWE (원위)",
-   "title": "[12/05 대면 팬사인회] ONEWE(원위) - 정규 3집 [面 : Unknown Atlas] (面 ver.)",
-   "url": "https://dearmymuse.com/product/1205-대면-팬사인회-onewe원위-정규-3집-面-unknown-atlas-面-ver/6714/category/65/display/1/",
-   "formats": [
-    "대면"
    ],
    "overseas": false,
    "public": false,
@@ -613,10 +589,10 @@
    "winner": "2026-12-02T14:00+09:00",
    "posted": "2026-11-23",
    "winner_posted": false,
-   "schedule_src": "image",
    "status": "closed",
    "artist_raw": "ONEWE(원위)",
-   "first_seen": "2026-11-27T16:14+09:00"
+   "first_seen": "2026-11-27T16:14+09:00",
+   "schedule_src": "image"
   },
   {
    "id": "0740f0e5f3dd",
@@ -1557,6 +1533,31 @@
    "first_seen": "2026-12-03T14:25+09:00"
   },
   {
+   "id": "778c35608cb4",
+   "store": "애플뮤직",
+   "artist": "MODYSSEY (모디세이)",
+   "title": "모디세이 (MODYSSEY) 대면 팬사인회 & 스페셜 포토 이벤트 & 영상통화 이벤트 공지 (12/11) [온라인]",
+   "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996431&num2=00000",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-11",
+   "apply_start": "2026-12-04T17:00+09:00",
+   "apply_end": "2026-12-05T23:59+09:00",
+   "winner": "2026-12-06T15:00+09:00",
+   "posted": "2026-12-04",
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "모디세이 (MODYSSEY)",
+   "first_seen": "2026-12-04T17:25+09:00",
+   "schedule_src": "image"
+  },
+  {
    "id": "a61e2131d748",
    "store": "헬로라이브",
    "artist": "idntt (아이덴티티)",
@@ -2085,10 +2086,10 @@
    "winner": "2026-11-30T17:00+09:00",
    "posted": "2026-11-27",
    "winner_posted": false,
+   "schedule_src": "image",
    "status": "closed",
    "artist_raw": "키빗업 (KEYVITUP)",
-   "first_seen": "2026-11-27T15:02+09:00",
-   "schedule_src": "image"
+   "first_seen": "2026-11-27T15:02+09:00"
   },
   {
    "id": "d4479439c2eb",
@@ -3546,7 +3547,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.4,
+   "seconds": 1.2,
    "status": "empty",
    "found": 2,
    "fansign": 0,
@@ -3556,14 +3557,12 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 30.1,
-   "status": "parse_error",
-   "found": 0,
-   "fansign": 0,
+   "seconds": 35.2,
+   "status": "ok",
+   "found": 32,
+   "fansign": 11,
    "empty_ok": false,
-   "carried": 8,
-   "count": 8,
-   "message": "목록 구조를 못 찾았어요 (사이트가 바뀌었을 수 있어요)"
+   "count": 8
   },
   {
    "store": "뮤직아트",
@@ -3578,7 +3577,7 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 24.6,
+   "seconds": 26.0,
    "status": "ok",
    "found": 56,
    "fansign": 44,
@@ -3598,7 +3597,7 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.2,
+   "seconds": 1.0,
    "status": "ok",
    "found": 12,
    "fansign": 8,
@@ -3618,7 +3617,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.2,
+   "seconds": 1.1,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -3628,7 +3627,7 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 1.1,
+   "seconds": 0.9,
    "status": "ok",
    "found": 11,
    "fansign": 7,
@@ -3638,27 +3637,27 @@
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.4,
+   "seconds": 1.1,
    "status": "ok",
    "found": 59,
-   "fansign": 24,
+   "fansign": 25,
    "empty_ok": false,
-   "count": 23
+   "count": 24
   },
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.5,
+   "seconds": 1.3,
    "status": "ok",
    "found": 20,
-   "fansign": 8,
+   "fansign": 7,
    "empty_ok": false,
-   "count": 8
+   "count": 7
   },
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 1.1,
+   "seconds": 0.9,
    "status": "ok",
    "found": 19,
    "fansign": 1,
@@ -3668,7 +3667,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 1.4,
+   "seconds": 1.5,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -3678,7 +3677,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 4.5,
+   "seconds": 3.1,
    "status": "ok",
    "found": 8,
    "fansign": 4,
@@ -3688,7 +3687,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 30.5,
+   "seconds": 36.4,
    "status": "empty",
    "found": 35,
    "fansign": 20,
@@ -3698,7 +3697,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 4.1,
+   "seconds": 2.6,
    "status": "empty",
    "found": 310,
    "fansign": 0,
@@ -3708,7 +3707,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 4.1,
+   "seconds": 2.3,
    "status": "ok",
    "found": 15,
    "fansign": 10,
@@ -3718,7 +3717,7 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 20.5,
+   "seconds": 13.9,
    "status": "ok",
    "found": 10,
    "fansign": 10,
