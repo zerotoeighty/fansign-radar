@@ -301,7 +301,7 @@
   "last": false
  },
  "https://dearmymuse.com/product/1220-13-스페셜-대면-이벤트-루시lucy-2027-seasons-greetings-our/6717/category/65/display/1/": {
-  "_t": 1796407119.181174,
+  "_t": 1796454403.5269527,
   "gone": false,
   "start": null,
   "end": null,
@@ -311,7 +311,7 @@
   "last": false
  },
  "https://dearmymuse.com/product/1227-11-영상통화-팬사인회-원어스oneus-2027-seasons-greetings-sunlit-pharmacy/6719/category/65/display/1/": {
-  "_t": 1796407119.180247,
+  "_t": 1796454403.4005513,
   "gone": false,
   "start": null,
   "end": null,
@@ -321,7 +321,7 @@
   "last": false
  },
  "https://dearmymuse.com/product/1227-대면-팬사인회-원어스oneus-2027-seasons-greetings-sunlit-pharmacy/6718/category/65/display/1/": {
-  "_t": 1796407119.181174,
+  "_t": 1796454403.5064106,
   "gone": false,
   "start": null,
   "end": null,
@@ -426,7 +426,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996482&num2=00000": {
-  "_t": 1796407119.180247,
+  "_t": 1796454402.3345547,
   "gone": false,
   "start": null,
   "end": null,
@@ -436,7 +436,7 @@
   "last": false
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998929&num2=00000&number=687&lock=N": {
-  "_t": 1796407119.1761994,
+  "_t": 1796454399.052441,
   "gone": false,
   "start": null,
   "end": null,
@@ -973,7 +973,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996434&num2=00000": {
-  "_t": 1796407119.1782255,
+  "_t": 1796454402.3095505,
   "gone": false,
   "start": null,
   "end": null,
@@ -983,7 +983,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996433&num2=00000": {
-  "_t": 1796411002.9916725,
+  "_t": 1796454402.2616756,
   "gone": false,
   "start": null,
   "end": null,
@@ -1007,7 +1007,7 @@
   ]
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1764&mari_mode=view@view": {
-  "_t": 1796411002.985618,
+  "_t": 1796454401.15479,
   "event_date": "2026-12-24",
   "seg_formats": [
    "대면"
@@ -1021,7 +1021,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1763&mari_mode=view@view": {
-  "_t": 1796411002.9876366,
+  "_t": 1796454402.2057185,
   "event_date": "2026-12-24",
   "gone": false,
   "start": null,
@@ -1032,7 +1032,7 @@
   "last": false
  },
  "https://store.frommyarti.com/bundle/31286": {
-  "_t": 1796411004.365318,
+  "_t": 1796454405.138177,
   "gone": false,
   "start": null,
   "end": null,
@@ -1202,7 +1202,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=262362&board_no=1": {
-  "_t": 1796411002.983594,
+  "_t": 1796454400.7107892,
   "gone": false,
   "start": null,
   "end": null,
@@ -1212,7 +1212,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11858/": {
-  "_t": 1796411004.1629236,
+  "_t": 1796454403.5525675,
   "gone": false,
   "start": null,
   "end": null,
@@ -1222,7 +1222,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1641": {
-  "_t": 1796411002.9815776,
+  "_t": 1796454399.0499175,
   "event_date": "2026-12-10",
   "seg_formats": [
    "대면",
@@ -1237,15 +1237,15 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1643": {
-  "_t": 1796411002.9815776,
+  "_t": 1796454399.0483994,
   "event_date": "2026-12-11",
   "seg_formats": [
    "대면",
    "영상통화"
   ],
   "gone": false,
-  "start": "2026-12-04T15:00+09:00",
-  "end": "2026-12-06T23:59+09:00",
+  "start": null,
+  "end": null,
   "winner": "2026-12-07T15:00+09:00",
   "public": false,
   "venue": null,
@@ -1315,6 +1315,56 @@
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1781&mari_mode=view@view": {
   "_t": 1796433529.2378407,
   "event_date": "2026-12-21",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://everlineshop.com/events/fb9bb98e-8bd4-4ab8-afa6-98b1d0d5f240": {
+  "_t": 1796454399.0463862,
+  "gone": false,
+  "start": "2026-12-05T00:00+09:00",
+  "end": "2026-12-07T23:59+09:00",
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998924&num2=00000&number=691&lock=N": {
+  "_t": 1796454399.0504181,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11214&cate_no=48&display_group=1": {
+  "_t": 1796454399.053948,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=263018&board_no=1": {
+  "_t": 1796454400.698194,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11213&cate_no=48&display_group=1": {
+  "_t": 1796454400.6094196,
   "gone": false,
   "start": null,
   "end": null,
