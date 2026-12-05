@@ -603,20 +603,6 @@
   "venue": null,
   "last": false
  },
- "https://everlineshop.com/events/603a5030-45d3-4ac9-b560-cc4f0f7e1ceb": {
-  "_t": 1796203581.3412917,
-  "gone": false,
-  "start": "2026-11-30T00:00+09:00",
-  "end": "2026-12-02T23:59+09:00",
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false,
-  "formats": [
-   "대면",
-   "영상통화"
-  ]
- },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998926&num2=00000&number=690&lock=N": {
   "_t": 1796433527.863798,
   "gone": false,
@@ -637,42 +623,8 @@
   "venue": null,
   "last": false
  },
- "https://everlineshop.com/events/8dacab4d-295d-4245-8200-2677714f6cfb": {
-  "_t": 1796203581.339729,
-  "gone": false,
-  "start": "2026-11-30T00:00+09:00",
-  "end": "2026-12-02T23:59+09:00",
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false,
-  "formats": [
-   "대면",
-   "영상통화"
-  ]
- },
- "https://jumpupent.com/product/detail.html?product_no=11191&cate_no=48&display_group=1": {
-  "_t": 1796203581.348166,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://jumpupent.com/product/detail.html?product_no=11183&cate_no=48&display_group=1": {
   "_t": 1796297187.8049731,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://jumpupent.com/product/detail.html?product_no=11190&cate_no=48&display_group=1": {
-  "_t": 1796203581.348166,
   "gone": false,
   "start": null,
   "end": null,
@@ -693,16 +645,6 @@
  },
  "https://jumpupent.com/product/detail.html?product_no=11185&cate_no=48&display_group=1": {
   "_t": 1796297186.337653,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://jumpupent.com/product/detail.html?product_no=11189&cate_no=48&display_group=1": {
-  "_t": 1796203582.4280376,
   "gone": false,
   "start": null,
   "end": null,
