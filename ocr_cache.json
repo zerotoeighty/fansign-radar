@@ -3788,5 +3788,19 @@
   "last": false,
   "public": false,
   "venue": null
+ },
+ "https://withmuu.com/goods/event_sale.php?sno=1712&type=ing": {
+  "_t": 1796434383.3890805,
+  "images": 4,
+  "apply_start": "2026-12-05T10:00+09:00",
+  "apply_end": "2026-12-07T23:59+09:00",
+  "winner": "2026-12-08T11:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
  }
 }
