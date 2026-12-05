@@ -220,16 +220,6 @@
   "venue": null,
   "last": false
  },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996447&num2=00000": {
-  "_t": 1796178382.0863395,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11599/": {
   "_t": 1796419597.997735,
   "gone": false,
@@ -291,7 +281,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996444&num2=00000": {
-  "_t": 1796394380.6523,
+  "_t": 1796439420.6282284,
   "gone": false,
   "start": null,
   "end": null,
@@ -301,7 +291,7 @@
   "last": false
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998930&num2=00000&number=686&lock=N": {
-  "_t": 1796394379.510613,
+  "_t": 1796439419.3478165,
   "gone": false,
   "start": null,
   "end": null,
@@ -321,7 +311,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11630/": {
-  "_t": 1796394380.6654239,
+  "_t": 1796439420.674577,
   "gone": false,
   "start": null,
   "end": null,
@@ -402,7 +392,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996442&num2=00000": {
-  "_t": 1796394379.514643,
+  "_t": 1796439419.3556342,
   "gone": false,
   "start": null,
   "end": null,
@@ -426,7 +416,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=262184&board_no=1": {
-  "_t": 1796394379.510613,
+  "_t": 1796439419.3498275,
   "gone": false,
   "start": null,
   "end": null,
@@ -436,7 +426,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996441&num2=00000": {
-  "_t": 1796394379.5126257,
+  "_t": 1796439419.3518445,
   "gone": false,
   "start": null,
   "end": null,
@@ -446,7 +436,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=261755&board_no=1": {
-  "_t": 1796394379.510613,
+  "_t": 1796439419.3498275,
   "gone": false,
   "start": null,
   "end": null,
@@ -899,7 +889,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1644": {
-  "_t": 1796394379.508603,
+  "_t": 1796439419.3478165,
   "gone": false,
   "start": null,
   "end": null,
