@@ -445,28 +445,6 @@
   "venue": null,
   "last": false
  },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1760&mari_mode=view@view": {
-  "_t": 1796243181.9395118,
-  "event_date": "2026-12-08",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1761&mari_mode=view@view": {
-  "_t": 1796243181.7915626,
-  "event_date": "2026-12-08",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1749&mari_mode=view@view": {
   "_t": 1796354777.0683718,
   "event_date": "2026-12-26",
@@ -712,26 +690,6 @@
  },
  "https://jumpupent.com/product/detail.html?product_no=11187&cate_no=48&display_group=1": {
   "_t": 1796286386.5038195,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://starlikemusic.com/product/11-video-call-event-1210-flare-u-플레어-유-2nd-mini-album-lovehood-photobo/1275/category/69/display/1/": {
-  "_t": 1796243182.1942668,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://starlikemusic.com/product/fan-sign-event-1210-flare-u-플레어-유-2nd-mini-album-lovehood-photobook-ve/1274/category/69/display/1/": {
-  "_t": 1796243182.6741993,
   "gone": false,
   "start": null,
   "end": null,
@@ -1174,7 +1132,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11207&cate_no=48&display_group=1": {
-  "_t": 1796458922.0146682,
+  "_t": 1796503754.6190417,
   "gone": false,
   "start": null,
   "end": null,
@@ -1184,7 +1142,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11211&cate_no=48&display_group=1": {
-  "_t": 1796458922.0146682,
+  "_t": 1796503754.6190417,
   "gone": false,
   "start": null,
   "end": null,
@@ -1194,7 +1152,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11210&cate_no=48&display_group=1": {
-  "_t": 1796458922.0146682,
+  "_t": 1796503754.6190417,
   "gone": false,
   "start": null,
   "end": null,
