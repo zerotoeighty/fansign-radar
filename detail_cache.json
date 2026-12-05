@@ -544,26 +544,6 @@
   "venue": null,
   "last": false
  },
- "https://jumpupent.com/product/detail.html?product_no=11180&cate_no=48&display_group=1": {
-  "_t": 1796196381.0532749,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://jumpupent.com/product/detail.html?product_no=11181&cate_no=48&display_group=1": {
-  "_t": 1796196381.0512593,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://hellolive.tv/ko/detail/1639": {
   "_t": 1796433527.861785,
   "event_date": "2026-12-18",
@@ -1252,7 +1232,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11207&cate_no=48&display_group=1": {
-  "_t": 1796414942.694634,
+  "_t": 1796458922.0146682,
   "gone": false,
   "start": null,
   "end": null,
@@ -1262,7 +1242,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11211&cate_no=48&display_group=1": {
-  "_t": 1796414942.694634,
+  "_t": 1796458922.0146682,
   "gone": false,
   "start": null,
   "end": null,
@@ -1272,7 +1252,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11210&cate_no=48&display_group=1": {
-  "_t": 1796414942.694634,
+  "_t": 1796458922.0146682,
   "gone": false,
   "start": null,
   "end": null,
