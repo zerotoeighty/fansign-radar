@@ -1,302 +1,7 @@
 {
- "checked_at": "2026-12-06T23:48+09:00",
- "took_seconds": 766.4,
+ "checked_at": "2026-12-07T00:44+09:00",
+ "took_seconds": 44.6,
  "events": [
-  {
-   "id": "3df92ab166e3",
-   "store": "위드뮤",
-   "artist": "XIAOJUN (샤오쥔)",
-   "title": "(261206) XIAOJUN 1st Mini Album [Hey, Somebody] 발매 기념 VIDEO CALL EVENT 안내",
-   "url": "https://withmuu.com/goods/event_sale.php?sno=1675&type=ing",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-06",
-   "apply_start": "2026-11-16T18:00+09:00",
-   "apply_end": "2026-11-18T23:59+09:00",
-   "winner": "2026-11-19T00:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "image",
-   "status": "closed",
-   "artist_raw": "XIAOJUN",
-   "first_seen": "base@2026-11-25T06:07+09:00"
-  },
-  {
-   "id": "87b2586fc86a",
-   "store": "애플뮤직",
-   "artist": "NCT DREAM (엔시티 드림)",
-   "title": "엔시티 드림 (NCT DREAM) 스페셜 포토이벤트 & 대면 팬사인회 공지 (12/6) [온라인]",
-   "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996448&num2=00000",
-   "formats": [
-    "대면"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-06",
-   "apply_start": "2026-11-26T18:00+09:00",
-   "apply_end": "2026-11-28T23:59+09:00",
-   "winner": "2026-11-29T11:00+09:00",
-   "posted": "2026-11-24",
-   "winner_posted": false,
-   "schedule_src": "image",
-   "status": "closed",
-   "artist_raw": "엔시티 드림 (NCT DREAM)",
-   "first_seen": "2026-11-26T18:00+09:00"
-  },
-  {
-   "id": "8738c085b193",
-   "store": "사운드웨이브",
-   "artist": "ONEWE (원위)",
-   "title": "[온라인몰] [1206 대면/영통] ONEWE(원위) 3rd Full Album [面 : Unknown Atlas] FAN SIGN EVENT",
-   "url": "https://sound-wave.co.kr/board/free/read.html?no=261755&board_no=1",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-06",
-   "apply_start": "2026-11-27T16:00+09:00",
-   "apply_end": "2026-11-30T23:59+09:00",
-   "winner": "2026-12-02T14:00+09:00",
-   "posted": "2026-11-23",
-   "winner_posted": false,
-   "schedule_src": "image",
-   "status": "closed",
-   "artist_raw": "ONEWE(원위)",
-   "first_seen": "2026-11-27T16:14+09:00"
-  },
-  {
-   "id": "0740f0e5f3dd",
-   "store": "애플뮤직",
-   "artist": "CRAVITY (크래비티)",
-   "title": "크래비티 (CRAVITY) 대면 팬사인회 & 영상통화 이벤트 공지 (12/6) [온라인]",
-   "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996439&num2=00000",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-06",
-   "apply_start": "2026-11-29T11:00+09:00",
-   "apply_end": "2026-12-01T23:59+09:00",
-   "winner": "2026-12-02T15:00+09:00",
-   "posted": "2026-11-29",
-   "winner_posted": false,
-   "schedule_src": "image",
-   "status": "closed",
-   "artist_raw": "크래비티 (CRAVITY)",
-   "first_seen": "2026-11-29T11:11+09:00"
-  },
-  {
-   "id": "174c4b801d25",
-   "store": "위드뮤",
-   "artist": "FIFTY FIFTY (피프티 피프티)",
-   "title": "(261206) FIFTY FIFTY (피프티 피프티) 4th Mini Album [Imperfect-I'mperfect] 팬사인회 이벤트 안내",
-   "url": "https://withmuu.com/goods/event_sale.php?sno=1701&type=ing",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-06",
-   "apply_start": "2026-11-29T15:00+09:00",
-   "apply_end": "2026-12-01T23:59+09:00",
-   "winner": "2026-12-02T15:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "image",
-   "status": "closed",
-   "artist_raw": "FIFTY FIFTY (피프티 피프티)",
-   "first_seen": "2026-11-29T16:04+09:00"
-  },
-  {
-   "id": "d0f1108992c7",
-   "store": "위드뮤",
-   "artist": "AHOF (아홉)",
-   "title": "(261206) AHOF(아홉) The 3rd Mini Album [RUN TO YOU] 발매기념 팬사인회 이벤트 안내",
-   "url": "https://withmuu.com/goods/event_sale.php?sno=1702&type=ing",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-06",
-   "apply_start": "2026-11-30T15:00+09:00",
-   "apply_end": "2026-12-02T23:59+09:00",
-   "winner": "2026-12-03T15:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "image",
-   "status": "closed",
-   "artist_raw": "AHOF(아홉)",
-   "first_seen": "2026-11-30T15:13+09:00"
-  },
-  {
-   "id": "613eb0c604cf",
-   "store": "점프업이엔티",
-   "artist": "LUN8 (루네이트)",
-   "title": "LUN8(루네이트) - 4TH MINI ALBUM [Off the Grid] MEET&CALL EVENT",
-   "url": "https://x.com/JumpUp_ent/status/2128036449685504436",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-06",
-   "apply_start": null,
-   "apply_end": "2026-12-02T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2128036449685504436",
-   "status": "closed",
-   "artist_raw": "LUN8(루네이트)",
-   "first_seen": "base@2026-12-03T00:25+09:00"
-  },
-  {
-   "id": "e63e32aa70c2",
-   "store": "점프업이엔티",
-   "artist": "idntt (아이덴티티)",
-   "title": "idntt <itsnotover> MEET&CALL EVENT",
-   "url": "https://x.com/JumpUp_ent/status/2127649138749915345",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-06",
-   "apply_start": null,
-   "apply_end": "2026-12-03T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2127649138749915345",
-   "status": "closed",
-   "artist_raw": "idntt",
-   "first_seen": "base@2026-12-04T00:24+09:00"
-  },
-  {
-   "id": "3d56972af430",
-   "store": "퍼스트뮤직",
-   "artist": "WOOAH (우아)",
-   "title": "[1206] WOOAH(우아) Wish With W : Vol.4 대면 & 폴라로이드 꾸미기 & 커스텀 유닛 & 1:1 영상통화",
-   "url": "https://1stmusic.co.kr/article/팬사인회-공지/1002/11759/",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-06",
-   "apply_start": "2026-12-01T15:00+09:00",
-   "apply_end": "2026-12-03T23:59+09:00",
-   "winner": null,
-   "posted": "2026-11-30",
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/1stmusicx/status/2127643859811451071",
-   "status": "closed",
-   "artist_raw": "WOOAH(우아)",
-   "first_seen": "2026-12-01T15:12+09:00"
-  },
-  {
-   "id": "5b6f89fee1db",
-   "store": "뮤직플랜트",
-   "artist": "Lee Eun Sang (이은상)",
-   "title": "[12/6 ONLINE] 이은상 - 1ST EP [꿈의 정원] (POCAALBUM) 발매기념 팬사인회 이벤트",
-   "url": "https://m.musicplant.co.kr/board/?db=gallery_1&no=1753&mari_mode=view@view",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-06",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": null,
-   "winner_posted": true,
-   "status": "closed",
-   "artist_raw": "이은상",
-   "first_seen": "base@2026-11-30T16:25+09:00"
-  },
-  {
-   "id": "cdaadf4cdef9",
-   "store": "뮤직플랜트",
-   "artist": "Lee Eun Sang (이은상)",
-   "title": "[12/6 SPECIAL EVENT] 이은상 - 1ST EP [꿈의 정원] (POCAALBUM) 발매기념 팬사인회 이벤트",
-   "url": "https://m.musicplant.co.kr/board/?db=gallery_1&no=1752&mari_mode=view@view",
-   "formats": [
-    "대면"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-06",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": null,
-   "winner_posted": true,
-   "status": "closed",
-   "artist_raw": "이은상",
-   "first_seen": "base@2026-11-30T16:25+09:00"
-  },
-  {
-   "id": "aca447f52e4d",
-   "store": "뮤직플랜트",
-   "artist": "Lee Eun Sang (이은상)",
-   "title": "[12/6 OFFLINE] 이은상 - 1ST EP [꿈의 정원] (POCAALBUM) 발매기념 팬사인회 이벤트 당첨자 발표",
-   "url": "https://m.musicplant.co.kr/board/?db=gallery_1&no=1751&mari_mode=view@view",
-   "formats": [
-    "대면"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-06",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": null,
-   "winner_posted": true,
-   "status": "closed",
-   "artist_raw": "이은상",
-   "first_seen": "base@2026-11-30T16:25+09:00"
-  },
   {
    "id": "362d962843fa",
    "store": "위드뮤",
@@ -639,7 +344,7 @@
    "posted": "2026-11-26",
    "winner_posted": false,
    "schedule_src": "image",
-   "status": "open",
+   "status": "closed",
    "artist_raw": "AMPERS&ONE (앰퍼샌드원)",
    "first_seen": "2026-12-04T16:15+09:00"
   },
@@ -663,7 +368,7 @@
    "posted": "2026-12-04",
    "winner_posted": false,
    "schedule_src": "image",
-   "status": "open",
+   "status": "closed",
    "artist_raw": "FANTASY BOYS (판타지보이즈)",
    "first_seen": "2026-12-04T14:59+09:00"
   },
@@ -1115,11 +820,11 @@
    "first_seen": "base@2026-12-06T00:44+09:00"
   },
   {
-   "id": "dd820de10cf7",
+   "id": "0f64b32b0d34",
    "store": "점프업이엔티",
    "artist": "EXO-KASE (엑소 카이세훈)",
-   "title": "[12/12 대면 사인회 EVENT] EXO-KASE - 미니 1집 [Waking Up The City] (Poster Ver.)",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11212&cate_no=48&display_group=1",
+   "title": "EXO-KASE 'Waking Up The City' 발매기념 대면 사인회 EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2128776332112752977",
    "formats": [
     "대면"
    ],
@@ -1135,32 +840,9 @@
    "winner_posted": false,
    "schedule_src": "x",
    "schedule_url": "https://x.com/JumpUp_ent/status/2128776332112752977",
-   "status": "open",
+   "status": "closed",
    "artist_raw": "EXO-KASE",
-   "first_seen": "2026-12-04T18:06+09:00"
-  },
-  {
-   "id": "a459679204a8",
-   "store": "메이크스타",
-   "artist": "LIGHTSUM (라잇썸)",
-   "title": "LIGHTSUM MERRY CHRISTMAS MEET&CALL EVENT",
-   "url": "https://www.makestar.com/product/22829",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-12",
-   "apply_start": "2026-12-04T15:00+09:00",
-   "apply_end": "2026-12-06T23:59+09:00",
-   "winner": "2026-12-07T15:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "status": "open",
-   "artist_raw": "LIGHTSUM (라잇썸)",
-   "first_seen": "2026-12-04T16:15+09:00"
+   "first_seen": "base@2026-12-07T00:44+09:00"
   },
   {
    "id": "97f5077f1e9c",
@@ -1332,29 +1014,6 @@
    "status": "closed",
    "artist_raw": "JAY B",
    "first_seen": "2026-12-01T15:12+09:00"
-  },
-  {
-   "id": "e62133c47c4c",
-   "store": "메이크스타",
-   "artist": "NCT DREAM (엔시티 드림)",
-   "title": "NCT DREAM 'DREAM AFTER DREAM' 발매기념 VIDEO CALL EVENT",
-   "url": "https://www.makestar.com/product/22921",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-13",
-   "apply_start": "2026-12-04T18:00+09:00",
-   "apply_end": "2026-12-06T23:59+09:00",
-   "winner": "2026-12-07T11:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "status": "open",
-   "artist_raw": "NCT DREAM",
-   "first_seen": "2026-12-04T18:06+09:00"
   },
   {
    "id": "5d8e1d83b344",
@@ -1779,30 +1438,6 @@
    "first_seen": "base@2026-11-25T06:07+09:00"
   },
   {
-   "id": "d6357ea597f9",
-   "store": "메이크스타",
-   "artist": "EVNNE (이븐)",
-   "title": "이븐 (EVNNE) 6th Mini Album [on: our noise] SPECIAL OFFLINE&MEET&CALL EVENT",
-   "url": "https://www.makestar.com/product/22584",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-19",
-   "apply_start": "2026-12-04T15:00+09:00",
-   "apply_end": "2026-12-06T23:59+09:00",
-   "winner": "2026-12-07T15:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "status": "open",
-   "artist_raw": "EVNNE (이븐)",
-   "first_seen": "2026-12-04T16:15+09:00"
-  },
-  {
    "id": "88770cc13cb7",
    "store": "점프업이엔티",
    "artist": "TEEN TOP (틴탑)",
@@ -1972,7 +1607,7 @@
    "posted": "2026-12-01",
    "winner_posted": false,
    "schedule_src": "image",
-   "status": "open",
+   "status": "closed",
    "artist_raw": "ONEWE(원위)",
    "first_seen": "2026-12-02T16:25+09:00"
   },
@@ -2337,30 +1972,6 @@
    "first_seen": "2026-11-26T16:12+09:00"
   },
   {
-   "id": "0f09f790c164",
-   "store": "메이크스타",
-   "artist": "82MAJOR (에이티투메이저)",
-   "title": "82MAJOR(82메이저) 2ND SINGLE ALBUM [HEAT] (POCAALBUM) SPECIAL OFFLINE&MEET&CALL EVENT PART.2",
-   "url": "https://www.makestar.com/product/22862",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-27",
-   "apply_start": "2026-12-04T14:00+09:00",
-   "apply_end": "2026-12-06T23:59+09:00",
-   "winner": "2026-12-07T15:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "status": "open",
-   "artist_raw": "82MAJOR",
-   "first_seen": "2026-12-04T14:25+09:00"
-  },
-  {
    "id": "01512086e037",
    "store": "뮤직플랜트",
    "artist": "LNGSHOT (롱샷)",
@@ -2428,29 +2039,6 @@
    "status": "closed",
    "artist_raw": "LNGSHOT(롱샷)",
    "first_seen": "base@2026-12-03T15:19+09:00"
-  },
-  {
-   "id": "f5124c8ccde8",
-   "store": "메이크스타",
-   "artist": "MINHO (민호)",
-   "title": "MINHO 2nd Mini Album 'Make it hot'  FANSIGN & GAME & PHOTO EVENT IN TAIPEI",
-   "url": "https://www.makestar.com/product/22769",
-   "formats": [
-    "대면"
-   ],
-   "overseas": true,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-01",
-   "apply_start": "2026-12-02T18:00+09:00",
-   "apply_end": "2026-12-06T23:59+09:00",
-   "winner": "2026-12-08T17:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "status": "open",
-   "artist_raw": "MINHO (민호)",
-   "first_seen": "2026-12-02T18:25+09:00"
   },
   {
    "id": "f249bfa851ec",
@@ -2743,7 +2331,7 @@
    "posted": "2026-11-23",
    "winner_posted": false,
    "event_date_src": "image",
-   "status": "open",
+   "status": "closed",
    "artist_raw": "KIM JAE JOONG",
    "first_seen": "2026-11-25T17:45+09:00"
   },
@@ -2994,7 +2582,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.0,
+   "seconds": 0.9,
    "status": "ok",
    "found": 12,
    "fansign": 6,
@@ -3004,7 +2592,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.6,
+   "seconds": 1.1,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -3024,17 +2612,17 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 34.4,
+   "seconds": 32.2,
    "status": "ok",
-   "found": 30,
-   "fansign": 10,
+   "found": 29,
+   "fansign": 9,
    "empty_ok": false,
    "count": 5
   },
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 2.2,
+   "seconds": 1.6,
    "status": "ok",
    "found": 10,
    "fansign": 9,
@@ -3044,57 +2632,57 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 25.8,
+   "seconds": 20.9,
    "status": "ok",
    "found": 56,
    "fansign": 43,
    "empty_ok": false,
-   "count": 27
+   "count": 24
   },
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
    "seconds": 0.5,
    "status": "ok",
-   "found": 21,
-   "fansign": 7,
+   "found": 15,
+   "fansign": 2,
    "empty_ok": false,
-   "count": 7
+   "count": 2
   },
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
    "seconds": 1.3,
    "status": "ok",
-   "found": 13,
-   "fansign": 10,
+   "found": 12,
+   "fansign": 9,
    "empty_ok": false,
-   "count": 16
+   "count": 14
   },
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.5,
+   "seconds": 1.4,
    "status": "ok",
    "found": 15,
    "fansign": 11,
    "empty_ok": false,
-   "count": 8
+   "count": 7
   },
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.4,
+   "seconds": 1.3,
    "status": "ok",
    "found": 12,
    "fansign": 12,
    "empty_ok": false,
-   "count": 12
+   "count": 9
   },
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 1.3,
+   "seconds": 1.0,
    "status": "ok",
    "found": 11,
    "fansign": 7,
@@ -3104,17 +2692,17 @@
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 2.1,
+   "seconds": 1.5,
    "status": "ok",
    "found": 60,
    "fansign": 26,
    "empty_ok": false,
-   "count": 19
+   "count": 17
   },
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.7,
+   "seconds": 1.6,
    "status": "ok",
    "found": 20,
    "fansign": 8,
@@ -3134,7 +2722,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 1.7,
+   "seconds": 1.4,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -3144,7 +2732,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 3.8,
+   "seconds": 1.4,
    "status": "empty",
    "found": 2,
    "fansign": 0,
@@ -3154,7 +2742,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 32.7,
+   "seconds": 24.7,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -3164,7 +2752,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 2.6,
+   "seconds": 4.1,
    "status": "empty",
    "found": 310,
    "fansign": 0,
@@ -3174,20 +2762,20 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 2.4,
+   "seconds": 3.8,
    "status": "ok",
    "found": 17,
    "fansign": 12,
    "empty_ok": false,
-   "count": 9
+   "count": 8
   },
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 4.8,
+   "seconds": 17.6,
    "status": "ok",
-   "found": 5,
-   "fansign": 5,
+   "found": 9,
+   "fansign": 9,
    "empty_ok": true,
    "count": 2
   }
