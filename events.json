@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-07T04:52+09:00",
- "took_seconds": 57.6,
+ "checked_at": "2026-12-07T05:48+09:00",
+ "took_seconds": 902.2,
  "events": [
   {
    "id": "362d962843fa",
@@ -126,31 +126,6 @@
    "status": "closed",
    "artist_raw": "Mark Lee Studio",
    "first_seen": "2026-12-02T18:25+09:00"
-  },
-  {
-   "id": "6f55d144757f",
-   "store": "점프업이엔티",
-   "artist": "idntt (아이덴티티)",
-   "title": "idntt <itsnotover> VIDEO CALL EVENT",
-   "url": "https://x.com/JumpUp_ent/status/2128368635026821391",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-09",
-   "apply_start": null,
-   "apply_end": "2026-12-05T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2128368635026821391",
-   "status": "closed",
-   "artist_raw": "idntt",
-   "first_seen": "base@2026-12-06T00:44+09:00"
   },
   {
    "id": "56d9a5156b13",
@@ -446,32 +421,6 @@
    "status": "closed",
    "artist_raw": "WE GO-6",
    "first_seen": "2026-11-25T15:00+09:00"
-  },
-  {
-   "id": "159d50d567d7",
-   "store": "점프업이엔티",
-   "artist": "USPEER (유스피어)",
-   "title": "USPEER (유스피어) - 1st MINI ALBUM [BITE DISTRICT] MEET&CALL EVENT",
-   "url": "https://x.com/JumpUp_ent/status/2127281853161951576",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-11",
-   "apply_start": null,
-   "apply_end": "2026-12-02T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2127281853161951576",
-   "status": "closed",
-   "artist_raw": "USPEER (유스피어)",
-   "first_seen": "base@2026-12-03T00:25+09:00"
   },
   {
    "id": "3d782ad412ec",
@@ -2288,31 +2237,6 @@
    "first_seen": "2026-12-03T15:19+09:00"
   },
   {
-   "id": "fff41e9dd3a7",
-   "store": "프롬스토어",
-   "artist": "KIM JAE JOONG (김재중)",
-   "title": "KIM JAE JOONG 2027 SEASON'S GREETINGS : UNFREEZE CLUB",
-   "url": "https://store.frommyarti.com/bundle/31024",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-16",
-   "apply_start": null,
-   "apply_end": "2026-12-06T23:59+09:00",
-   "winner": null,
-   "posted": "2026-11-23",
-   "winner_posted": false,
-   "event_date_src": "image",
-   "status": "closed",
-   "artist_raw": "KIM JAE JOONG",
-   "first_seen": "2026-11-25T17:45+09:00"
-  },
-  {
    "id": "cbfb12cbfc62",
    "store": "애플뮤직",
    "artist": "NOWZ (나우즈)",
@@ -2569,7 +2493,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.6,
+   "seconds": 1.3,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -2579,7 +2503,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 2.1,
+   "seconds": 1.5,
    "status": "empty",
    "found": 5,
    "fansign": 3,
@@ -2589,7 +2513,7 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 33.8,
+   "seconds": 48.5,
    "status": "ok",
    "found": 29,
    "fansign": 9,
@@ -2609,7 +2533,7 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 26.2,
+   "seconds": 31.8,
    "status": "ok",
    "found": 56,
    "fansign": 43,
@@ -2619,7 +2543,7 @@
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 0.5,
+   "seconds": 0.6,
    "status": "ok",
    "found": 14,
    "fansign": 1,
@@ -2634,12 +2558,12 @@
    "found": 12,
    "fansign": 9,
    "empty_ok": false,
-   "count": 14
+   "count": 12
   },
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.4,
+   "seconds": 1.7,
    "status": "ok",
    "found": 15,
    "fansign": 11,
@@ -2649,7 +2573,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.5,
+   "seconds": 1.7,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -2669,7 +2593,7 @@
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.8,
+   "seconds": 1.9,
    "status": "ok",
    "found": 60,
    "fansign": 26,
@@ -2679,7 +2603,7 @@
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.8,
+   "seconds": 1.6,
    "status": "ok",
    "found": 20,
    "fansign": 8,
@@ -2689,7 +2613,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 1.2,
+   "seconds": 0.8,
    "status": "ok",
    "found": 19,
    "fansign": 1,
@@ -2699,7 +2623,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 1.8,
+   "seconds": 1.6,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -2709,7 +2633,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 3.5,
+   "seconds": 1.4,
    "status": "empty",
    "found": 2,
    "fansign": 0,
@@ -2719,7 +2643,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 25.1,
+   "seconds": 49.6,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -2729,7 +2653,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 5.1,
+   "seconds": 3.4,
    "status": "empty",
    "found": 310,
    "fansign": 0,
@@ -2739,7 +2663,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 3.1,
+   "seconds": 3.0,
    "status": "ok",
    "found": 17,
    "fansign": 12,
@@ -2749,12 +2673,12 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 14.7,
+   "seconds": 7.7,
    "status": "ok",
-   "found": 9,
-   "fansign": 9,
+   "found": 2,
+   "fansign": 2,
    "empty_ok": true,
-   "count": 2
+   "count": 1
   }
  ]
 }
