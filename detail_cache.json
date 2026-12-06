@@ -381,20 +381,6 @@
   "venue": null,
   "last": false
  },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1744&mari_mode=view@view": {
-  "_t": 1796257610.9259157,
-  "event_date": "2026-12-17",
-  "seg_formats": [
-   "대면"
-  ],
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://sound-wave.co.kr/board/free/read.html?no=262184&board_no=1": {
   "_t": 1796485490.1606271,
   "gone": false,
@@ -448,20 +434,6 @@
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1749&mari_mode=view@view": {
   "_t": 1796354777.0683718,
   "event_date": "2026-12-26",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1748&mari_mode=view@view": {
-  "_t": 1796257610.805351,
-  "event_date": "2026-12-26",
-  "seg_formats": [
-   "영상통화"
-  ],
   "gone": false,
   "start": null,
   "end": null,
