@@ -3913,5 +3913,19 @@
   "last": false,
   "public": false,
   "venue": null
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11852/": {
+  "_t": 1796537523.3512099,
+  "images": 2,
+  "apply_start": "2026-12-06T15:00+09:00",
+  "apply_end": "2026-12-08T23:59+09:00",
+  "winner": "2026-12-09T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
  }
 }

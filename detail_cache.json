@@ -815,7 +815,7 @@
   "last": false
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999759&num2=00000&number=236&lock=N": {
-  "_t": 1796492800.5667598,
+  "_t": 1796536647.9247956,
   "gone": false,
   "start": null,
   "end": null,
@@ -1276,6 +1276,16 @@
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11809/": {
   "_t": 1796533287.538975,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11852/": {
+  "_t": 1796536647.9247956,
   "gone": false,
   "start": null,
   "end": null,
