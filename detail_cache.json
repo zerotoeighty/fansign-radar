@@ -160,16 +160,6 @@
   "venue": null,
   "last": false
  },
- "https://dearmymuse.com/product/1203-11-영상통화-팬사인회-allhours올아워즈-미니-6집-unbound-버전-랜덤-출고/6631/category/65/display/1/": {
-  "_t": 1796278786.7847915,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://dearmymuse.com/product/1205-대면-팬사인회-onewe원위-정규-3집-面-unknown-atlas-面-ver/6714/category/65/display/1/": {
   "_t": 1796464446.2094865,
   "gone": false,
@@ -182,16 +172,6 @@
  },
  "https://dearmymuse.com/product/1205-단체-영상통화-팬사인회-onewe원위-정규-3집-面-unknown-atlas-面-ver/6715/category/65/display/1/": {
   "_t": 1796464446.185506,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://dearmymuse.com/product/1203-대면-팬사인회-allhours올아워즈-미니-6집-unbound-버전-랜덤-출고/6630/category/65/display/1/": {
-  "_t": 1796278786.8105152,
   "gone": false,
   "start": null,
   "end": null,
@@ -232,16 +212,6 @@
  },
  "https://store.frommyarti.com/bundle/31024": {
   "_t": 1796510718.520651,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998931&num2=00000&number=685&lock=N": {
-  "_t": 1796278782.37464,
   "gone": false,
   "start": null,
   "end": null,
@@ -722,16 +692,6 @@
  },
  "https://hellolive.tv/ko/detail/1644": {
   "_t": 1796529414.9854047,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://starlikemusic.com/product/video-call-event-1211-정대현jung-dae-hyun-the-2nd-mini-album-puzzlove-pho/1276/category/69/display/1/": {
-  "_t": 1796278787.6294963,
   "gone": false,
   "start": null,
   "end": null,
@@ -1290,6 +1250,64 @@
   "start": null,
   "end": null,
   "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996430&num2=00000": {
+  "_t": 1796540770.4178588,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://everlineshop.com/events/006e39cc-00a9-4763-a88b-978a965faf56": {
+  "_t": 1796540770.4132457,
+  "gone": false,
+  "start": "2026-12-06T00:00+09:00",
+  "end": "2026-12-08T23:59+09:00",
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "대면",
+   "영상통화"
+  ]
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11215&cate_no=48&display_group=1": {
+  "_t": 1796540770.4172714,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11216&cate_no=48&display_group=1": {
+  "_t": 1796540770.415847,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://hellolive.tv/ko/detail/1640": {
+  "_t": 1796540770.415259,
+  "event_date": "2026-12-23",
+  "seg_formats": [
+   "영상통화"
+  ],
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": "2026-12-09T15:00+09:00",
   "public": false,
   "venue": null,
   "last": false

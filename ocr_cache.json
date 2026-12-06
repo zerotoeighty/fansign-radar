@@ -3927,5 +3927,48 @@
   "last": false,
   "public": false,
   "venue": null
+ },
+ "https://everlineshop.com/events/006e39cc-00a9-4763-a88b-978a965faf56": {
+  "_t": 1796541404.8028288,
+  "images": 2,
+  "apply_start": "2026-12-06T15:00+09:00",
+  "apply_end": "2026-12-08T23:59+09:00",
+  "winner": "2026-12-09T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11216&cate_no=48&display_group=1": {
+  "_t": 1796541404.8040473,
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11215&cate_no=48&display_group=1": {
+  "_t": 1796541404.8048375,
+  "images": 3,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996430&num2=00000": {
+  "_t": 1796541404.8080604,
+  "images": 4,
+  "apply_start": "2026-12-06T15:00+09:00",
+  "apply_end": "2026-12-08T23:59+09:00",
+  "winner": "2026-12-09T15:00+09:00",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
  }
 }
