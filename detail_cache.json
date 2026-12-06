@@ -1,6 +1,6 @@
 {
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998933&num2=00000&number=684&lock=N": {
-  "_t": 1796554329.6559002,
+  "_t": 1796600665.7326791,
   "gone": false,
   "start": null,
   "end": null,
@@ -31,7 +31,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996452&num2=00000": {
-  "_t": 1796554331.85204,
+  "_t": 1796600667.194188,
   "gone": false,
   "start": null,
   "end": null,
@@ -61,7 +61,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996470&num2=00000": {
-  "_t": 1796554331.920057,
+  "_t": 1796600667.2416477,
   "gone": false,
   "start": null,
   "end": null,
@@ -71,7 +71,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996471&num2=00000": {
-  "_t": 1796554331.9318957,
+  "_t": 1796600667.4157221,
   "gone": false,
   "start": null,
   "end": null,
@@ -91,7 +91,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996494&num2=00000": {
-  "_t": 1796554331.9510722,
+  "_t": 1796600667.42583,
   "gone": false,
   "start": null,
   "end": null,
@@ -131,7 +131,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996529&num2=00000": {
-  "_t": 1796554332.2440493,
+  "_t": 1796600667.9898727,
   "gone": false,
   "start": null,
   "end": null,
@@ -141,7 +141,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996538&num2=00000": {
-  "_t": 1796554332.2579544,
+  "_t": 1796600668.1502962,
   "gone": false,
   "start": null,
   "end": null,
@@ -151,7 +151,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996519&num2=00000": {
-  "_t": 1796554332.2261693,
+  "_t": 1796600667.4394205,
   "gone": false,
   "start": null,
   "end": null,
@@ -201,7 +201,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11560/": {
-  "_t": 1796554332.5432222,
+  "_t": 1796600668.3821476,
   "gone": false,
   "start": null,
   "end": null,
@@ -211,7 +211,7 @@
   "last": false
  },
  "https://store.frommyarti.com/bundle/31024": {
-  "_t": 1796554332.5631027,
+  "_t": 1796600668.4471695,
   "gone": false,
   "start": null,
   "end": null,
@@ -670,7 +670,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11787/": {
-  "_t": 1796554332.4796886,
+  "_t": 1796600668.1978495,
   "gone": false,
   "start": null,
   "end": null,
@@ -680,7 +680,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11610/": {
-  "_t": 1796554332.5215135,
+  "_t": 1796600668.3168755,
   "gone": false,
   "start": null,
   "end": null,
@@ -823,7 +823,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=262981&board_no=1": {
-  "_t": 1796554329.659144,
+  "_t": 1796600665.7367325,
   "gone": false,
   "start": null,
   "end": null,
@@ -853,7 +853,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1768&mari_mode=view@view": {
-  "_t": 1796554329.6619492,
+  "_t": 1796600665.7367325,
   "event_date": "2026-12-29",
   "gone": false,
   "start": null,
@@ -864,7 +864,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=262980&board_no=1": {
-  "_t": 1796554329.6611655,
+  "_t": 1796600665.7367325,
   "gone": false,
   "start": null,
   "end": null,
@@ -874,7 +874,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1767&mari_mode=view@view": {
-  "_t": 1796554329.6631813,
+  "_t": 1796600665.7387547,
   "event_date": "2026-12-29",
   "seg_formats": [
    "대면"
@@ -888,7 +888,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1766&mari_mode=view@view": {
-  "_t": 1796554330.781539,
+  "_t": 1796600665.7387547,
   "event_date": "2026-12-29",
   "gone": false,
   "start": null,
@@ -1019,7 +1019,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996431&num2=00000": {
-  "_t": 1796554330.9874687,
+  "_t": 1796600667.0469737,
   "gone": false,
   "start": null,
   "end": null,
