@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-06T16:05+09:00",
- "took_seconds": 667.7,
+ "checked_at": "2026-12-06T17:19+09:00",
+ "took_seconds": 834.4,
  "events": [
   {
    "id": "3df92ab166e3",
@@ -145,10 +145,10 @@
    "winner": "2026-12-02T15:00+09:00",
    "posted": null,
    "winner_posted": false,
-   "schedule_src": "image",
    "status": "closed",
    "artist_raw": "FIFTY FIFTY (피프티 피프티)",
-   "first_seen": "2026-11-29T16:04+09:00"
+   "first_seen": "2026-11-29T16:04+09:00",
+   "schedule_src": "image"
   },
   {
    "id": "b772b7d18c0d",
@@ -174,6 +174,32 @@
    "schedule_url": "https://x.com/JumpUp_ent/status/2126921201419444611",
    "status": "closed",
    "artist_raw": "오드유스 (ODD YOUTH)",
+   "first_seen": "base@2026-12-02T01:25+09:00"
+  },
+  {
+   "id": "435bd9ba2868",
+   "store": "점프업이엔티",
+   "artist": "Yves (이브)",
+   "title": "이브(Yves) - 5th EP [Cute & Anxiety] MEET&CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2126919091881759141",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-06",
+   "apply_start": null,
+   "apply_end": "2026-12-01T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2126919091881759141",
+   "status": "closed",
+   "artist_raw": "이브(Yves)",
    "first_seen": "base@2026-12-02T01:25+09:00"
   },
   {
@@ -1408,6 +1434,56 @@
    "first_seen": "2026-12-04T18:06+09:00"
   },
   {
+   "id": "5d8e1d83b344",
+   "store": "점프업이엔티",
+   "artist": "AHOF (아홉)",
+   "title": "[12/13 1:1 영상통화 EVENT] AHOF (아홉) - 미니 3집 [RUN TO YOU] (DIGIPACK Ver.) [앨범9종 중 랜덤1종]",
+   "url": "https://jumpupent.com/product/detail.html?product_no=11216&cate_no=48&display_group=1",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-13",
+   "apply_start": null,
+   "apply_end": "2026-12-08T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2129455806030413864",
+   "status": "open",
+   "artist_raw": "AHOF (아홉)",
+   "first_seen": "2026-12-06T16:05+09:00"
+  },
+  {
+   "id": "e76316345f4f",
+   "store": "점프업이엔티",
+   "artist": "AHOF (아홉)",
+   "title": "[12/13 대면 EVENT] AHOF (아홉) - 미니 3집 [RUN TO YOU] (PHOTOBOOK Ver.) [앨범2종 중 랜덤1종]",
+   "url": "https://jumpupent.com/product/detail.html?product_no=11215&cate_no=48&display_group=1",
+   "formats": [
+    "대면"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-13",
+   "apply_start": null,
+   "apply_end": "2026-12-08T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2129455806030413864",
+   "status": "open",
+   "artist_raw": "AHOF (아홉)",
+   "first_seen": "2026-12-06T16:05+09:00"
+  },
+  {
    "id": "1a2553adc807",
    "store": "퍼스트뮤직",
    "artist": "WHIB (휘브)",
@@ -1457,52 +1533,6 @@
    "first_seen": "2026-12-03T18:25+09:00"
   },
   {
-   "id": "5d8e1d83b344",
-   "store": "점프업이엔티",
-   "artist": "AHOF (아홉)",
-   "title": "[12/13 1:1 영상통화 EVENT] AHOF (아홉) - 미니 3집 [RUN TO YOU] (DIGIPACK Ver.) [앨범9종 중 랜덤1종]",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11216&cate_no=48&display_group=1",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-13",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "unknown",
-   "artist_raw": "AHOF (아홉)",
-   "first_seen": "2026-12-06T16:05+09:00"
-  },
-  {
-   "id": "e76316345f4f",
-   "store": "점프업이엔티",
-   "artist": "AHOF (아홉)",
-   "title": "[12/13 대면 EVENT] AHOF (아홉) - 미니 3집 [RUN TO YOU] (PHOTOBOOK Ver.) [앨범2종 중 랜덤1종]",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11215&cate_no=48&display_group=1",
-   "formats": [
-    "대면"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-13",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "unknown",
-   "artist_raw": "AHOF (아홉)",
-   "first_seen": "2026-12-06T16:05+09:00"
-  },
-  {
    "id": "bed6016ebdd9",
    "store": "위드뮤",
    "artist": "JAY B",
@@ -1546,10 +1576,10 @@
    "winner": "2026-12-09T15:00+09:00",
    "posted": "2026-12-06",
    "winner_posted": false,
+   "schedule_src": "image",
    "status": "open",
    "artist_raw": "튜넥스 (TUNEXX)",
-   "first_seen": "2026-12-06T16:05+09:00",
-   "schedule_src": "image"
+   "first_seen": "2026-12-06T16:05+09:00"
   },
   {
    "id": "2aceb0187e55",
@@ -1616,11 +1646,13 @@
    "venue": null,
    "event_date": "2026-12-18",
    "apply_start": null,
-   "apply_end": null,
+   "apply_end": "2026-12-08T23:59+09:00",
    "winner": null,
    "posted": null,
    "winner_posted": false,
-   "status": "unknown",
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2129441413276500016",
+   "status": "open",
    "artist_raw": "루네이트 (LUN8)",
    "first_seen": "2026-12-06T14:00+09:00"
   },
@@ -1639,11 +1671,13 @@
    "venue": null,
    "event_date": "2026-12-18",
    "apply_start": null,
-   "apply_end": null,
+   "apply_end": "2026-12-08T23:59+09:00",
    "winner": null,
    "posted": null,
    "winner_posted": false,
-   "status": "unknown",
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2129441413276500016",
+   "status": "open",
    "artist_raw": "루네이트 (LUN8)",
    "first_seen": "2026-12-06T14:00+09:00"
   },
@@ -3037,7 +3071,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 0.9,
+   "seconds": 1.5,
    "status": "ok",
    "found": 12,
    "fansign": 6,
@@ -3047,7 +3081,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.1,
+   "seconds": 1.0,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -3057,7 +3091,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.1,
+   "seconds": 1.3,
    "status": "empty",
    "found": 5,
    "fansign": 3,
@@ -3077,7 +3111,7 @@
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 1.2,
+   "seconds": 1.0,
    "status": "ok",
    "found": 10,
    "fansign": 9,
@@ -3087,7 +3121,7 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 20.8,
+   "seconds": 16.9,
    "status": "ok",
    "found": 56,
    "fansign": 43,
@@ -3097,7 +3131,7 @@
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 0.5,
+   "seconds": 0.4,
    "status": "ok",
    "found": 21,
    "fansign": 7,
@@ -3107,17 +3141,17 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.0,
+   "seconds": 1.1,
    "status": "ok",
    "found": 13,
    "fansign": 10,
    "empty_ok": false,
-   "count": 18
+   "count": 19
   },
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.1,
+   "seconds": 1.2,
    "status": "ok",
    "found": 15,
    "fansign": 11,
@@ -3127,7 +3161,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.1,
+   "seconds": 1.2,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -3137,7 +3171,7 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 0.8,
+   "seconds": 1.0,
    "status": "ok",
    "found": 11,
    "fansign": 7,
@@ -3147,7 +3181,7 @@
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.1,
+   "seconds": 1.4,
    "status": "ok",
    "found": 60,
    "fansign": 26,
@@ -3157,7 +3191,7 @@
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.2,
+   "seconds": 1.4,
    "status": "ok",
    "found": 20,
    "fansign": 10,
@@ -3167,7 +3201,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 1.0,
+   "seconds": 0.8,
    "status": "ok",
    "found": 19,
    "fansign": 1,
@@ -3177,7 +3211,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 1.0,
+   "seconds": 1.4,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -3187,7 +3221,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 2.8,
+   "seconds": 3.1,
    "status": "empty",
    "found": 2,
    "fansign": 0,
@@ -3197,7 +3231,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 29.1,
+   "seconds": 25.5,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -3217,7 +3251,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 2.6,
+   "seconds": 2.5,
    "status": "ok",
    "found": 17,
    "fansign": 12,
@@ -3227,7 +3261,7 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 15.0,
+   "seconds": 12.8,
    "status": "ok",
    "found": 9,
    "fansign": 9,
