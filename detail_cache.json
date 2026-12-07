@@ -50,16 +50,6 @@
   "venue": null,
   "last": false
  },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996469&num2=00000": {
-  "_t": 1796372793.1524425,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996470&num2=00000": {
   "_t": 1796600667.2416477,
   "gone": false,
@@ -72,16 +62,6 @@
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996471&num2=00000": {
   "_t": 1796600667.4157221,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996476&num2=00000": {
-  "_t": 1796372793.5125773,
   "gone": false,
   "start": null,
   "end": null,
@@ -613,40 +593,6 @@
   "venue": null,
   "last": false
  },
- "https://everlineshop.com/events/53b23936-8257-4960-979a-3392baf462e5": {
-  "_t": 1796372789.8703432,
-  "gone": false,
-  "start": "2026-12-02T00:00+09:00",
-  "end": "2026-12-04T23:59+09:00",
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false,
-  "formats": [
-   "대면",
-   "영상통화"
-  ]
- },
- "https://starlikemusic.com/product/fan-sign-event-1209-앰퍼샌드원-ampersone-1st-album-pathfinder-episode-ver-r/1281/category/69/display/1/": {
-  "_t": 1796372794.0546389,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://starlikemusic.com/product/11-video-call-event-1209-앰퍼샌드원-ampersone-1st-album-pathfinder-episode-/1279/category/69/display/1/": {
-  "_t": 1796372794.7335892,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11787/": {
   "_t": 1796600668.1978495,
   "gone": false,
@@ -1144,7 +1090,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996430&num2=00000": {
-  "_t": 1796586775.9846048,
+  "_t": 1796632000.2522361,
   "gone": false,
   "start": null,
   "end": null,
@@ -1154,7 +1100,7 @@
   "last": false
  },
  "https://everlineshop.com/events/006e39cc-00a9-4763-a88b-978a965faf56": {
-  "_t": 1796586775.978549,
+  "_t": 1796632000.2484508,
   "gone": false,
   "start": "2026-12-06T00:00+09:00",
   "end": "2026-12-08T23:59+09:00",
@@ -1168,7 +1114,7 @@
   ]
  },
  "https://jumpupent.com/product/detail.html?product_no=11215&cate_no=48&display_group=1": {
-  "_t": 1796586775.9846048,
+  "_t": 1796632000.2522361,
   "gone": false,
   "start": null,
   "end": null,
@@ -1178,7 +1124,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11216&cate_no=48&display_group=1": {
-  "_t": 1796586775.9825916,
+  "_t": 1796632000.2522361,
   "gone": false,
   "start": null,
   "end": null,
@@ -1188,7 +1134,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1640": {
-  "_t": 1796586775.9805746,
+  "_t": 1796632000.2502239,
   "event_date": "2026-12-23",
   "seg_formats": [
    "영상통화"
