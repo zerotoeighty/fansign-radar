@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-07T08:43+09:00",
- "took_seconds": 83.9,
+ "checked_at": "2026-12-07T10:05+09:00",
+ "took_seconds": 55.8,
  "events": [
   {
    "id": "362d962843fa",
@@ -2237,31 +2237,6 @@
    "first_seen": "2026-12-03T15:19+09:00"
   },
   {
-   "id": "fff41e9dd3a7",
-   "store": "프롬스토어",
-   "artist": "KIM JAE JOONG (김재중)",
-   "title": "KIM JAE JOONG 2027 SEASON'S GREETINGS : UNFREEZE CLUB",
-   "url": "https://store.frommyarti.com/bundle/31024",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-16",
-   "apply_start": null,
-   "apply_end": "2026-12-06T23:59+09:00",
-   "winner": null,
-   "posted": "2026-11-23",
-   "winner_posted": false,
-   "event_date_src": "image",
-   "status": "closed",
-   "artist_raw": "KIM JAE JOONG",
-   "first_seen": "2026-11-25T17:45+09:00"
-  },
-  {
    "id": "cbfb12cbfc62",
    "store": "애플뮤직",
    "artist": "NOWZ (나우즈)",
@@ -2434,30 +2409,6 @@
    "first_seen": "2026-12-03T15:19+09:00"
   },
   {
-   "id": "8a1b323b0872",
-   "store": "애플뮤직",
-   "artist": "XLOV (엑스러브)",
-   "title": "엑스러브 (XLOV) 카페이벤트 공지 [오프라인]",
-   "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996434&num2=00000",
-   "formats": [
-    "대면"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": null,
-   "apply_start": "2026-12-04T10:30+09:00",
-   "apply_end": "2026-12-06T22:00+09:00",
-   "winner": null,
-   "posted": "2026-12-03",
-   "winner_posted": false,
-   "schedule_src": "image",
-   "status": "closed",
-   "artist_raw": "엑스러브 (XLOV)",
-   "first_seen": "2026-12-03T12:25+09:00"
-  },
-  {
    "id": "41dece620f3f",
    "store": "헬로라이브",
    "artist": "EPTS",
@@ -2508,7 +2459,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.1,
+   "seconds": 0.9,
    "status": "ok",
    "found": 12,
    "fansign": 6,
@@ -2518,7 +2469,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.4,
+   "seconds": 1.2,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -2528,7 +2479,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 2.1,
+   "seconds": 1.3,
    "status": "empty",
    "found": 5,
    "fansign": 3,
@@ -2538,7 +2489,7 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 28.7,
+   "seconds": 30.6,
    "status": "ok",
    "found": 29,
    "fansign": 9,
@@ -2548,7 +2499,7 @@
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 2.2,
+   "seconds": 1.2,
    "status": "ok",
    "found": 10,
    "fansign": 9,
@@ -2558,7 +2509,7 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 26.5,
+   "seconds": 22.2,
    "status": "ok",
    "found": 56,
    "fansign": 43,
@@ -2568,7 +2519,7 @@
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 0.6,
+   "seconds": 0.5,
    "status": "ok",
    "found": 14,
    "fansign": 1,
@@ -2578,7 +2529,7 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.4,
+   "seconds": 1.1,
    "status": "ok",
    "found": 12,
    "fansign": 9,
@@ -2588,7 +2539,7 @@
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.7,
+   "seconds": 1.3,
    "status": "ok",
    "found": 15,
    "fansign": 11,
@@ -2598,7 +2549,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.5,
+   "seconds": 1.2,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -2608,26 +2559,27 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 64.9,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='www.kpop2gether.com', port=443): Max retries exceeded with url: /board/board.html?code=912enter_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='w",
-   "count": 0,
-   "carried": 3
+   "seconds": 1.0,
+   "status": "ok",
+   "found": 11,
+   "fansign": 7,
+   "empty_ok": false,
+   "count": 3
   },
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 2.3,
+   "seconds": 1.4,
    "status": "ok",
-   "found": 60,
-   "fansign": 26,
+   "found": 36,
+   "fansign": 17,
    "empty_ok": false,
-   "count": 17
+   "count": 16
   },
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.9,
+   "seconds": 1.6,
    "status": "ok",
    "found": 20,
    "fansign": 8,
@@ -2637,7 +2589,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 1.6,
+   "seconds": 0.4,
    "status": "ok",
    "found": 19,
    "fansign": 1,
@@ -2647,7 +2599,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 2.2,
+   "seconds": 1.5,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -2657,7 +2609,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 1.9,
+   "seconds": 1.5,
    "status": "empty",
    "found": 2,
    "fansign": 0,
@@ -2667,7 +2619,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 36.7,
+   "seconds": 33.6,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -2677,7 +2629,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 6.5,
+   "seconds": 3.8,
    "status": "empty",
    "found": 310,
    "fansign": 0,
@@ -2687,7 +2639,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 1.8,
+   "seconds": 3.2,
    "status": "ok",
    "found": 17,
    "fansign": 12,
@@ -2697,12 +2649,12 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 14.0,
+   "seconds": 7.1,
    "status": "ok",
-   "found": 5,
-   "fansign": 5,
+   "found": 2,
+   "fansign": 2,
    "empty_ok": true,
-   "count": 2
+   "count": 1
   }
  ]
 }
