@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-08T05:25+09:00",
- "took_seconds": 51.1,
+ "checked_at": "2026-12-08T05:54+09:00",
+ "took_seconds": 53.5,
  "events": [
   {
    "id": "6d500c577d49",
@@ -101,6 +101,31 @@
    "status": "closed",
    "artist_raw": "Mark Lee Studio",
    "first_seen": "2026-12-02T18:25+09:00"
+  },
+  {
+   "id": "6f55d144757f",
+   "store": "점프업이엔티",
+   "artist": "idntt (아이덴티티)",
+   "title": "idntt <itsnotover> VIDEO CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2128368635026821391",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-09",
+   "apply_start": null,
+   "apply_end": "2026-12-05T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2128368635026821391",
+   "status": "closed",
+   "artist_raw": "idntt",
+   "first_seen": "base@2026-12-06T00:44+09:00"
   },
   {
    "id": "56d9a5156b13",
@@ -818,6 +843,32 @@
    "status": "closed",
    "artist_raw": "8TURN (에잇턴)",
    "first_seen": "2026-12-02T15:05+09:00"
+  },
+  {
+   "id": "ce01a83aab1f",
+   "store": "점프업이엔티",
+   "artist": "USPEER (유스피어)",
+   "title": "USPEER (유스피어) - 1st MINI ALBUM [BITE DISTRICT] MEET&CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2128368635399774410",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-12",
+   "apply_start": null,
+   "apply_end": "2026-12-05T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2128368635399774410",
+   "status": "closed",
+   "artist_raw": "USPEER (유스피어)",
+   "first_seen": "base@2026-12-06T00:44+09:00"
   },
   {
    "id": "0f64b32b0d34",
@@ -1539,6 +1590,32 @@
    "first_seen": "base@2026-11-25T06:07+09:00"
   },
   {
+   "id": "25258ebfce3a",
+   "store": "점프업이엔티",
+   "artist": "ChRocktikal (크록티칼)",
+   "title": "ChRocktikal (크록티칼) 1st Mini Album [Bloom & Gloom] MEET&CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2128398846271123508",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-19",
+   "apply_start": null,
+   "apply_end": "2026-12-03T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2128398846271123508",
+   "status": "closed",
+   "artist_raw": "ChRocktikal (크록티칼)",
+   "first_seen": "base@2026-12-04T00:24+09:00"
+  },
+  {
    "id": "484fee687296",
    "store": "퍼스트뮤직",
    "artist": "JUSTB (저스트비)",
@@ -1651,11 +1728,13 @@
    "venue": null,
    "event_date": "2026-12-19",
    "apply_start": null,
-   "apply_end": null,
+   "apply_end": "2026-12-08T23:59+09:00",
    "winner": null,
    "posted": null,
    "winner_posted": false,
-   "status": "unknown",
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2128731024398156244",
+   "status": "open",
    "artist_raw": "틴탑 (TEEN TOP)",
    "first_seen": "2026-12-04T16:15+09:00"
   },
@@ -1674,11 +1753,13 @@
    "venue": null,
    "event_date": "2026-12-19",
    "apply_start": null,
-   "apply_end": null,
+   "apply_end": "2026-12-08T23:59+09:00",
    "winner": null,
    "posted": null,
    "winner_posted": false,
-   "status": "unknown",
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2128731024398156244",
+   "status": "open",
    "artist_raw": "틴탑 (TEEN TOP)",
    "first_seen": "2026-12-04T16:15+09:00"
   },
@@ -1697,11 +1778,13 @@
    "venue": null,
    "event_date": "2026-12-19",
    "apply_start": null,
-   "apply_end": null,
+   "apply_end": "2026-12-08T23:59+09:00",
    "winner": null,
    "posted": null,
    "winner_posted": false,
-   "status": "unknown",
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2128731024398156244",
+   "status": "open",
    "artist_raw": "틴탑 (TEEN TOP)",
    "first_seen": "2026-12-04T16:15+09:00"
   },
@@ -2943,7 +3026,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.0,
+   "seconds": 0.7,
    "status": "ok",
    "found": 12,
    "fansign": 7,
@@ -2953,7 +3036,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.0,
+   "seconds": 1.2,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -2963,7 +3046,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.1,
+   "seconds": 2.6,
    "status": "empty",
    "found": 8,
    "fansign": 5,
@@ -2973,14 +3056,12 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 26.4,
-   "status": "parse_error",
-   "found": 0,
-   "fansign": 0,
+   "seconds": 31.5,
+   "status": "ok",
+   "found": 32,
+   "fansign": 11,
    "empty_ok": false,
-   "carried": 7,
-   "count": 7,
-   "message": "목록 구조를 못 찾았어요 (사이트가 바뀌었을 수 있어요)"
+   "count": 7
   },
   {
    "store": "뮤직아트",
@@ -2995,7 +3076,7 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 21.0,
+   "seconds": 24.0,
    "status": "ok",
    "found": 58,
    "fansign": 42,
@@ -3005,7 +3086,7 @@
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 0.4,
+   "seconds": 0.5,
    "status": "ok",
    "found": 17,
    "fansign": 2,
@@ -3015,17 +3096,17 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.0,
+   "seconds": 1.2,
    "status": "ok",
    "found": 16,
    "fansign": 13,
    "empty_ok": false,
-   "count": 15
+   "count": 18
   },
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.1,
+   "seconds": 1.9,
    "status": "ok",
    "found": 15,
    "fansign": 10,
@@ -3035,7 +3116,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.2,
+   "seconds": 1.4,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -3045,7 +3126,7 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 0.8,
+   "seconds": 1.1,
    "status": "ok",
    "found": 11,
    "fansign": 7,
@@ -3055,7 +3136,7 @@
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.3,
+   "seconds": 1.7,
    "status": "ok",
    "found": 38,
    "fansign": 18,
@@ -3065,7 +3146,7 @@
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.2,
+   "seconds": 1.8,
    "status": "ok",
    "found": 20,
    "fansign": 10,
@@ -3075,7 +3156,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 0.5,
+   "seconds": 1.1,
    "status": "ok",
    "found": 19,
    "fansign": 1,
@@ -3085,7 +3166,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 1.1,
+   "seconds": 2.0,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -3105,7 +3186,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 29.4,
+   "seconds": 28.3,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -3115,7 +3196,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 3.0,
+   "seconds": 2.7,
    "status": "empty",
    "found": 309,
    "fansign": 0,
@@ -3125,7 +3206,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 2.7,
+   "seconds": 2.0,
    "status": "ok",
    "found": 17,
    "fansign": 13,
@@ -3135,7 +3216,7 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 7.0,
+   "seconds": 12.6,
    "status": "ok",
    "found": 6,
    "fansign": 6,
