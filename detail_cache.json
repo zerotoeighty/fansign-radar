@@ -412,17 +412,6 @@
   "venue": null,
   "last": false
  },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1746&mari_mode=view@view": {
-  "_t": 1796347663.0044947,
-  "event_date": "2026-12-04",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996439&num2=00000": {
   "_t": 1796554331.043237,
   "gone": false,
@@ -1233,6 +1222,16 @@
   "start": null,
   "end": null,
   "winner": "2026-12-09T15:00+09:00",
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996429&num2=00000": {
+  "_t": 1796610174.401559,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
   "public": false,
   "venue": null,
   "last": false
