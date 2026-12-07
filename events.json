@@ -1,32 +1,7 @@
 {
- "checked_at": "2026-12-07T23:25+09:00",
- "took_seconds": 87.2,
+ "checked_at": "2026-12-08T00:01+09:00",
+ "took_seconds": 917.5,
  "events": [
-  {
-   "id": "362d962843fa",
-   "store": "위드뮤",
-   "artist": "BOYNEXTDOOR (보이넥스트도어)",
-   "title": "(261207) BOYNEXTDOOR 1st Studio Album Repackage [HOME: DELUXE] 발매 기념 팬사인회 이벤트 안내",
-   "url": "https://withmuu.com/goods/event_sale.php?sno=1594&type=ing",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-07",
-   "apply_start": "2026-09-30T11:00+09:00",
-   "apply_end": "2026-10-02T23:59+09:00",
-   "winner": "2026-10-03T18:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "image",
-   "status": "closed",
-   "artist_raw": "BOYNEXTDOOR",
-   "first_seen": "base@2026-11-25T06:07+09:00"
-  },
   {
    "id": "6d500c577d49",
    "store": "위드뮤",
@@ -595,7 +570,7 @@
    "posted": null,
    "winner_posted": false,
    "schedule_src": "image",
-   "status": "open",
+   "status": "closed",
    "artist_raw": "NEXZ(넥스지)",
    "first_seen": "2026-12-05T10:18+09:00"
   },
@@ -967,17 +942,18 @@
    "posted": "2026-12-02",
    "winner_posted": false,
    "schedule_src": "image",
-   "status": "open",
+   "status": "closed",
    "artist_raw": "CRAVITY (크래비티)",
    "first_seen": "2026-12-03T17:25+09:00"
   },
   {
-   "id": "139a1caa08f7",
+   "id": "d0ae95669b38",
    "store": "점프업이엔티",
    "artist": "tripleS (트리플에스)",
-   "title": "[12/12 1:1 영상통화 EVENT] tripleS (트리플에스) [LOVE&POP] pt.1 (Objekt Music Album)",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11214&cate_no=48&display_group=1",
+   "title": "tripleS <LOVE&POP> pt.1 MEET&CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2129094359144681670",
    "formats": [
+    "대면",
     "영상통화"
    ],
    "overseas": false,
@@ -992,34 +968,9 @@
    "winner_posted": false,
    "schedule_src": "x",
    "schedule_url": "https://x.com/JumpUp_ent/status/2129094359144681670",
-   "status": "open",
-   "artist_raw": "tripleS (트리플에스)",
-   "first_seen": "2026-12-05T16:05+09:00"
-  },
-  {
-   "id": "dce7d9cd25e6",
-   "store": "점프업이엔티",
-   "artist": "tripleS (트리플에스)",
-   "title": "[12/12 대면 EVENT] tripleS (트리플에스) [LOVE&POP] pt.1 (Objekt Music Album)",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11213&cate_no=48&display_group=1",
-   "formats": [
-    "대면"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-12",
-   "apply_start": null,
-   "apply_end": "2026-12-07T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2129094359144681670",
-   "status": "open",
-   "artist_raw": "tripleS (트리플에스)",
-   "first_seen": "2026-12-05T16:05+09:00"
+   "status": "closed",
+   "artist_raw": "tripleS",
+   "first_seen": "base@2026-12-08T00:01+09:00"
   },
   {
    "id": "a42347072030",
@@ -2033,7 +1984,7 @@
    "posted": null,
    "winner_posted": false,
    "schedule_src": "image",
-   "status": "open",
+   "status": "closed",
    "artist_raw": "AND2BLE (앤더블)",
    "first_seen": "2026-12-05T11:25+09:00"
   },
@@ -2602,7 +2553,7 @@
    "winner": null,
    "posted": null,
    "winner_posted": false,
-   "status": "open",
+   "status": "closed",
    "artist_raw": "ASC2NT (어센트)",
    "first_seen": "2026-12-05T16:05+09:00"
   },
@@ -3101,7 +3052,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.3,
+   "seconds": 1.1,
    "status": "ok",
    "found": 12,
    "fansign": 7,
@@ -3111,7 +3062,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.3,
+   "seconds": 1.1,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -3121,7 +3072,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.8,
+   "seconds": 1.6,
    "status": "empty",
    "found": 8,
    "fansign": 5,
@@ -3131,7 +3082,7 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 31.2,
+   "seconds": 28.5,
    "status": "ok",
    "found": 32,
    "fansign": 11,
@@ -3141,7 +3092,7 @@
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 1.3,
+   "seconds": 1.4,
    "status": "ok",
    "found": 10,
    "fansign": 9,
@@ -3151,17 +3102,17 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 23.5,
+   "seconds": 19.2,
    "status": "ok",
-   "found": 61,
-   "fansign": 45,
+   "found": 58,
+   "fansign": 42,
    "empty_ok": false,
-   "count": 26
+   "count": 25
   },
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 0.4,
+   "seconds": 0.5,
    "status": "ok",
    "found": 17,
    "fansign": 2,
@@ -3171,17 +3122,17 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.0,
+   "seconds": 1.1,
    "status": "ok",
-   "found": 18,
-   "fansign": 15,
+   "found": 16,
+   "fansign": 13,
    "empty_ok": false,
-   "count": 20
+   "count": 19
   },
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.2,
+   "seconds": 1.3,
    "status": "ok",
    "found": 15,
    "fansign": 10,
@@ -3191,7 +3142,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.0,
+   "seconds": 1.2,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -3201,16 +3152,17 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 64.8,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='www.kpop2gether.com', port=443): Max retries exceeded with url: /board/board.html?code=912enter_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='w",
-   "count": 0,
-   "carried": 4
+   "seconds": 1.1,
+   "status": "ok",
+   "found": 11,
+   "fansign": 7,
+   "empty_ok": false,
+   "count": 4
   },
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.0,
+   "seconds": 1.3,
    "status": "ok",
    "found": 38,
    "fansign": 18,
@@ -3220,7 +3172,7 @@
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.2,
+   "seconds": 1.5,
    "status": "ok",
    "found": 20,
    "fansign": 10,
@@ -3230,7 +3182,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 0.7,
+   "seconds": 0.3,
    "status": "ok",
    "found": 19,
    "fansign": 1,
@@ -3240,7 +3192,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 1.2,
+   "seconds": 1.3,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -3260,7 +3212,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 34.9,
+   "seconds": 34.5,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -3270,7 +3222,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 2.6,
+   "seconds": 3.8,
    "status": "empty",
    "found": 309,
    "fansign": 0,
@@ -3280,7 +3232,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 2.3,
+   "seconds": 3.6,
    "status": "ok",
    "found": 17,
    "fansign": 13,
@@ -3290,7 +3242,7 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 15.1,
+   "seconds": 10.5,
    "status": "ok",
    "found": 9,
    "fansign": 9,
