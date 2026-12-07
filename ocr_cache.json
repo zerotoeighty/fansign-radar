@@ -3458,7 +3458,7 @@
   "venue": null
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999759&num2=00000&number=236&lock=N": {
-  "_t": 1796534070.4904976,
+  "_t": 1796622072.0969427,
   "images": 1,
   "formats": [
    "대면",
@@ -3899,7 +3899,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1771&mari_mode=view@view": {
-  "_t": 1796534070.5021086,
+  "_t": 1796622072.1148164,
   "images": 2,
   "formats": [],
   "last": false,
@@ -3907,7 +3907,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1770&mari_mode=view@view": {
-  "_t": 1796534070.5021086,
+  "_t": 1796622072.1148164,
   "images": 1,
   "formats": [],
   "last": false,
@@ -3977,6 +3977,49 @@
   "apply_start": "2026-12-07T11:00+09:00",
   "apply_end": "2026-12-09T23:59+09:00",
   "winner": "2026-12-10T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/6ef1d533-2ea1-48c7-8226-03bd02357af0": {
+  "_t": 1796622072.1070108,
+  "images": 2,
+  "apply_start": "2026-12-07T14:00+09:00",
+  "apply_end": "2026-12-09T11:59+09:00",
+  "winner": "2026-12-09T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1777&mari_mode=view@view": {
+  "_t": 1796622072.1090252,
+  "images": 4,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1776&mari_mode=view@view": {
+  "_t": 1796622072.1090252,
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999758&num2=00000&number=237&lock=N": {
+  "_t": 1796622072.1148164,
+  "images": 1,
+  "apply_start": "2026-12-07T01:00+09:00",
+  "apply_end": "2026-12-09T23:59+09:00",
   "formats": [
    "대면",
    "영상통화"

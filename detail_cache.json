@@ -261,7 +261,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11630/": {
-  "_t": 1796575665.7572627,
+  "_t": 1796621183.9952245,
   "gone": false,
   "start": null,
   "end": null,
@@ -342,7 +342,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996442&num2=00000": {
-  "_t": 1796575665.7552416,
+  "_t": 1796621183.9732146,
   "gone": false,
   "start": null,
   "end": null,
@@ -352,7 +352,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=262184&board_no=1": {
-  "_t": 1796575665.7532144,
+  "_t": 1796621182.1138425,
   "gone": false,
   "start": null,
   "end": null,
@@ -362,7 +362,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996441&num2=00000": {
-  "_t": 1796575665.7552416,
+  "_t": 1796621183.6227126,
   "gone": false,
   "start": null,
   "end": null,
@@ -604,7 +604,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1644": {
-  "_t": 1796575665.7511978,
+  "_t": 1796621182.11053,
   "gone": false,
   "start": null,
   "end": null,
@@ -1217,6 +1217,52 @@
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996429&num2=00000": {
   "_t": 1796610174.401559,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1777&mari_mode=view@view": {
+  "_t": 1796621182.1138425,
+  "event_date": "2026-12-22",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1776&mari_mode=view@view": {
+  "_t": 1796621182.1158564,
+  "event_date": "2026-12-22",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://everlineshop.com/events/6ef1d533-2ea1-48c7-8226-03bd02357af0": {
+  "_t": 1796621182.108517,
+  "gone": false,
+  "start": "2026-12-07T00:00+09:00",
+  "end": "2026-12-09T23:59+09:00",
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "대면",
+   "영상통화"
+  ]
+ },
+ "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999758&num2=00000&number=237&lock=N": {
+  "_t": 1796621182.1178782,
   "gone": false,
   "start": null,
   "end": null,

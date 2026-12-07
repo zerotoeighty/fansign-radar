@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-07T13:07+09:00",
- "took_seconds": 42.5,
+ "checked_at": "2026-12-07T14:25+09:00",
+ "took_seconds": 929.2,
  "events": [
   {
    "id": "362d962843fa",
@@ -126,6 +126,31 @@
    "status": "closed",
    "artist_raw": "Mark Lee Studio",
    "first_seen": "2026-12-02T18:25+09:00"
+  },
+  {
+   "id": "6f55d144757f",
+   "store": "점프업이엔티",
+   "artist": "idntt (아이덴티티)",
+   "title": "idntt <itsnotover> VIDEO CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2128368635026821391",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-09",
+   "apply_start": null,
+   "apply_end": "2026-12-05T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2128368635026821391",
+   "status": "closed",
+   "artist_raw": "idntt",
+   "first_seen": "base@2026-12-06T00:44+09:00"
   },
   {
    "id": "56d9a5156b13",
@@ -421,6 +446,32 @@
    "status": "closed",
    "artist_raw": "WE GO-6",
    "first_seen": "2026-11-25T15:00+09:00"
+  },
+  {
+   "id": "159d50d567d7",
+   "store": "점프업이엔티",
+   "artist": "USPEER (유스피어)",
+   "title": "USPEER (유스피어) - 1st MINI ALBUM [BITE DISTRICT] MEET&CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2127281853161951576",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-11",
+   "apply_start": null,
+   "apply_end": "2026-12-02T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2127281853161951576",
+   "status": "closed",
+   "artist_raw": "USPEER (유스피어)",
+   "first_seen": "base@2026-12-03T00:25+09:00"
   },
   {
    "id": "3d782ad412ec",
@@ -1063,6 +1114,30 @@
    "status": "open",
    "artist_raw": "크래비티 (CRAVITY)",
    "first_seen": "2026-12-07T11:22+09:00"
+  },
+  {
+   "id": "bc544faa516b",
+   "store": "에버라인",
+   "artist": "JUNG DAE HYUN (정대현)",
+   "title": "[261213] JUNG DAE HYUN 2nd Mini Album [PUZZL(OV)E] 사인회 이벤트",
+   "url": "https://everlineshop.com/events/6ef1d533-2ea1-48c7-8226-03bd02357af0",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-13",
+   "apply_start": "2026-12-07T00:00+09:00",
+   "apply_end": "2026-12-09T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "JUNG DAE HYUN",
+   "first_seen": "2026-12-07T14:25+09:00"
   },
   {
    "id": "57b8e5ad0c07",
@@ -1709,6 +1784,52 @@
    "first_seen": "2026-11-26T15:00+09:00"
   },
   {
+   "id": "167adae30466",
+   "store": "뮤직플랜트",
+   "artist": "ALPHA DRIVE ONE (알파드라이브원)",
+   "title": "[12/22 ONLINE] ALPHA DRIVE ONE 2ND MINI ALBUM [UNBREAKABLE : 少年BEAST] 발매 기념 팬 사인회 이벤트 당첨자 발표",
+   "url": "https://m.musicplant.co.kr/board/?db=gallery_1&no=1777&mari_mode=view@view",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-22",
+   "apply_start": null,
+   "apply_end": null,
+   "winner": null,
+   "posted": null,
+   "winner_posted": true,
+   "status": "closed",
+   "artist_raw": "ALPHA DRIVE ONE",
+   "first_seen": "base@2026-12-07T14:25+09:00"
+  },
+  {
+   "id": "f4e2fe1ba88f",
+   "store": "뮤직플랜트",
+   "artist": "ALPHA DRIVE ONE (알파드라이브원)",
+   "title": "[12/22 OFFLINE] ALPHA DRIVE ONE 2ND MINI ALBUM 'UNBREAKABLE : 少年BEAST' 발매기념 팬사인회 이벤트 당첨자 발표",
+   "url": "https://m.musicplant.co.kr/board/?db=gallery_1&no=1776&mari_mode=view@view",
+   "formats": [
+    "대면"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-22",
+   "apply_start": null,
+   "apply_end": null,
+   "winner": null,
+   "posted": null,
+   "winner_posted": true,
+   "status": "closed",
+   "artist_raw": "ALPHA DRIVE ONE",
+   "first_seen": "base@2026-12-07T14:25+09:00"
+  },
+  {
    "id": "91edaffda751",
    "store": "헬로라이브",
    "artist": "ARTMS (아르테미스)",
@@ -1825,6 +1946,31 @@
    "status": "closed",
    "artist_raw": "82MAJOR",
    "first_seen": "base@2026-11-25T06:07+09:00"
+  },
+  {
+   "id": "ae76d84d7b08",
+   "store": "케이팝투게더",
+   "artist": "LEECHANGSUB (이창섭)",
+   "title": "[1226] 이창섭 - 3rd Mini Album [Lee;Make (Fragmenta Amoris)] 영상통화 & 대면 포토카드 사인회 이벤트",
+   "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999758&num2=00000&number=237&lock=N",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-26",
+   "apply_start": "2026-12-07T01:00+09:00",
+   "apply_end": "2026-12-09T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "이창섭",
+   "first_seen": "2026-12-07T14:25+09:00",
+   "schedule_src": "image"
   },
   {
    "id": "ffd5a28203d9",
@@ -2512,14 +2658,14 @@
    "seconds": 1.2,
    "status": "ok",
    "found": 12,
-   "fansign": 6,
+   "fansign": 7,
    "empty_ok": false,
-   "count": 2
+   "count": 3
   },
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.2,
+   "seconds": 1.5,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -2529,7 +2675,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.6,
+   "seconds": 1.7,
    "status": "empty",
    "found": 5,
    "fansign": 3,
@@ -2539,7 +2685,7 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 27.6,
+   "seconds": 28.6,
    "status": "ok",
    "found": 30,
    "fansign": 9,
@@ -2549,7 +2695,7 @@
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 1.4,
+   "seconds": 1.8,
    "status": "ok",
    "found": 10,
    "fansign": 9,
@@ -2559,7 +2705,7 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 18.7,
+   "seconds": 25.6,
    "status": "ok",
    "found": 57,
    "fansign": 43,
@@ -2569,7 +2715,7 @@
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 0.8,
+   "seconds": 0.5,
    "status": "ok",
    "found": 16,
    "fansign": 1,
@@ -2579,17 +2725,17 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.2,
+   "seconds": 1.4,
    "status": "ok",
    "found": 12,
    "fansign": 9,
    "empty_ok": false,
-   "count": 12
+   "count": 14
   },
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.2,
+   "seconds": 1.6,
    "status": "ok",
    "found": 15,
    "fansign": 10,
@@ -2599,27 +2745,27 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.2,
+   "seconds": 1.6,
    "status": "ok",
    "found": 12,
    "fansign": 12,
    "empty_ok": false,
-   "count": 9
+   "count": 11
   },
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 0.9,
+   "seconds": 1.3,
    "status": "ok",
    "found": 11,
    "fansign": 7,
    "empty_ok": false,
-   "count": 3
+   "count": 4
   },
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.3,
+   "seconds": 1.7,
    "status": "ok",
    "found": 38,
    "fansign": 18,
@@ -2629,7 +2775,7 @@
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.4,
+   "seconds": 1.7,
    "status": "ok",
    "found": 20,
    "fansign": 10,
@@ -2639,7 +2785,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 0.7,
+   "seconds": 1.0,
    "status": "ok",
    "found": 19,
    "fansign": 1,
@@ -2649,7 +2795,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 1.2,
+   "seconds": 1.9,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -2659,7 +2805,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 2.3,
+   "seconds": 2.0,
    "status": "empty",
    "found": 2,
    "fansign": 0,
@@ -2669,7 +2815,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 25.5,
+   "seconds": 33.3,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -2679,7 +2825,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 3.6,
+   "seconds": 6.0,
    "status": "empty",
    "found": 309,
    "fansign": 0,
@@ -2689,7 +2835,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 2.5,
+   "seconds": 3.6,
    "status": "ok",
    "found": 17,
    "fansign": 12,
@@ -2699,7 +2845,7 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 17.5,
+   "seconds": 17.9,
    "status": "ok",
    "found": 8,
    "fansign": 8,
