@@ -678,7 +678,7 @@
   "last": false
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999759&num2=00000&number=236&lock=N": {
-  "_t": 1796582942.834364,
+  "_t": 1796628377.7101717,
   "gone": false,
   "start": null,
   "end": null,
@@ -1134,7 +1134,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11852/": {
-  "_t": 1796582942.834364,
+  "_t": 1796628377.7121902,
   "gone": false,
   "start": null,
   "end": null,
@@ -1349,6 +1349,56 @@
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11795/": {
   "_t": 1796623903.9344761,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=263140&board_no=1": {
+  "_t": 1796628377.7101717,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://hellolive.tv/ko/detail/1653": {
+  "_t": 1796628377.7081518,
+  "event_date": "2026-12-20",
+  "seg_formats": [
+   "대면",
+   "영상통화"
+  ],
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": "2026-12-10T17:00+09:00",
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://hellolive.tv/ko/detail/1646": {
+  "_t": 1796628377.7081518,
+  "event_date": "2026-12-15",
+  "seg_formats": [
+   "대면",
+   "영상통화"
+  ],
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": "2026-12-10T16:00+09:00",
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://store.frommyarti.com/bundle/31318": {
+  "_t": 1796628377.7142134,
   "gone": false,
   "start": null,
   "end": null,
