@@ -707,20 +707,6 @@
   "venue": null,
   "last": false
  },
- "https://everlineshop.com/events/82b22505-9676-4480-b6ed-124511fc57e1": {
-  "_t": 1796364030.3624833,
-  "gone": false,
-  "start": "2026-12-03T00:00+09:00",
-  "end": "2026-12-04T23:59+09:00",
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false,
-  "formats": [
-   "대면",
-   "영상통화"
-  ]
- },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1764&mari_mode=view@view": {
   "_t": 1796590138.0396974,
   "event_date": "2026-12-24",
@@ -1093,7 +1079,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1771&mari_mode=view@view": {
-  "_t": 1796579097.0610654,
+  "_t": 1796623902.6586487,
   "event_date": "2026-12-26",
   "seg_formats": [
    "대면"
@@ -1107,7 +1093,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1770&mari_mode=view@view": {
-  "_t": 1796579097.0630784,
+  "_t": 1796623902.6808403,
   "event_date": "2026-12-26",
   "gone": false,
   "start": null,
@@ -1118,7 +1104,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11200&cate_no=48&display_group=1": {
-  "_t": 1796579097.059051,
+  "_t": 1796623902.4398205,
   "gone": false,
   "start": null,
   "end": null,
@@ -1128,7 +1114,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11199&cate_no=48&display_group=1": {
-  "_t": 1796579097.0610654,
+  "_t": 1796623902.6445346,
   "gone": false,
   "start": null,
   "end": null,
@@ -1138,7 +1124,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11809/": {
-  "_t": 1796579097.065099,
+  "_t": 1796623903.0313337,
   "gone": false,
   "start": null,
   "end": null,
@@ -1263,6 +1249,106 @@
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999758&num2=00000&number=237&lock=N": {
   "_t": 1796621182.1178782,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11220&cate_no=48&display_group=1": {
+  "_t": 1796623900.3947628,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11222&cate_no=48&display_group=1": {
+  "_t": 1796623900.3947628,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11221&cate_no=48&display_group=1": {
+  "_t": 1796623900.3988063,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11217&cate_no=48&display_group=1": {
+  "_t": 1796623900.4008195,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11218&cate_no=48&display_group=1": {
+  "_t": 1796623900.3988063,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11219&cate_no=48&display_group=1": {
+  "_t": 1796623900.3947628,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/11-video-call-event-1213-triples트리플에스-lovepop-pt1-objekt-music-album-v/1290/category/69/display/1/": {
+  "_t": 1796623902.6922076,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/fan-sign-event-1213-triples트리플에스-lovepop-pt1-objekt-music-album-ver/1289/category/69/display/1/": {
+  "_t": 1796623902.7002783,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11798/": {
+  "_t": 1796623903.2152898,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11795/": {
+  "_t": 1796623903.9344761,
   "gone": false,
   "start": null,
   "end": null,

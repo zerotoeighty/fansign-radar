@@ -4027,5 +4027,131 @@
   "last": false,
   "public": false,
   "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11220&cate_no=48&display_group=1": {
+  "_t": 1796624727.872665,
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11219&cate_no=48&display_group=1": {
+  "_t": 1796624727.872665,
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11218&cate_no=48&display_group=1": {
+  "_t": 1796624727.8746765,
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11217&cate_no=48&display_group=1": {
+  "_t": 1796624727.8746765,
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11798/": {
+  "_t": 1796624727.8831956,
+  "images": 2,
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11795/": {
+  "_t": 1796624727.8917613,
+  "images": 2,
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11222&cate_no=48&display_group=1": {
+  "_t": 1796624727.8917613,
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11221&cate_no=48&display_group=1": {
+  "_t": 1796624727.8937707,
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/11-video-call-event-1213-triples트리플에스-lovepop-pt1-objekt-music-album-v/1290/category/69/display/1/": {
+  "_t": 1796624727.90408,
+  "images": 3,
+  "apply_start": "2026-12-07T15:00+09:00",
+  "apply_end": "2026-12-09T23:59+09:00",
+  "winner": "2026-12-10T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/fan-sign-event-1213-triples트리플에스-lovepop-pt1-objekt-music-album-ver/1289/category/69/display/1/": {
+  "_t": 1796624727.9138827,
+  "images": 3,
+  "apply_start": "2026-12-07T15:00+09:00",
+  "apply_end": "2026-12-09T23:59+09:00",
+  "winner": "2026-12-10T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://withmuu.com/goods/event_sale.php?sno=1717&type=ing": {
+  "_t": 1796624727.9239402,
+  "images": 4,
+  "apply_start": "2026-12-07T15:00+09:00",
+  "apply_end": "2026-12-09T23:59+09:00",
+  "winner": "2026-12-10T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://withmuu.com/goods/event_sale.php?sno=1716&type=ing": {
+  "_t": 1796624727.933845,
+  "images": 4,
+  "apply_start": "2026-12-07T15:00+09:00",
+  "apply_end": "2026-12-10T23:59+09:00",
+  "winner": "2026-12-11T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
  }
 }
