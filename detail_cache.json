@@ -221,7 +221,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996446&num2=00000": {
-  "_t": 1796568562.4524326,
+  "_t": 1796613983.1379337,
   "gone": false,
   "start": null,
   "end": null,
@@ -401,17 +401,6 @@
   "venue": null,
   "last": false
  },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1749&mari_mode=view@view": {
-  "_t": 1796354777.0683718,
-  "event_date": "2026-12-26",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996439&num2=00000": {
   "_t": 1796554331.043237,
   "gone": false,
@@ -502,7 +491,7 @@
   "last": false
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998926&num2=00000&number=690&lock=N": {
-  "_t": 1796568561.014973,
+  "_t": 1796613982.0649953,
   "gone": false,
   "start": null,
   "end": null,
@@ -512,7 +501,7 @@
   "last": false
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998927&num2=00000&number=689&lock=N": {
-  "_t": 1796568561.0169845,
+  "_t": 1796613982.0649953,
   "gone": false,
   "start": null,
   "end": null,
@@ -522,7 +511,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996438&num2=00000": {
-  "_t": 1796568562.3452282,
+  "_t": 1796613982.0710354,
   "gone": false,
   "start": null,
   "end": null,
@@ -575,7 +564,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996437&num2=00000": {
-  "_t": 1796568562.3315551,
+  "_t": 1796613982.0710354,
   "gone": false,
   "start": null,
   "end": null,
@@ -1028,7 +1017,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1780&mari_mode=view@view": {
-  "_t": 1796568561.0211844,
+  "_t": 1796613982.0690203,
   "event_date": "2026-12-21",
   "gone": false,
   "start": null,
@@ -1039,7 +1028,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1781&mari_mode=view@view": {
-  "_t": 1796568561.020013,
+  "_t": 1796613982.0690203,
   "event_date": "2026-12-21",
   "gone": false,
   "start": null,
