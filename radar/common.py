@@ -49,7 +49,7 @@ class Blocked(Exception):
     """대기열(NetFunnel) 등으로 실제 내용을 못 받음."""
 
 
-def fetch(url: str, timeout: int = 20, retries: int = 2) -> str:
+def fetch(url: str, timeout: int = 25, retries: int = 3) -> str:
     last = None
     for i in range(retries + 1):
         try:
@@ -63,7 +63,7 @@ def fetch(url: str, timeout: int = 20, retries: int = 2) -> str:
             return r.text
         except requests.RequestException as e:  # noqa: PERF203
             last = e
-            time.sleep(1.5)
+            time.sleep(2 + i * 3)   # 2초, 5초, 8초 — 잠깐 끊기는 판매처(케이팝투게더 접속 시간 초과 등)
     raise last  # type: ignore[misc]
 
 
@@ -256,10 +256,18 @@ def parse_period(text: str) -> tuple[datetime | None, datetime | None]:
 
 
 def labelled_period(text: str, label: str) -> tuple[datetime | None, datetime | None]:
-    m = re.search(rf"(?:{label})\s*(?:기간|일시|날짜|마감)?\s*[:：]?\s*", text)
-    if not m:
-        return None, None
-    return parse_period(text[m.end(): m.end() + 120])
+    """이름표(응모·판매 …) 뒤의 기간. 이름표가 여러 번 나오면 차례로 본다
+    (비트로드 상세: 제목 속 '응모' 뒤엔 날짜가 없고, 그다음 '응모'·'예약 판매 기간' 뒤에 있음)."""
+    pat = re.compile(_DT + r"\s*(?:~|∼|～|부터|-|–)\s*" + _DT)
+    for i, m in enumerate(re.finditer(rf"(?:{label})\s*(?:기간|일시|날짜|마감)?\s*[:：]?\s*", text)):
+        win = text[m.end(): m.end() + 120]
+        mm = pat.search(win)
+        # 첫 이름표는 예전처럼 120자 안, 그 뒤 이름표는 바로 가까이(70자 안)에 기간이 있을 때만
+        if mm and (i == 0 or mm.start() <= 70):
+            s, e = parse_period(win[mm.start():])
+            if e:
+                return s, e
+    return None, None
 
 
 def labelled_datetime(text: str, label: str) -> datetime | None:
@@ -286,13 +294,13 @@ CALL = re.compile(
     r"영상\s*통화|영통|video\s*call|meet\s*(?:&|and|＆)\s*(?:diy\s*&\s*)?call|photo\s*&\s*call|"
     r"\bonline\b(?!\s*(?:shop|store|mall))|온라인\s*(?:팬\s*사인|사인)", re.I)
 MEET = re.compile(
-    r"대면|오프라인|\boffline\b|fan\s*-?\s*sign|팬\s*사인|팬싸|사인회|\bsigning\b|하이\s*터치|hi-?touch", re.I)
+    r"대면|오프라인|\boffline\b|fan\s*-?\s*sign(?!al)|팬\s*사인|팬싸|사인회|\bsigning\b|하이\s*터치|hi-?touch", re.I)
 EXCLUDE = re.compile(
     r"당첨\s*자?\s*(?:발표|공지|안내)|당첨\s*안내|\bwinners?\b|럭키\s*드로우|lucky\s*draw|"
     r"^\s*\[\s*공지\s*\]|교환\s*(?:신청|관련)|일정\s*(?:변경|취소)\s*안내|취소\s*안내", re.I)
 OVERSEAS = re.compile(
     r"\bin\s+(?:tokyo|osaka|japan|hong\s*kong|hongkong|taipei|kaohsiung|bangkok|singapore|la|"
-    r"shanghai|beijing|manila|jakarta)|japan\s*(?:fan\s*)?event|japn|일본|해외|香港|台北|\btokyo\b|"
+    r"shanghai|beijing|manila|jakarta)|japan\s*(?:special\s*|fan\s*)?event|japn|일본|해외|香港|台北|\btokyo\b|"
     r"\bosaka\b|kaohsiung|hong\s*kong|taipei", re.I)
 PUBLIC = re.compile(r"(?<!비)(?<!비\s)공개\s*(?:팬\s*)?사인회|(?<!비)공개\s*팬싸|open\s*fan\s*sign", re.I)
 VENUE = re.compile(
@@ -316,6 +324,10 @@ def classify(title: str, hint: str = "") -> dict | None:
     # 뮤직플랜트 "[11/29 ONLINE] … 팬사인회" = 영상통화 팬사인회
     if re.search(r"\[[\d/\s]*online", title, re.I) and not re.search(r"대면|offline|오프라인", title, re.I):
         has_meet = False
+    # 에버라인 「[261224] 다크비(DKB) 5:1 SPECIAL EVENT」: 제목에 행사일이 붙은 SPECIAL EVENT = 팬사인회
+    # (사용자 확인 2026-12-09, 다크비·LUN8 일본·HITGS). 형식은 상세·이미지로 채운다(explicit=False).
+    if not (has_call or has_meet) and re.search(r"special\s*event", title, re.I) and title_event_date(title):
+        has_meet = True
     if not (has_call or has_meet):
         return None
     return {

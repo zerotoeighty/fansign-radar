@@ -35,6 +35,8 @@ PROXY = CLOUD and bool(os.environ.get("FANSIGN_PROXY") and os.environ.get("SUBS_
 
 POSTED_KEEP_DAYS = 21      # 날짜가 제목에 없는 공지는 올라온 지 이 기간까지만 보여 준다
 DETAIL_TTL_HOURS = 12
+# 상세·이미지(OCR) 읽는 규칙을 바꾸면 이 값을 올린다 → 저장된 상세(12시간)·날짜 못 찾은 OCR(1일)을 기다리지 않고 바로 다시 읽음
+DETAIL_RULES = "2026-12-09"
 
 
 def load_json(path, default):
@@ -170,6 +172,21 @@ def is_live(ev: dict, now: datetime) -> tuple[bool, str]:
     return False, "날짜 없음"
 
 
+CHECK_KEEP_DAYS = 60       # 날짜를 아직 모르는 공지도 이 기간 안이면 상세·이미지를 먼저 열어 보고 판단한다
+
+
+def worth_checking(ev: dict, now: datetime) -> bool:
+    """상세·이미지를 열어 볼 가치가 있는지. 화면 기준(is_live)보다 넓다:
+    제목에 날짜가 없어 지금은 빠질 공지라도, 날짜가 상세·이미지에만 있을 수 있다
+    (엠투유: 올라온 지 21일 지난 글의 이미지에 행사일 / 비트로드: 게시일 없는 상품 상세에 응모 기간)."""
+    if is_live(ev, now)[0]:
+        return True
+    if ev.get("_gone") or isinstance(ev.get("event_date"), date) or isinstance(ev.get("apply_end"), datetime)             or ev.get("winner_posted"):
+        return False   # 날짜를 이미 알고 그 날짜로 빠진 것
+    posted = ev.get("posted")
+    return not isinstance(posted, date) or (now.date() - posted).days <= CHECK_KEEP_DAYS
+
+
 # ───────────────────────── 3. 상세 페이지 (글자로 된 일정·공개 여부) ─────────────────────────
 
 GONE = re.compile(r"삭제된\s*(?:상품|게시물)|존재하지\s*않는\s*(?:상품|게시물|페이지)|페이지를\s*찾을\s*수\s*없|"
@@ -205,9 +222,9 @@ def schedule_segment(text: str) -> dict:
 
 def detail_info(url: str, cache: dict, use_render: bool = False) -> dict:
     hit = cache.get(url)
-    if hit and time.time() - hit.get("_t", 0) < DETAIL_TTL_HOURS * 3600:
+    if hit and hit.get("_v") == DETAIL_RULES and time.time() - hit.get("_t", 0) < DETAIL_TTL_HOURS * 3600:
         return hit
-    info = {"_t": time.time()}
+    info = {"_t": time.time(), "_v": DETAIL_RULES}
     try:
         html = render(url, budget_ms=20000) if use_render else fetch(url, timeout=15, retries=1)
         text = page_text(html)
@@ -383,7 +400,7 @@ def ocr_pass(events: list[dict], now: datetime, allow_new: bool = True) -> int:
     todo, from_cache = [], 0
     for ev in events:
         need_fmt = not ev.get("_explicit") and not ev.get("_seg_formats")
-        if ev["store"] in OCR_SKIP_STORES or ev.get("_gone") or ev.get("_pc") or not is_live(ev, now)[0]                 or re.search(r"//(?:x|twitter)\.com/", ev["url"]):   # X에만 있는 공지(트윗 링크)는 이미지 없음
+        if ev["store"] in OCR_SKIP_STORES or ev.get("_gone") or ev.get("_pc") or not worth_checking(ev, now)                 or re.search(r"//(?:x|twitter)\.com/", ev["url"]):   # X에만 있는 공지(트윗 링크)는 이미지 없음
             continue
         hit = cache.get(ev["url"])
         if hit and not hit.get("retried") and _ocr_mismatch(ev, hit):
@@ -398,6 +415,8 @@ def ocr_pass(events: list[dict], now: datetime, allow_new: bool = True) -> int:
             continue
         if hit and ("formats" not in hit or "last" not in hit or "public" not in hit):
             hit = None   # 형식 읽기 추가 전 결과 → 다시 읽는다
+        if hit and not hit.get("apply_end") and hit.get("_v") != DETAIL_RULES:
+            hit = None   # 날짜를 못 찾은 기록은 읽는 규칙(OCR 보정)이 바뀌면 바로 다시 읽는다
         if hit:
             ttl = 7 * 86400 if hit.get("apply_end") else 86400
             if time.time() - hit.get("_t", 0) < ttl:
@@ -442,7 +461,7 @@ def ocr_pass(events: list[dict], now: datetime, allow_new: bool = True) -> int:
         sched["last"] = bool(LAST_FANSIGN.search(flat))
         sched["public"] = bool(PUBLIC.search(flat))
         sched["venue"] = find_venue(flat)
-        cache[ev["url"]] = {"_t": time.time(), "images": len(ps), **{k: iso(v) for k, v in sched.items()}}
+        cache[ev["url"]] = {"_t": time.time(), "_v": DETAIL_RULES, "images": len(ps), **{k: iso(v) for k, v in sched.items()}}
         if ev.get("_ocr_retry"):
             cache[ev["url"]]["retried"] = True
         apply_ocr(ev, sched)
@@ -538,6 +557,9 @@ REMIND = os.path.join(DATA, "remind.json")   # 마감·발표 알림 보낸 기�
 RUNS = os.path.join(DATA, "runs.json")       # 서버 실행 기록 (주간 리포트용, 8일)
 WEEKLY = os.path.join(DATA, "weekly.json")   # 주간 리포트 보낸 주
 HEALTH_RUNS = 3   # 판매처가 연속 몇 번 실패하면 관리자에게 알릴지
+# 0건이 흔한 걸 사용자와 확인한 판매처 (2026-12-09: 후즈팬 = 진행 팬싸 없음·페이지 그대로, 블루드림 = 이벤트 칸 4개 모두 빔)
+EMPTY_ALERT_SKIP = {"후즈팬", "블루드림미디어"}
+EMPTY_ALERT_DAYS = 14   # 오류 없이 진행 팬싸 0건이 이만큼 이어지면 알림 (게시판 이동·사이트 개편이 조용히 숨는 것)
 
 
 def _weekly(sources: list[dict], live: list[dict], seen: dict, n_new: int, n_msgs: int):
@@ -589,10 +611,69 @@ def _weekly(sources: list[dict], live: list[dict], seen: dict, n_new: int, n_msg
         log("주간 리포트 보냄")
 
 
-def _health(sources: list[dict]):
-    """서버: 판매처가 연속 3번 실패하면 관리자에게 알리고, 다시 살아나면 한 번 더 알린다."""
+ODD_ARTIST = re.compile(r"\d{4}\.\s*\d{1,2}\.|\d{1,2}:\d{2}|~|진행\s*중")
+
+
+def _odd_values(live: list[dict]) -> dict[str, list[str]]:
+    """목록은 읽었는데 값이 이상한 공지 (사이트 표기가 바뀐 신호).
+    아티스트 이름에 날짜·시각이 섞임 / 응모 시각이 새벽 1~8시(시간대가 어긋난 신호)."""
+    odd: dict[str, list[str]] = {}
+    for ev in live:
+        why = []
+        if ODD_ARTIST.search(ev.get("artist") or ""):
+            why.append(f"이름 「{ev.get('artist')}」")
+        for k in ("apply_start", "apply_end"):
+            v = ev.get(k)
+            if isinstance(v, str):
+                v = parse_iso(v)
+            if isinstance(v, datetime) and 1 <= v.astimezone(KST).hour <= 8:
+                why.append(f"응모 시각 {v.astimezone(KST):%m/%d %H:%M}")
+                break
+        if why:
+            odd.setdefault(ev["store"], []).append(f"{(ev.get('title') or '')[:40]} — {', '.join(why)}")
+    # 한 건뿐이면 실제로 새벽 마감일 수 있으니, 판매처마다 2건 넘게 또는 절반 넘게일 때만
+    total: dict[str, int] = {}
+    for ev in live:
+        total[ev["store"]] = total.get(ev["store"], 0) + 1
+    return {k: v for k, v in odd.items() if len(v) >= 3 or len(v) * 2 > total[k]}
+
+
+def _health(sources: list[dict], live: list[dict] | None = None):
+    """서버: 판매처가 연속 3번 실패하면 관리자에게 알리고, 다시 살아나면 한 번 더 알린다.
+    목록은 읽었지만 값이 이상한 판매처(2번 연속)도 알린다."""
     h = load_json(HEALTH, {})
     bad_now, fixed = [], []
+    odd = _odd_values(live or [])
+    for st in sources:
+        name = st["store"]
+        rec = h.get("_odd:" + name, {"fails": 0, "alerted": False})
+        if name in odd:
+            rec["fails"] += 1
+            if rec["fails"] >= 2 and not rec["alerted"]:
+                bad_now.append(f"• <b>{name}</b> 값이 이상해요(표기 형식이 바뀐 듯) — {len(odd[name])}건, 예: "
+                               + html_escape(odd[name][0]))
+                bad_now.append(f"  → Claude에게 「팬싸 레이더 {name} 수집 고쳐줘」라고 말해 주세요.")
+                rec["alerted"] = True
+        else:
+            if rec.get("alerted"):
+                fixed.append(f"{name}(값)")
+            rec = {"fails": 0, "alerted": False}
+        h["_odd:" + name] = rec
+        # 조용히 0건: 오류는 아닌데 진행 팬싸가 오래 0건 (후즈팬 게시판이 6월에 멈춤, 블루드림 목록 0개)
+        rec = h.get("_empty:" + name, {"since": None, "alerted": False})
+        if st["status"] == "empty" and name not in EMPTY_ALERT_SKIP:
+            rec["since"] = rec.get("since") or now_kst().isoformat(timespec="minutes")
+            days = (now_kst() - datetime.fromisoformat(rec["since"])).days
+            if days >= EMPTY_ALERT_DAYS and not rec["alerted"]:
+                bad_now.append(f"• <b>{name}</b> {days}일째 진행 중인 팬싸가 0건이에요 (목록 {st.get('found', 0)}개). "
+                               "게시판이 옮겨졌거나 정말 행사가 없는 것 — 한번 확인이 필요해요.")
+                bad_now.append(f"  → Claude에게 「팬싸 레이더 {name} 0건 확인해줘」라고 말해 주세요.")
+                rec["alerted"] = True
+        elif st["status"] in ("ok", "pc"):
+            if rec.get("alerted"):
+                fixed.append(f"{name}(다시 공지 있음)")
+            rec = {"since": None, "alerted": False}
+        h["_empty:" + name] = rec   # error·blocked일 때는 그대로 둔다
     for st in sources:
         name = st["store"]
         rec = h.get(name, {"fails": 0, "alerted": False})
@@ -750,7 +831,7 @@ def _collect(notify: bool, pc_export: bool = False) -> dict:
 
     # 상세 페이지: 날짜가 아직 살아 있을 수 있는 것만
     cache = load_json(DETAIL_CACHE, {})
-    targets = [ev for ev in events if not ev["_no_detail"] and is_live(ev, now)[0]]
+    targets = [ev for ev in events if not ev["_no_detail"] and worth_checking(ev, now)]
     with ThreadPoolExecutor(max_workers=6) as pool:
         infos = list(pool.map(lambda ev: detail_info(ev["url"], cache, ev["_render_detail"]), targets))
     for ev, info in zip(targets, infos):
@@ -885,7 +966,7 @@ def _collect(notify: bool, pc_export: bool = False) -> dict:
                 log(f"마감·발표 알림 실패: {e}")
 
     if CLOUD:
-        _health(sources)
+        _health(sources, live)
         try:
             _weekly(sources, live, seen, len(new_events), sent_msgs)
         except Exception as e:  # noqa: BLE001
@@ -896,15 +977,27 @@ def _collect(notify: bool, pc_export: bool = False) -> dict:
     # 서버: 알림을 보낸 뒤 새 공지 이미지 읽기 (OCR 설치 포함) → 응모 기간 채워서 저장
     if pending_ocr:
         try:
-            ocr_pass(live, now)
-            for ev in live:
+            # 날짜를 몰라 빠졌던 공지도 같이 읽는다 → 이미지에서 날짜가 나오면 화면에 넣음
+            ids = {id(ev) for ev in live}
+            extra = [ev for ev in events if id(ev) not in ids and not ev.get("_gone") and worth_checking(ev, now)]
+            ocr_pass(live + extra, now)
+            back = []
+            for ev in live + extra:
                 ok, status = is_live(ev, now)
                 ev["status"] = status if ok else "_drop"
-            live = [ev for ev in live if ev["status"] != "_drop"]
+                if ok and id(ev) not in ids:
+                    back.append(ev)
+            live = [ev for ev in live + extra if ev["status"] != "_drop"]
+            if back:
+                from .artist import unify
+                unify(live)
+                log(f"  이미지에서 날짜를 찾아 되살린 공지 {len(back)}건 (알림은 다음 수집 때)")
             live.sort(key=sort_key)
             for st in sources:
                 if st.get("count") is not None and st["status"] in ("ok", "empty", "pc"):
                     st["count"] = sum(1 for e in live if e["store"] == st["store"])
+                    if st["status"] == "empty" and st["count"]:
+                        st["status"] = "ok"
         except Exception as e:  # noqa: BLE001
             log(f"  이미지 일정 읽기 실패: {e}")
 

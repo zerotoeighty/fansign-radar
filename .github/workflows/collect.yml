@@ -29,7 +29,7 @@ env:
 jobs:
   collect:
     runs-on: windows-latest
-    timeout-minutes: 45
+    timeout-minutes: 55
     steps:
       - name: 서버 시간대를 한국 시간으로 (헬로라이브 등 크롬 화면이 브라우저 시간대로 시각을 그림)
         run: tzutil /s "Korea Standard Time"

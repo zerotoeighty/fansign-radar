@@ -107,10 +107,18 @@ def beatroad() -> Result:
 
 def hellolive() -> Result:
     url = "https://hellolive.tv/ko/category/event"
-    html = render(url, budget_ms=20000)
+    try:
+        html = render(url, budget_ms=20000)
+    except RuntimeError:     # 크롬 시간 초과 → 아래에서 더 넉넉하게
+        html = ""
     # 늦게 뜨는 날이 있다: 카드가 없거나, 카드는 있는데 기간 글자가 아직 안 그려졌으면 한 번 더 넉넉하게
     if "/ko/detail/" not in html or not re.search(r"20\d{2}\.\s*\d{1,2}\.\s*\d{1,2}\s+\d{1,2}:\d{2}\s*~", html):
-        html = render(url, budget_ms=35000, timeout=100)
+        try:
+            html = render(url, budget_ms=35000, timeout=100)
+        except RuntimeError:
+            html = ""
+    if "/ko/detail/" not in html:   # 그래도 비면 마지막으로 더 길게 (서버에서 하루 몇 번씩 빈 화면)
+        html = render(url, budget_ms=50000, timeout=150)
     res = Result()
     for a, link in _anchors(html, url, r"^/ko/detail/\d+"):
         t = text_of(a)
@@ -133,7 +141,12 @@ def musicart() -> Result:
 
 def withmuu() -> Result:
     url = "https://withmuu.com/goods/event_sale_list.php?type=ing"
-    html = render(url, budget_ms=25000, timeout=90)
+    try:
+        html = render(url, budget_ms=25000, timeout=90)
+    except RuntimeError:     # 크롬 시간 초과 → 아래에서 한 번 더
+        html = ""
+    if "event_sale.php?sno=" not in html:   # 대기열이 길었던 때 한 번 더 넉넉하게
+        html = render(url, budget_ms=45000, timeout=150)
     if _netfunnel(html) and "event_sale.php?sno=" not in html:
         raise Blocked("접속 대기열을 통과하지 못했어요")
     res = Result()
@@ -238,7 +251,7 @@ def ktown4u() -> Result:
 
 def bdm() -> Result:
     res = Result()
-    for mcode in ("001", "002"):
+    for mcode in ("001", "002", "004"):   # 영상통화 · 팬사인 · SPECIAL EVENT(2026-12 새 칸)
         url = f"https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N&mcode={mcode}"
         html = fetch(url)
         r = _products(html, url, r"shopdetail\.html\?branduid=\d+")
