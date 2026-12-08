@@ -783,8 +783,8 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1676&type=ing": {
-  "_t": 1796752419.975955,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.513384,
+  "_v": "2026-12-09e",
   "images": 6,
   "apply_start": "2026-11-17T15:00+09:00",
   "apply_end": "2026-11-19T23:59+09:00",
@@ -797,8 +797,8 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1686&type=ing": {
-  "_t": 1796752420.2035894,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.6396754,
+  "_v": "2026-12-09e",
   "images": 6,
   "apply_start": "2026-11-23T15:00+09:00",
   "apply_end": "2026-11-25T23:59+09:00",
@@ -812,8 +812,8 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1668&type=ing": {
-  "_t": 1796752420.1864178,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.6273673,
+  "_v": "2026-12-09e",
   "images": 4,
   "apply_start": "2026-11-13T15:00+09:00",
   "apply_end": "2026-11-15T23:59+09:00",
@@ -826,8 +826,8 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996494&num2=00000": {
-  "_t": 1796752420.189456,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.629874,
+  "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-11-16T14:00+09:00",
   "apply_end": "2026-11-19T23:59+09:00",
@@ -853,8 +853,8 @@
   "public": false
  },
  "https://withmuu.com/goods/event_sale.php?sno=1666&type=ing": {
-  "_t": 1796752420.4112227,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.782868,
+  "_v": "2026-12-09e",
   "images": 5,
   "apply_start": "2026-11-12T15:00+09:00",
   "apply_end": "2026-11-14T23:59+09:00",
@@ -868,8 +868,8 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996470&num2=00000": {
-  "_t": 1796752420.4441988,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.8145888,
+  "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-11-21T12:00+09:00",
   "apply_end": "2026-11-23T23:59+09:00",
@@ -883,8 +883,8 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996471&num2=00000": {
-  "_t": 1796752420.4502254,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.8183625,
+  "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-11-21T11:00+09:00",
   "apply_end": "2026-11-25T23:59+09:00",
@@ -898,8 +898,8 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1661&type=ing": {
-  "_t": 1796752420.505491,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.8581457,
+  "_v": "2026-12-09e",
   "images": 6,
   "apply_start": "2026-11-10T15:00+09:00",
   "apply_end": "2026-11-12T23:59+09:00",
@@ -913,8 +913,8 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1679&type=ing": {
-  "_t": 1796752420.5955002,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.9244044,
+  "_v": "2026-12-09e",
   "images": 6,
   "apply_start": "2026-11-19T15:00+09:00",
   "apply_end": "2026-11-21T23:59+09:00",
@@ -1290,34 +1290,34 @@
   "venue": null
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999763&num2=00000&number=232&lock=N": {
-  "_t": 1796752419.9857595,
-  "_v": "2026-12-09d",
-  "images": 1,
+  "_t": 1796754091.513384,
+  "_v": "2026-12-09e",
+  "images": 0,
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null,
   "apply_start": "2026-11-20T15:00+09:00",
   "apply_end": "2026-11-22T23:59+09:00",
-  "winner": "2026-11-23T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
+  "winner": "2026-11-23T15:00+09:00"
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999764&num2=00000&number=231&lock=N": {
-  "_t": 1796752420.0965662,
-  "_v": "2026-12-09d",
-  "images": 1,
-  "apply_start": "2026-11-16T15:00+09:00",
-  "apply_end": "2026-11-18T23:59+09:00",
-  "winner": "2026-11-19T00:00+09:00",
+  "_t": 1796754091.5644033,
+  "_v": "2026-12-09e",
+  "images": 0,
   "formats": [
    "대면",
    "영상통화"
   ],
   "last": false,
   "public": false,
-  "venue": null
+  "venue": null,
+  "apply_start": "2026-11-16T15:00+09:00",
+  "apply_end": "2026-11-18T23:59+09:00",
+  "winner": "2026-11-19T00:00+09:00"
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996538&num2=00000": {
   "_t": 1796750883.2610893,
@@ -1516,8 +1516,8 @@
   "public": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996519&num2=00000": {
-  "_t": 1796752420.177584,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.6213725,
+  "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-11-10T15:00+09:00",
   "apply_end": "2026-11-12T23:59+09:00",
@@ -1593,8 +1593,8 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1695&type=ing": {
-  "_t": 1796752420.1066148,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.5721698,
+  "_v": "2026-12-09e",
   "images": 6,
   "apply_start": "2026-11-25T15:00+09:00",
   "apply_end": "2026-11-29T23:59+09:00",
@@ -1869,8 +1869,8 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996446&num2=00000": {
-  "_t": 1796752420.5193012,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.8687532,
+  "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-11-26T11:00+09:00",
   "apply_end": "2026-11-30T23:59+09:00",
@@ -2031,8 +2031,8 @@
   "venue": null
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11630/": {
-  "_t": 1796752420.578909,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.9115298,
+  "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-11-26T15:00+09:00",
   "apply_end": "2026-11-28T23:59+09:00",
@@ -2046,8 +2046,8 @@
   "venue": null
  },
  "https://dearmymuse.com/product/1220-13-스페셜-대면-이벤트-루시lucy-2027-seasons-greetings-our/6717/category/65/display/1/": {
-  "_t": 1796752420.5135283,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.8639388,
+  "_v": "2026-12-09e",
   "images": 4,
   "apply_start": "2026-11-26T15:00+09:00",
   "apply_end": "2026-11-29T23:59+09:00",
@@ -2142,8 +2142,8 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996442&num2=00000": {
-  "_t": 1796752420.4368997,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.8004928,
+  "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-11-27T14:00+09:00",
   "apply_end": "2026-11-29T23:59+09:00",
@@ -2222,8 +2222,8 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996441&num2=00000": {
-  "_t": 1796752420.428854,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.7947044,
+  "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-11-27T15:00+09:00",
   "apply_end": "2026-11-29T23:59+09:00",
@@ -2323,8 +2323,8 @@
   "venue": null
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998929&num2=00000&number=687&lock=N": {
-  "_t": 1796752419.9520812,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.4981394,
+  "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-11-27T18:00+09:00",
   "apply_end": "2026-11-29T23:59+09:00",
@@ -2338,8 +2338,8 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996482&num2=00000": {
-  "_t": 1796752419.9897807,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.5172794,
+  "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-11-27T18:00+09:00",
   "apply_end": "2026-11-29T23:59+09:00",
@@ -3012,8 +3012,8 @@
   "venue": null
  },
  "https://dearmymuse.com/product/1210-대면-팬사인회-jung-dae-hyun정대현-미니-2집-puzzlove-squishy-badge-ver/6738/category/65/display/1/": {
-  "_t": 1796752420.0015867,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.5254834,
+  "_v": "2026-12-09e",
   "images": 3,
   "apply_start": "2026-11-30T14:00+09:00",
   "apply_end": "2026-12-02T12:00+09:00",
@@ -3027,8 +3027,8 @@
   "venue": null
  },
  "https://dearmymuse.com/product/1210-영상통화-팬사인회-jung-dae-hyun정대현-미니-2집-puzzlove-squishy-badge-ver/6736/category/65/display/1/": {
-  "_t": 1796752420.0153956,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.5349114,
+  "_v": "2026-12-09e",
   "images": 3,
   "apply_start": "2026-11-30T14:00+09:00",
   "apply_end": "2026-12-02T12:00+09:00",
@@ -3132,8 +3132,8 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996438&num2=00000": {
-  "_t": 1796752420.2096472,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.6437669,
+  "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-11-30T15:00+09:00",
   "apply_end": "2026-12-02T23:59+09:00",
@@ -3147,8 +3147,8 @@
   "venue": null
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998926&num2=00000&number=690&lock=N": {
-  "_t": 1796752420.217316,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.6477964,
+  "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-11-30T15:00+09:00",
   "apply_end": "2026-12-02T23:59+09:00",
@@ -3161,8 +3161,8 @@
   "venue": null
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998927&num2=00000&number=689&lock=N": {
-  "_t": 1796752420.2250974,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.6554687,
+  "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-11-30T15:00+09:00",
   "apply_end": "2026-12-03T23:59+09:00",
@@ -3321,8 +3321,8 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1703&type=ing": {
-  "_t": 1796752420.3875227,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.6978617,
+  "_v": "2026-12-09e",
   "images": 6,
   "apply_start": "2026-12-01T15:00+09:00",
   "apply_end": "2026-12-03T23:59+09:00",
@@ -3336,8 +3336,8 @@
   "venue": null
  },
  "https://everlineshop.com/events/4502485d-5a4c-4d02-99dc-c9e64000c120": {
-  "_t": 1796752420.4600182,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.8244066,
+  "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-01T15:00+09:00",
   "apply_end": "2026-12-03T23:59+09:00",
@@ -3365,8 +3365,8 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1704&type=ing": {
-  "_t": 1796752420.1164145,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.577975,
+  "_v": "2026-12-09e",
   "images": 6,
   "apply_start": "2026-12-02T11:00+09:00",
   "apply_end": "2026-12-04T23:59+09:00",
@@ -3436,8 +3436,8 @@
   "venue": null
  },
  "https://everlineshop.com/events/53b23936-8257-4960-979a-3392baf462e5": {
-  "_t": 1796752420.1242034,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.5840344,
+  "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-02T15:00+09:00",
   "apply_end": "2026-12-04T23:59+09:00",
@@ -3451,8 +3451,8 @@
   "venue": null
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11610/": {
-  "_t": 1796752420.2436955,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.6673298,
+  "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-02T15:00+09:00",
   "apply_end": "2026-12-04T23:59+09:00",
@@ -3466,8 +3466,8 @@
   "venue": null
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11787/": {
-  "_t": 1796752420.4668584,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.8304498,
+  "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-02T15:00+09:00",
   "apply_end": "2026-12-04T23:59+09:00",
@@ -3481,8 +3481,8 @@
   "venue": null
  },
  "https://sound-wave.co.kr/board/free/read.html?no=262844&board_no=1": {
-  "_t": 1796752420.530104,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.8761668,
+  "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-12-02T16:00+09:00",
   "apply_end": "2026-12-06T23:59+09:00",
@@ -3496,8 +3496,8 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1706&type=ing": {
-  "_t": 1796752419.965902,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.5088193,
+  "_v": "2026-12-09e",
   "images": 6,
   "apply_start": "2026-12-02T18:00+09:00",
   "apply_end": "2026-12-04T17:59+09:00",
@@ -3511,19 +3511,19 @@
   "venue": null
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999759&num2=00000&number=236&lock=N": {
-  "_t": 1796752420.250703,
-  "_v": "2026-12-09d",
-  "images": 1,
-  "apply_start": "2026-12-03T11:00+09:00",
-  "apply_end": "2026-12-05T23:59+09:00",
-  "winner": "2026-12-06T15:00+09:00",
+  "_t": 1796754091.6673298,
+  "_v": "2026-12-09e",
+  "images": 0,
   "formats": [
    "대면",
    "영상통화"
   ],
   "last": false,
   "public": false,
-  "venue": null
+  "venue": null,
+  "apply_start": "2026-12-03T11:00+09:00",
+  "apply_end": "2026-12-05T23:59+09:00",
+  "winner": "2026-12-06T15:00+09:00"
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996434&num2=00000": {
   "_t": 1796269076.2544196,
@@ -3536,8 +3536,8 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996433&num2=00000": {
-  "_t": 1796752420.142042,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.5959055,
+  "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-12-03T14:00+09:00",
   "apply_end": "2026-12-05T23:59+09:00",
@@ -3551,8 +3551,8 @@
   "venue": null
  },
  "https://everlineshop.com/events/82b22505-9676-4480-b6ed-124511fc57e1": {
-  "_t": 1796752420.288436,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.7053504,
+  "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-03T14:00+09:00",
   "apply_end": "2026-12-04T23:59+09:00",
@@ -3565,8 +3565,8 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1764&mari_mode=view@view": {
-  "_t": 1796749222.9198453,
-  "_v": "2026-12-09b",
+  "_t": 1796754091.951301,
+  "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
   "last": false,
@@ -3574,8 +3574,8 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1763&mari_mode=view@view": {
-  "_t": 1796750883.1414218,
-  "_v": "2026-12-09b",
+  "_t": 1796754091.951301,
+  "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
   "last": false,
@@ -3613,8 +3613,8 @@
   "venue": null
  },
  "https://everlineshop.com/events/dd06dd35-9681-4cec-8cdd-04f5f4dfd54f": {
-  "_t": 1796752420.1342583,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.5900955,
+  "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-03T00:00+09:00",
   "apply_end": "2026-12-05T23:59+09:00",
@@ -3652,8 +3652,8 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1707&type=ing": {
-  "_t": 1796752420.4798625,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.8402698,
+  "_v": "2026-12-09e",
   "images": 6,
   "apply_start": "2026-12-03T15:00+09:00",
   "apply_end": "2026-12-05T23:59+09:00",
@@ -3741,8 +3741,8 @@
   "venue": null
  },
  "https://sound-wave.co.kr/board/free/read.html?no=263017&board_no=1": {
-  "_t": 1796752420.2587545,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.6736717,
+  "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-12-05T11:00+09:00",
   "apply_end": "2026-12-07T23:59+09:00",
@@ -3756,8 +3756,8 @@
   "venue": null
  },
  "https://dearmymuse.com/product/1213-영상통화-팬사인회-윤서빈-yoon-seobin-special-event/6750/category/65/display/1/": {
-  "_t": 1796752420.3736897,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.7658043,
+  "_v": "2026-12-09e",
   "images": 3,
   "apply_start": "2026-12-04T20:00+09:00",
   "apply_end": "2026-12-09T23:59+09:00",
@@ -3770,8 +3770,8 @@
   "venue": null
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11858/": {
-  "_t": 1796752420.0450492,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.5565403,
+  "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-04T15:00+09:00",
   "apply_end": "2026-12-06T23:59+09:00",
@@ -3784,8 +3784,8 @@
   "venue": null
  },
  "https://sound-wave.co.kr/board/free/read.html?no=262362&board_no=1": {
-  "_t": 1796752420.0392606,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.5525014,
+  "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-04T15:00+09:00",
   "apply_end": "2026-12-06T23:59+09:00",
@@ -3823,8 +3823,8 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996431&num2=00000": {
-  "_t": 1796752420.153418,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.603968,
+  "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-12-04T17:00+09:00",
   "apply_end": "2026-12-05T23:59+09:00",
@@ -3846,8 +3846,8 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1781&mari_mode=view@view": {
-  "_t": 1796752420.5688565,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.903729,
+  "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
   "last": false,
@@ -3855,8 +3855,8 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1780&mari_mode=view@view": {
-  "_t": 1796752420.5688565,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.9057431,
+  "_v": "2026-12-09e",
   "images": 6,
   "formats": [],
   "last": false,
@@ -3864,8 +3864,8 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1712&type=ing": {
-  "_t": 1796752420.1656938,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.612288,
+  "_v": "2026-12-09e",
   "images": 5,
   "apply_start": "2026-12-05T10:00+09:00",
   "apply_end": "2026-12-07T23:59+09:00",
@@ -3879,8 +3879,8 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1713&type=ing": {
-  "_t": 1796752420.5668452,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.903729,
+  "_v": "2026-12-09e",
   "images": 6,
   "apply_start": "2026-12-05T11:00+09:00",
   "apply_end": "2026-12-07T23:59+09:00",
@@ -3893,8 +3893,8 @@
   "venue": null
  },
  "https://sound-wave.co.kr/board/free/read.html?no=263018&board_no=1": {
-  "_t": 1796752420.057121,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.5644033,
+  "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-12-05T15:00+09:00",
   "apply_end": "2026-12-07T11:59+09:00",
@@ -3908,8 +3908,8 @@
   "venue": null
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998924&num2=00000&number=691&lock=N": {
-  "_t": 1796752420.2705739,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.681728,
+  "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-12-05T15:00+09:00",
   "apply_end": "2026-12-07T23:59+09:00",
@@ -3970,8 +3970,8 @@
   "venue": null
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11809/": {
-  "_t": 1796752420.5391579,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.8818235,
+  "_v": "2026-12-09e",
   "images": 2,
   "formats": [
    "대면",
@@ -4000,8 +4000,8 @@
   "venue": null
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11852/": {
-  "_t": 1796752420.3002515,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.713403,
+  "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-06T15:00+09:00",
   "apply_end": "2026-12-08T23:59+09:00",
@@ -4015,8 +4015,8 @@
   "venue": null
  },
  "https://everlineshop.com/events/006e39cc-00a9-4763-a88b-978a965faf56": {
-  "_t": 1796752420.2786245,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.6877742,
+  "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-06T15:00+09:00",
   "apply_end": "2026-12-08T23:59+09:00",
@@ -4046,8 +4046,8 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996430&num2=00000": {
-  "_t": 1796752420.4172575,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.7866442,
+  "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-12-06T15:00+09:00",
   "apply_end": "2026-12-08T23:59+09:00",
@@ -4060,8 +4060,8 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996429&num2=00000": {
-  "_t": 1796752420.3181117,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.7252307,
+  "_v": "2026-12-09e",
   "images": 6,
   "apply_start": "2026-12-07T11:00+09:00",
   "apply_end": "2026-12-09T23:59+09:00",
@@ -4075,8 +4075,8 @@
   "venue": null
  },
  "https://everlineshop.com/events/6ef1d533-2ea1-48c7-8226-03bd02357af0": {
-  "_t": 1796752420.3103118,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.719443,
+  "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-07T14:00+09:00",
   "apply_end": "2026-12-09T11:59+09:00",
@@ -4090,8 +4090,8 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1777&mari_mode=view@view": {
-  "_t": 1796752420.578909,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.9115298,
+  "_v": "2026-12-09e",
   "images": 6,
   "formats": [],
   "last": false,
@@ -4099,8 +4099,8 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1776&mari_mode=view@view": {
-  "_t": 1796752420.5809197,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.9135437,
+  "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
   "last": false,
@@ -4154,8 +4154,8 @@
   "venue": null
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11798/": {
-  "_t": 1796752420.3261602,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.7312684,
+  "_v": "2026-12-09e",
   "images": 2,
   "formats": [
    "대면",
@@ -4166,8 +4166,8 @@
   "venue": null
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11795/": {
-  "_t": 1796752420.363632,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.7569487,
+  "_v": "2026-12-09e",
   "images": 2,
   "formats": [
    "대면",
@@ -4178,8 +4178,8 @@
   "venue": null
  },
  "https://jumpupent.com/product/detail.html?product_no=11222&cate_no=48&display_group=1": {
-  "_t": 1796752420.3281727,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.733282,
+  "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
   "last": false,
@@ -4187,8 +4187,8 @@
   "venue": null
  },
  "https://jumpupent.com/product/detail.html?product_no=11221&cate_no=48&display_group=1": {
-  "_t": 1796752420.329934,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.733282,
+  "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
   "last": false,
@@ -4196,8 +4196,8 @@
   "venue": null
  },
  "https://starlikemusic.com/product/11-video-call-event-1213-triples트리플에스-lovepop-pt1-objekt-music-album-v/1290/category/69/display/1/": {
-  "_t": 1796752420.3420045,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.7431033,
+  "_v": "2026-12-09e",
   "images": 3,
   "apply_start": "2026-12-07T15:00+09:00",
   "apply_end": "2026-12-09T23:59+09:00",
@@ -4211,8 +4211,8 @@
   "venue": null
  },
  "https://starlikemusic.com/product/fan-sign-event-1213-triples트리플에스-lovepop-pt1-objekt-music-album-ver/1289/category/69/display/1/": {
-  "_t": 1796752420.3546064,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.7511585,
+  "_v": "2026-12-09e",
   "images": 3,
   "apply_start": "2026-12-07T15:00+09:00",
   "apply_end": "2026-12-09T23:59+09:00",
@@ -4226,8 +4226,8 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1717&type=ing": {
-  "_t": 1796752420.3993454,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.7748156,
+  "_v": "2026-12-09e",
   "images": 5,
   "apply_start": "2026-12-07T15:00+09:00",
   "apply_end": "2026-12-09T23:59+09:00",
@@ -4286,8 +4286,8 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1783&mari_mode=view@view": {
-  "_t": 1796752420.582676,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.9135437,
+  "_v": "2026-12-09e",
   "images": 5,
   "formats": [],
   "last": false,
@@ -4295,8 +4295,8 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996426&num2=00000": {
-  "_t": 1796752420.4916716,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.8480728,
+  "_v": "2026-12-09e",
   "images": 6,
   "apply_start": "2026-12-08T14:00+09:00",
   "apply_end": "2026-12-10T11:59+09:00",
@@ -4310,8 +4310,8 @@
   "venue": null
  },
  "https://jumpupent.com/product/detail.html?product_no=11231&cate_no=48&display_group=1": {
-  "_t": 1796752420.3744595,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.7667615,
+  "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
   "last": false,
@@ -4319,8 +4319,8 @@
   "venue": null
  },
  "https://jumpupent.com/product/detail.html?product_no=11230&cate_no=48&display_group=1": {
-  "_t": 1796752420.376475,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.7678277,
+  "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
   "last": false,
@@ -4328,8 +4328,8 @@
   "venue": null
  },
  "https://starlikemusic.com/product/fan-sign-event-1213-이한결lee-han-gyul-1st-mini-album-noise-random-ver/1291/category/69/display/1/": {
-  "_t": 1796752420.3875227,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.7678277,
+  "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
   "last": false,
@@ -4337,33 +4337,38 @@
   "venue": null
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11896/": {
-  "_t": 1796752420.4384181,
-  "_v": "2026-12-09d",
-  "images": 1,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://kr.ktown4u.com/eventinfo?eve_no=44638577&biz_no=967": {
-  "_t": 1796752420.0875502,
-  "_v": "2026-12-09d",
-  "images": 1,
+  "_t": 1796754091.8025048,
+  "_v": "2026-12-09e",
+  "images": 2,
   "apply_start": "2026-12-08T15:00+09:00",
   "apply_end": "2026-12-10T23:59+09:00",
-  "winner": "2026-12-11T17:00+09:00",
-  "event_date": "2026-12-18",
+  "winner": "2026-12-11T15:00+09:00",
   "formats": [
-   "대면",
    "영상통화"
   ],
   "last": false,
   "public": false,
   "venue": null
  },
+ "https://kr.ktown4u.com/eventinfo?eve_no=44638577&biz_no=967": {
+  "_t": 1796754091.8105586,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "apply_start": "2026-12-08T15:00+09:00",
+  "apply_end": "2026-12-10T23:59+09:00",
+  "winner": "2026-12-11T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null,
+  "event_date": "2026-12-18"
+ },
  "https://everlineshop.com/events/19a37e12-5fc0-496c-8584-6f60db1d1038": {
-  "_t": 1796752420.6005023,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.9432476,
+  "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-08T15:00+09:00",
   "apply_end": "2026-12-10T23:59+09:00",
@@ -4389,8 +4394,8 @@
   "venue": null
  },
  "https://everlineshop.com/events/8e9bfa94-b37e-424e-9c1b-82feaf5f18d3": {
-  "_t": 1796752420.0242338,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.5409615,
+  "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-02T17:00+09:00",
   "apply_end": "2026-12-04T23:59+09:00",
@@ -4404,8 +4409,8 @@
   "venue": null
  },
  "https://everlineshop.com/events/875e3875-66ee-4626-b099-6a278038aca0": {
-  "_t": 1796752420.5590558,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.8976889,
+  "_v": "2026-12-09e",
   "images": 3,
   "apply_start": "2026-12-04T14:00+09:00",
   "apply_end": "2026-12-13T23:59+09:00",
@@ -4418,8 +4423,8 @@
   "venue": null
  },
  "https://everlineshop.com/events/7303e64e-ffcc-4ab9-9b4b-77d357f5809a": {
-  "_t": 1796752420.6105561,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.951301,
+  "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-07T15:00+09:00",
   "apply_end": "2026-12-15T23:59+09:00",
@@ -4433,36 +4438,36 @@
   "venue": null
  },
  "https://beatroad.co.kr/product/팬이벤트-verivery베리베리-8th-mini-album-confetti-발매기념-11-video-call-event-3차-/12124/category/150/display/1/": {
-  "_t": 1796752420.0669277,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.9314156,
+  "_v": "2026-12-09e",
   "images": 6,
   "apply_start": "2026-12-07T17:00+09:00",
   "apply_end": "2026-12-09T23:59+09:00",
   "winner": "2026-12-10T15:00+09:00",
-  "event_date": "2026-12-24",
   "formats": [
    "대면",
    "영상통화"
   ],
   "last": false,
   "public": false,
-  "venue": null
+  "venue": null,
+  "event_date": "2026-12-24"
  },
  "https://beatroad.co.kr/product/팬이벤트-verivery베리베리-8th-mini-album-confetti-발매기념-fan-sign-event-3차-응모-lu/12122/category/150/display/1/": {
-  "_t": 1796752420.076723,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.9394677,
+  "_v": "2026-12-09e",
   "images": 6,
   "apply_start": "2026-12-07T17:00+09:00",
   "apply_end": "2026-12-09T23:59+09:00",
   "winner": "2026-12-10T15:00+09:00",
-  "event_date": "2026-12-24",
   "formats": [
    "대면",
    "영상통화"
   ],
   "last": false,
   "public": false,
-  "venue": null
+  "venue": null,
+  "event_date": "2026-12-24"
  },
  "https://m2urecord.com/article/m2u-event/1/11145/": {
   "_t": 1796745823.398804,
@@ -4543,8 +4548,8 @@
   "venue": null
  },
  "https://sound-wave.co.kr/board/free/read.html?no=262343&board_no=1": {
-  "_t": 1796752420.2348874,
-  "_v": "2026-12-09d",
+  "_t": 1796754091.6612787,
+  "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-11-30T16:00+09:00",
   "apply_end": "2026-12-03T23:59+09:00",
