@@ -434,21 +434,6 @@
   "venue": null,
   "last": false
  },
- "https://hellolive.tv/ko/detail/1637": {
-  "_t": 1796479580.2951634,
-  "event_date": "2026-12-06",
-  "seg_formats": [
-   "대면",
-   "영상통화"
-  ],
-  "gone": false,
-  "start": "2026-12-01T15:00+09:00",
-  "end": "2026-12-03T11:59+09:00",
-  "winner": "2026-12-03T16:00+09:00",
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://hellolive.tv/ko/detail/1644": {
   "_t": 1796718378.6456335,
   "gone": false,
