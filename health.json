@@ -36,8 +36,9 @@
   "alerted": false
  },
  "케이팝투게더": {
-  "fails": 0,
-  "alerted": false
+  "fails": 1,
+  "alerted": false,
+  "last": "ConnectTimeout: HTTPSConnectionPool(host='www.kpop2gether.com', port=443): Max retries exceeded with url: /board/board.html?code=912enter_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='w"
  },
  "애플뮤직": {
   "fails": 0,
@@ -99,7 +100,7 @@
   "alerted": false
  },
  "_empty:엠투유": {
-  "since": "2026-12-09T00:51+09:00",
+  "since": null,
   "alerted": false
  },
  "_odd:비트로드": {
