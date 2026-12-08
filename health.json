@@ -8,9 +8,8 @@
   "alerted": false
  },
  "헬로라이브": {
-  "fails": 1,
-  "alerted": false,
-  "last": "목록 구조를 못 찾았어요 (사이트가 바뀌었을 수 있어요)"
+  "fails": 0,
+  "alerted": false
  },
  "뮤직아트": {
   "fails": 0,
@@ -85,6 +84,166 @@
  },
  "_proxy": {
   "fails": 0,
+  "alerted": false
+ },
+ "_odd:에버라인": {
+  "fails": 0,
+  "alerted": false
+ },
+ "_empty:에버라인": {
+  "since": null,
+  "alerted": false
+ },
+ "_odd:엠투유": {
+  "fails": 0,
+  "alerted": false
+ },
+ "_empty:엠투유": {
+  "since": "2026-12-09T00:51+09:00",
+  "alerted": false
+ },
+ "_odd:비트로드": {
+  "fails": 0,
+  "alerted": false
+ },
+ "_empty:비트로드": {
+  "since": null,
+  "alerted": false
+ },
+ "_odd:헬로라이브": {
+  "fails": 0,
+  "alerted": false
+ },
+ "_empty:헬로라이브": {
+  "since": null,
+  "alerted": false
+ },
+ "_odd:뮤직아트": {
+  "fails": 0,
+  "alerted": false
+ },
+ "_empty:뮤직아트": {
+  "since": null,
+  "alerted": false
+ },
+ "_odd:위드뮤": {
+  "fails": 0,
+  "alerted": false
+ },
+ "_empty:위드뮤": {
+  "since": null,
+  "alerted": false
+ },
+ "_odd:메이크스타": {
+  "fails": 0,
+  "alerted": false
+ },
+ "_empty:메이크스타": {
+  "since": null,
+  "alerted": false
+ },
+ "_odd:점프업이엔티": {
+  "fails": 0,
+  "alerted": false
+ },
+ "_empty:점프업이엔티": {
+  "since": null,
+  "alerted": false
+ },
+ "_odd:사운드웨이브": {
+  "fails": 0,
+  "alerted": false
+ },
+ "_empty:사운드웨이브": {
+  "since": null,
+  "alerted": false
+ },
+ "_odd:뮤직플랜트": {
+  "fails": 0,
+  "alerted": false
+ },
+ "_empty:뮤직플랜트": {
+  "since": null,
+  "alerted": false
+ },
+ "_odd:케이팝투게더": {
+  "fails": 0,
+  "alerted": false
+ },
+ "_empty:케이팝투게더": {
+  "since": null,
+  "alerted": false
+ },
+ "_odd:애플뮤직": {
+  "fails": 0,
+  "alerted": false
+ },
+ "_empty:애플뮤직": {
+  "since": null,
+  "alerted": false
+ },
+ "_odd:디어마이뮤즈": {
+  "fails": 0,
+  "alerted": false
+ },
+ "_empty:디어마이뮤즈": {
+  "since": null,
+  "alerted": false
+ },
+ "_odd:케타포": {
+  "fails": 0,
+  "alerted": false
+ },
+ "_empty:케타포": {
+  "since": null,
+  "alerted": false
+ },
+ "_odd:블루드림미디어": {
+  "fails": 0,
+  "alerted": false
+ },
+ "_empty:블루드림미디어": {
+  "since": null,
+  "alerted": false
+ },
+ "_odd:스타라이크뮤직": {
+  "fails": 0,
+  "alerted": false
+ },
+ "_empty:스타라이크뮤직": {
+  "since": null,
+  "alerted": false
+ },
+ "_odd:후즈팬": {
+  "fails": 0,
+  "alerted": false
+ },
+ "_empty:후즈팬": {
+  "since": null,
+  "alerted": false
+ },
+ "_odd:알라딘": {
+  "fails": 0,
+  "alerted": false
+ },
+ "_empty:알라딘": {
+  "since": "2026-12-09T00:51+09:00",
+  "alerted": false
+ },
+ "_odd:퍼스트뮤직": {
+  "fails": 0,
+  "alerted": false
+ },
+ "_empty:퍼스트뮤직": {
+  "since": null,
+  "alerted": false
+ },
+ "_odd:프롬스토어": {
+  "fails": 0,
+  "alerted": false
+ },
+ "_empty:프롬스토어": {
+  "since": null,
   "alerted": false
  }
 }

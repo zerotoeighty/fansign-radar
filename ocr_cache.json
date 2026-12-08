@@ -1101,7 +1101,8 @@
   "public": false
  },
  "https://m2urecord.com/article/m2u-event/1/11151/": {
-  "_t": 1795556087.2885401,
+  "_t": 1796745823.3893068,
+  "_v": "2026-12-09",
   "images": 2,
   "apply_start": "2026-11-05T12:00+09:00",
   "apply_end": "2026-11-08T23:59+09:00",
@@ -1112,11 +1113,12 @@
    "영상통화"
   ],
   "last": false,
-  "venue": null,
-  "public": false
+  "public": false,
+  "venue": null
  },
  "https://m2urecord.com/article/m2u-event/1/11148/": {
-  "_t": 1795556087.2930415,
+  "_t": 1796745823.393821,
+  "_v": "2026-12-09",
   "images": 2,
   "apply_start": "2026-11-04T11:00+09:00",
   "apply_end": "2026-11-06T23:59+09:00",
@@ -1126,8 +1128,8 @@
    "대면"
   ],
   "last": false,
-  "venue": null,
-  "public": false
+  "public": false,
+  "venue": null
  },
  "https://kr.ktown4u.com/eventinfo?eve_no=44635943&biz_no=967": {
   "_t": 1795556087.2990415,
@@ -1923,7 +1925,8 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1768&mari_mode=view@view": {
-  "_t": 1796730139.4226599,
+  "_t": 1796745823.3830714,
+  "_v": "2026-12-09",
   "images": 1,
   "formats": [],
   "last": false,
@@ -3458,8 +3461,12 @@
   "venue": null
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999759&num2=00000&number=236&lock=N": {
-  "_t": 1796710434.4525154,
+  "_t": 1796745823.351688,
+  "_v": "2026-12-09",
   "images": 1,
+  "apply_start": "2026-12-03T01:00+09:00",
+  "apply_end": "2026-12-05T23:59+09:00",
+  "winner": "2026-12-06T15:00+09:00",
   "formats": [
    "대면",
    "영상통화"
@@ -3506,7 +3513,8 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1764&mari_mode=view@view": {
-  "_t": 1796721516.6279106,
+  "_t": 1796745823.376992,
+  "_v": "2026-12-09",
   "images": 2,
   "formats": [],
   "last": false,
@@ -3514,7 +3522,8 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1763&mari_mode=view@view": {
-  "_t": 1796721516.6279106,
+  "_t": 1796745823.376992,
+  "_v": "2026-12-09",
   "images": 1,
   "formats": [],
   "last": false,
@@ -3604,7 +3613,8 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1767&mari_mode=view@view": {
-  "_t": 1796730139.4226599,
+  "_t": 1796745823.3830714,
+  "_v": "2026-12-09",
   "images": 1,
   "formats": [],
   "last": false,
@@ -3612,7 +3622,8 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1766&mari_mode=view@view": {
-  "_t": 1796730139.4226599,
+  "_t": 1796745823.3830714,
+  "_v": "2026-12-09",
   "images": 1,
   "formats": [],
   "last": false,
@@ -3774,7 +3785,8 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1781&mari_mode=view@view": {
-  "_t": 1796744960.6930623,
+  "_t": 1796745823.3687599,
+  "_v": "2026-12-09",
   "images": 1,
   "formats": [],
   "last": false,
@@ -3782,7 +3794,8 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1780&mari_mode=view@view": {
-  "_t": 1796744960.695084,
+  "_t": 1796745823.3687599,
+  "_v": "2026-12-09",
   "images": 4,
   "formats": [],
   "last": false,
@@ -3831,8 +3844,12 @@
   "venue": null
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998924&num2=00000&number=691&lock=N": {
-  "_t": 1796721516.6279106,
+  "_t": 1796745823.356975,
+  "_v": "2026-12-09",
   "images": 1,
+  "apply_start": "2026-12-05T15:00+09:00",
+  "apply_end": "2026-12-07T23:59+09:00",
+  "winner": "2026-12-08T15:00+09:00",
   "formats": [
    "대면",
    "영상통화"
@@ -3899,7 +3916,8 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1771&mari_mode=view@view": {
-  "_t": 1796710434.458423,
+  "_t": 1796745823.381537,
+  "_v": "2026-12-09",
   "images": 2,
   "formats": [],
   "last": false,
@@ -3907,7 +3925,8 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1770&mari_mode=view@view": {
-  "_t": 1796710434.458423,
+  "_t": 1796745823.3827574,
+  "_v": "2026-12-09",
   "images": 1,
   "formats": [],
   "last": false,
@@ -4000,7 +4019,8 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1777&mari_mode=view@view": {
-  "_t": 1796710434.458423,
+  "_t": 1796745823.3687599,
+  "_v": "2026-12-09",
   "images": 4,
   "formats": [],
   "last": false,
@@ -4008,7 +4028,8 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1776&mari_mode=view@view": {
-  "_t": 1796710434.458423,
+  "_t": 1796745823.3687599,
+  "_v": "2026-12-09",
   "images": 1,
   "formats": [],
   "last": false,
@@ -4155,8 +4176,12 @@
   "venue": null
  },
  "https://sound-wave.co.kr/board/free/read.html?no=263140&board_no=1": {
-  "_t": 1796719147.835569,
+  "_t": 1796745823.381537,
+  "_v": "2026-12-09",
   "images": 3,
+  "apply_start": "2026-12-07T16:00+09:00",
+  "apply_end": "2026-12-09T23:59+09:00",
+  "winner": "2026-12-10T15:00+09:00",
   "formats": [
    "대면",
    "영상통화"
@@ -4180,7 +4205,8 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1783&mari_mode=view@view": {
-  "_t": 1796730139.4136243,
+  "_t": 1796745823.3707669,
+  "_v": "2026-12-09",
   "images": 4,
   "formats": [],
   "last": false,
@@ -4218,7 +4244,8 @@
   "venue": null
  },
  "https://starlikemusic.com/product/fan-sign-event-1213-이한결lee-han-gyul-1st-mini-album-noise-random-ver/1291/category/69/display/1/": {
-  "_t": 1796710434.4545224,
+  "_t": 1796745823.356975,
+  "_v": "2026-12-09",
   "images": 1,
   "formats": [],
   "last": false,
@@ -4271,6 +4298,154 @@
   "apply_start": "2026-12-08T18:00+09:00",
   "apply_end": "2026-12-10T17:59+09:00",
   "winner": "2026-12-10T19:59+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/8e9bfa94-b37e-424e-9c1b-82feaf5f18d3": {
+  "_t": 1796745823.3474329,
+  "_v": "2026-12-09",
+  "images": 2,
+  "apply_start": "2026-12-02T17:00+09:00",
+  "apply_end": "2026-12-04T23:59+09:00",
+  "winner": "2026-12-07T16:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/875e3875-66ee-4626-b099-6a278038aca0": {
+  "_t": 1796745823.367491,
+  "_v": "2026-12-09",
+  "images": 3,
+  "apply_start": "2026-12-04T14:00+09:00",
+  "apply_end": "2026-12-13T23:59+09:00",
+  "winner": "2026-12-14T01:00+09:00",
+  "formats": [
+   "대면"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/7303e64e-ffcc-4ab9-9b4b-77d357f5809a": {
+  "_t": 1796745823.374983,
+  "_v": "2026-12-09",
+  "images": 2,
+  "apply_start": "2026-12-07T15:00+09:00",
+  "apply_end": "2026-12-15T23:59+09:00",
+  "winner": "2026-12-16T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://beatroad.co.kr/product/팬이벤트-verivery베리베리-8th-mini-album-confetti-발매기념-11-video-call-event-3차-/12124/category/150/display/1/": {
+  "_t": 1796745823.3848257,
+  "_v": "2026-12-09",
+  "images": 4,
+  "event_date": "2026-12-24",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://beatroad.co.kr/product/팬이벤트-verivery베리베리-8th-mini-album-confetti-발매기념-fan-sign-event-3차-응모-lu/12122/category/150/display/1/": {
+  "_t": 1796745823.3848257,
+  "_v": "2026-12-09",
+  "images": 4,
+  "event_date": "2026-12-24",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m2urecord.com/article/m2u-event/1/11145/": {
+  "_t": 1796745823.398804,
+  "_v": "2026-12-09",
+  "images": 2,
+  "apply_start": "2026-11-03T15:00+09:00",
+  "apply_end": "2026-11-05T23:59+09:00",
+  "winner": "2026-11-06T15:00+09:00",
+  "event_date": "2026-11-13",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m2urecord.com/article/m2u-event/1/11119/": {
+  "_t": 1796745823.4030669,
+  "_v": "2026-12-09",
+  "images": 2,
+  "apply_start": "2026-10-20T15:00+09:00",
+  "apply_end": "2026-10-22T23:59+09:00",
+  "winner": "2026-10-23T16:00+09:00",
+  "event_date": "2026-10-25",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m2urecord.com/article/m2u-event/1/11114/": {
+  "_t": 1796745823.4073927,
+  "_v": "2026-12-09",
+  "images": 2,
+  "apply_start": "2026-10-18T12:00+09:00",
+  "apply_end": "2026-10-20T17:00+09:00",
+  "winner": "2026-10-21T15:00+09:00",
+  "event_date": "2026-10-24",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://withmuu.com/goods/event_sale.php?sno=1682&type=ing": {
+  "_t": 1796745823.4125884,
+  "_v": "2026-12-09",
+  "images": 4,
+  "apply_start": "2026-11-19T17:00+09:00",
+  "apply_end": "2026-11-22T23:59+09:00",
+  "event_date": "2026-11-23",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996541&num2=00000": {
+  "_t": 1796745823.416089,
+  "_v": "2026-12-09",
+  "images": 1,
+  "apply_start": "2026-11-03T15:00+09:00",
+  "apply_end": "2026-11-05T23:59+09:00",
+  "event_date": "2026-11-06",
   "formats": [
    "대면",
    "영상통화"
