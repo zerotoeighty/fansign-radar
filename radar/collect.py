@@ -36,7 +36,7 @@ PROXY = CLOUD and bool(os.environ.get("FANSIGN_PROXY") and os.environ.get("SUBS_
 POSTED_KEEP_DAYS = 21      # 날짜가 제목에 없는 공지는 올라온 지 이 기간까지만 보여 준다
 DETAIL_TTL_HOURS = 12
 # 상세·이미지(OCR) 읽는 규칙을 바꾸면 이 값을 올린다 → 저장된 상세(12시간)·날짜 못 찾은 OCR(1일)을 기다리지 않고 바로 다시 읽음
-DETAIL_RULES = "2026-12-09"
+DETAIL_RULES = "2026-12-09b"
 
 
 def load_json(path, default):
@@ -408,15 +408,15 @@ def ocr_pass(events: list[dict], now: datetime, allow_new: bool = True) -> int:
             ev["_ocr_retry"] = True
             todo.append(ev)
             continue
-        if ev.get("apply_end") and not need_fmt and ev["url"] in cache:
+        if ev.get("apply_end") and not need_fmt and ev["url"] in cache and cache[ev["url"]].get("_v") == DETAIL_RULES:
             # 응모 기간·형식은 이미 있어도 행사일·장소는 이미지에만 있을 수 있다(프롬스토어) → 저장된 결과로 채움
             apply_ocr(ev, _ocr_sched_from_cache(cache[ev["url"]]))
             from_cache += 1
             continue
         if hit and ("formats" not in hit or "last" not in hit or "public" not in hit):
             hit = None   # 형식 읽기 추가 전 결과 → 다시 읽는다
-        if hit and not hit.get("apply_end") and hit.get("_v") != DETAIL_RULES:
-            hit = None   # 날짜를 못 찾은 기록은 읽는 규칙(OCR 보정)이 바뀌면 바로 다시 읽는다
+        if hit and hit.get("_v") != DETAIL_RULES:
+            hit = None   # 읽는 규칙(OCR 보정)이 바뀌면 저장 기록을 버리고 다시 읽는다 (AHOF '1*00'이 01:00으로 저장돼 있던 것)
         if hit:
             ttl = 7 * 86400 if hit.get("apply_end") else 86400
             if time.time() - hit.get("_t", 0) < ttl:
