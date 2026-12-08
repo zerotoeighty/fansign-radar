@@ -3277,7 +3277,7 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1703&type=ing": {
-  "_t": 1796106420.5123909,
+  "_t": 1796714951.2450862,
   "images": 4,
   "apply_start": "2026-12-01T15:00+09:00",
   "apply_end": "2026-12-03T23:59+09:00",
@@ -3291,7 +3291,7 @@
   "venue": null
  },
  "https://everlineshop.com/events/4502485d-5a4c-4d02-99dc-c9e64000c120": {
-  "_t": 1796106420.5181727,
+  "_t": 1796714951.25289,
   "images": 2,
   "apply_start": "2026-12-01T15:00+09:00",
   "apply_end": "2026-12-03T23:59+09:00",
@@ -4247,6 +4247,18 @@
   "event_date": "2026-12-18",
   "formats": [
    "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/19a37e12-5fc0-496c-8584-6f60db1d1038": {
+  "_t": 1796714951.2563965,
+  "images": 2,
+  "apply_start": "2026-12-08T15:00+09:00",
+  "apply_end": "2026-12-10T23:59+09:00",
+  "formats": [
    "영상통화"
   ],
   "last": false,
