@@ -83,8 +83,16 @@ def download(url: str, referer: str = "", min_bytes: int = 12000) -> str | None:
             data = base64.b64decode(url.split(",", 1)[1])
             ctype = url[5:url.find(";")]
         else:
-            r = _session.get(url, timeout=25, headers={"Referer": requote_uri(referer)} if referer else None)
-            if not r.ok:
+            # 서버(미국)에서 한국 판매처의 긴 공지 이미지(1~3MB)는 느릴 때가 있다 → 넉넉히, 한 번 더
+            # (2026-12-09 퍼스트뮤직 Big Ocean 1.7MB 이미지를 서버가 못 받아 일정을 놓쳤음)
+            r = None
+            for _try in range(2):
+                try:
+                    r = _session.get(url, timeout=60, headers={"Referer": requote_uri(referer)} if referer else None)
+                    break
+                except Exception:  # noqa: BLE001
+                    r = None
+            if r is None or not r.ok:
                 return None
             data, ctype = r.content, r.headers.get("Content-Type", "")
         if len(data) < min_bytes:

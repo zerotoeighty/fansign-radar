@@ -36,7 +36,7 @@ PROXY = CLOUD and bool(os.environ.get("FANSIGN_PROXY") and os.environ.get("SUBS_
 POSTED_KEEP_DAYS = 21      # 날짜가 제목에 없는 공지는 올라온 지 이 기간까지만 보여 준다
 DETAIL_TTL_HOURS = 12
 # 상세·이미지(OCR) 읽는 규칙을 바꾸면 이 값을 올린다 → 저장된 상세(12시간)·날짜 못 찾은 OCR(1일)을 기다리지 않고 바로 다시 읽음
-DETAIL_RULES = "2026-12-09d"
+DETAIL_RULES = "2026-12-09e"
 
 
 def load_json(path, default):
@@ -499,6 +499,17 @@ def ocr_pass(events: list[dict], now: datetime, allow_new: bool = True) -> int:
         sched["last"] = bool(LAST_FANSIGN.search(flat))
         sched["public"] = bool(PUBLIC.search(flat))
         sched["venue"] = find_venue(flat)
+        if ev.get("_ocr_reread"):
+            # 다시 읽었는데 이번엔 못 읽은 값(이미지 일부 실패 등)은 옛 기록 값을 지킨다
+            # (2026-12-09 서버에서 엠투유 TWS 행사일 12/17이 다시 읽기 한 번에 사라졌음)
+            prev = _ocr_sched_from_cache(cache.get(ev["url"]) or {})
+            if not sched.get("apply_end") and prev.get("apply_end"):
+                sched["apply_start"], sched["apply_end"] = prev.get("apply_start"), prev["apply_end"]
+            for k in ("winner", "event_date"):
+                if not sched.get(k) and prev.get(k):
+                    sched[k] = prev[k]
+            if not sched.get("formats") and prev.get("formats"):
+                sched["formats"] = prev["formats"]
         cache[ev["url"]] = {"_t": time.time(), "_v": DETAIL_RULES, "images": len(ps), **{k: iso(v) for k, v in sched.items()}}
         if ev.get("_ocr_retry"):
             cache[ev["url"]]["retried"] = True
