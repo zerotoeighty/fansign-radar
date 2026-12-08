@@ -381,7 +381,7 @@ def apply_ocr(ev: dict, sched: dict):
         ev["schedule_src"] = "image"
         w = sched.get("winner")
         if w and w > e and (not evd or w.date() <= evd) and not ev.get("winner"):
-            ev["winner"] = w
+            ev["winner"], ev["_winner_img"] = w, True
 
 
 def _ocr_mismatch(ev: dict, hit: dict) -> bool:
@@ -416,7 +416,12 @@ def ocr_pass(events: list[dict], now: datetime, allow_new: bool = True) -> int:
         if hit and ("formats" not in hit or "last" not in hit or "public" not in hit):
             hit = None   # 형식 읽기 추가 전 결과 → 다시 읽는다
         if hit and hit.get("_v") != DETAIL_RULES:
-            hit = None   # 읽는 규칙(OCR 보정)이 바뀌면 저장 기록을 버리고 다시 읽는다 (AHOF '1*00'이 01:00으로 저장돼 있던 것)
+            # 읽는 규칙(OCR 보정)이 바뀜 → 다시 읽는다 (AHOF '1*00'이 01:00으로 저장돼 있던 것).
+            # 차례가 안 와도 날짜가 비지 않게 옛 기록을 먼저 쓰고, 다시 읽으면 이미지에서 온 값만 바꾼다.
+            apply_ocr(ev, _ocr_sched_from_cache(hit))
+            ev["_ocr_reread"] = True
+            todo.append(ev)
+            continue
         if hit:
             ttl = 7 * 86400 if hit.get("apply_end") else 86400
             if time.time() - hit.get("_t", 0) < ttl:
@@ -464,6 +469,15 @@ def ocr_pass(events: list[dict], now: datetime, allow_new: bool = True) -> int:
         cache[ev["url"]] = {"_t": time.time(), "_v": DETAIL_RULES, "images": len(ps), **{k: iso(v) for k, v in sched.items()}}
         if ev.get("_ocr_retry"):
             cache[ev["url"]]["retried"] = True
+        if ev.get("_ocr_reread"):      # 옛 규칙으로 읽어 넣은 값은 지우고 새로 읽은 값으로
+            if ev.get("schedule_src") == "image":
+                ev["apply_start"] = ev["apply_end"] = None
+                ev.pop("schedule_src", None)
+            if ev.pop("_winner_img", False):
+                ev["winner"] = None
+            if ev.get("event_date_src") == "image":
+                ev["event_date"] = None
+                ev.pop("event_date_src", None)
         apply_ocr(ev, sched)
         if ev.get("schedule_src") == "image":
             found += 1
