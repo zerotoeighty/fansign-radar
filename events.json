@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-09T01:04+09:00",
- "took_seconds": 121.4,
+ "checked_at": "2026-12-09T01:18+09:00",
+ "took_seconds": 1035.1,
  "events": [
   {
    "id": "c24afdabf5ed",
@@ -725,6 +725,7 @@
    "title": "[온라인몰] 1212 TEEN TOP (틴탑) 11th EP [DON’T STOP] MEET&DIY&CALL FAN SIGN EVENT",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998927&num2=00000&number=689&lock=N",
    "formats": [
+    "대면",
     "영상통화"
    ],
    "overseas": false,
@@ -741,6 +742,30 @@
    "status": "closed",
    "artist_raw": "TEEN TOP (틴탑)",
    "first_seen": "2026-11-30T15:13+09:00"
+  },
+  {
+   "id": "72d62a39aa1a",
+   "store": "사운드웨이브",
+   "artist": "TIOT (티아이오티)",
+   "title": "[온라인몰] [1212 카페밋앤그릿] TIOT(티아이오티) CAFE MEET & GREET EVENT",
+   "url": "https://sound-wave.co.kr/board/free/read.html?no=262343&board_no=1",
+   "formats": [
+    "대면"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-12",
+   "apply_start": "2026-11-30T16:00+09:00",
+   "apply_end": "2026-12-03T23:59+09:00",
+   "winner": "2026-12-04T15:00+09:00",
+   "posted": "2026-11-26",
+   "winner_posted": false,
+   "status": "closed",
+   "artist_raw": "TIOT(티아이오티)",
+   "first_seen": "2026-12-09T01:18+09:00",
+   "schedule_src": "image"
   },
   {
    "id": "21d81cd375da",
@@ -824,6 +849,7 @@
    "title": "[온라인몰] 1212 ODD YOUTH 3rd Single [can’t go back] MEET&DIY&CALL EVENT",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998924&num2=00000&number=691&lock=N",
    "formats": [
+    "대면",
     "영상통화"
    ],
    "overseas": false,
@@ -1981,6 +2007,7 @@
    "title": "AND2BLE (앤더블) 미니 2집 ‘Sequence 02: Attraction’ (POCAALBUM) EARLY CHRISTMAS MEET&CALL EVENT",
    "url": "https://www.makestar.com/product/22981",
    "formats": [
+    "대면",
     "영상통화"
    ],
    "overseas": false,
@@ -2263,6 +2290,7 @@
    "title": "OURBIRTHDAY [Our Birthday] 1:1 PHOTO&MEET&CALL EVENT PART.2",
    "url": "https://www.makestar.com/product/22972",
    "formats": [
+    "대면",
     "영상통화"
    ],
    "overseas": false,
@@ -2286,6 +2314,7 @@
    "title": "[온라인몰] 1226 82MAJOR 2ND SINGLE ALBUM [HEAT] MEET&DIY&CALL FAN SIGN EVENT",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998933&num2=00000&number=684&lock=N",
    "formats": [
+    "대면",
     "영상통화"
    ],
    "overseas": false,
@@ -3110,7 +3139,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.4,
+   "seconds": 0.8,
    "status": "ok",
    "found": 12,
    "fansign": 11,
@@ -3120,7 +3149,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.2,
+   "seconds": 1.1,
    "status": "ok",
    "found": 11,
    "fansign": 5,
@@ -3130,7 +3159,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.8,
+   "seconds": 1.5,
    "status": "ok",
    "found": 5,
    "fansign": 2,
@@ -3140,7 +3169,7 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 34.7,
+   "seconds": 31.4,
    "status": "ok",
    "found": 31,
    "fansign": 10,
@@ -3150,7 +3179,7 @@
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 1.6,
+   "seconds": 1.4,
    "status": "ok",
    "found": 10,
    "fansign": 9,
@@ -3160,7 +3189,7 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 23.6,
+   "seconds": 23.4,
    "status": "ok",
    "found": 55,
    "fansign": 40,
@@ -3170,7 +3199,7 @@
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 0.4,
+   "seconds": 0.5,
    "status": "ok",
    "found": 22,
    "fansign": 6,
@@ -3190,17 +3219,17 @@
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.2,
+   "seconds": 1.3,
    "status": "ok",
    "found": 15,
-   "fansign": 10,
+   "fansign": 11,
    "empty_ok": false,
-   "count": 8
+   "count": 9
   },
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.1,
+   "seconds": 1.3,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -3210,7 +3239,7 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 110.8,
+   "seconds": 110.4,
    "status": "error",
    "message": "ConnectTimeout: HTTPSConnectionPool(host='www.kpop2gether.com', port=443): Max retries exceeded with url: /board/board.html?code=912enter_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='w",
    "count": 0,
@@ -3219,7 +3248,7 @@
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.3,
+   "seconds": 1.2,
    "status": "ok",
    "found": 40,
    "fansign": 19,
@@ -3239,7 +3268,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 0.3,
+   "seconds": 0.6,
    "status": "ok",
    "found": 19,
    "fansign": 1,
@@ -3249,7 +3278,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 1.6,
+   "seconds": 1.4,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -3259,7 +3288,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 1.4,
+   "seconds": 1.3,
    "status": "ok",
    "found": 8,
    "fansign": 3,
@@ -3269,7 +3298,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 41.3,
+   "seconds": 30.8,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -3279,17 +3308,16 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 3.3,
-   "status": "empty",
-   "found": 309,
-   "fansign": 0,
-   "empty_ok": true,
-   "count": 0
+   "seconds": 26.4,
+   "status": "error",
+   "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.aladin.co.kr/events/wevent_main_music.aspx",
+   "count": 0,
+   "carried": 0
   },
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 1.6,
+   "seconds": 1.2,
    "status": "ok",
    "found": 17,
    "fansign": 13,
@@ -3299,7 +3327,7 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 17.9,
+   "seconds": 9.0,
    "status": "ok",
    "found": 9,
    "fansign": 9,

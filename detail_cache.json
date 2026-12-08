@@ -1488,5 +1488,16 @@
   "public": false,
   "venue": null,
   "last": false
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=262343&board_no=1": {
+  "_t": 1796746797.2720666,
+  "_v": "2026-12-09",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
  }
 }
