@@ -321,6 +321,10 @@ def classify(title: str, hint: str = "") -> dict | None:
     # "1:1 영상통화 팬사인회", "MEET&DIY&CALL FAN SIGN EVENT"의 '팬사인회'는 영상통화 행사 이름이므로 대면으로 치지 않는다
     after_call = re.sub(rf"(?:{CALL.pattern})\s*(?:팬\s*사인회|사인회|fan\s*-?\s*sign(?:ing)?)?", " ", t, flags=re.I)
     has_meet = bool(MEET.search(after_call))
+    # MEET&CALL · MEET&DIY&CALL · PHOTO&MEET&CALL = 대면(팬사인) + 영상통화 (2026-12-09 확인: 뮤직아트 3·메이크스타 2·
+    # 헬로라이브·점프업 모두 대면 팬사인회 포함. 예전엔 영상통화로만 쳤음)
+    if re.search(r"\bmeet\s*(?:&|and|＆)", t, re.I):
+        has_meet = True
     # 뮤직플랜트 "[11/29 ONLINE] … 팬사인회" = 영상통화 팬사인회
     if re.search(r"\[[\d/\s]*online", title, re.I) and not re.search(r"대면|offline|오프라인", title, re.I):
         has_meet = False
