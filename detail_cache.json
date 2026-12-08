@@ -10,7 +10,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1626": {
-  "_t": 1796663237.523604,
+  "_t": 1796709782.699555,
   "event_date": "2026-12-19",
   "gone": false,
   "start": "2026-11-24T11:00+09:00",
@@ -775,7 +775,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=263017&board_no=1": {
-  "_t": 1796663237.523604,
+  "_t": 1796709782.701564,
   "gone": false,
   "start": null,
   "end": null,
@@ -1353,6 +1353,56 @@
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996426&num2=00000": {
   "_t": 1796706310.887413,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://kr.ktown4u.com/eventinfo?eve_no=44638577&biz_no=967": {
+  "_t": 1796709782.701564,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11231&cate_no=48&display_group=1": {
+  "_t": 1796709782.699555,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11230&cate_no=48&display_group=1": {
+  "_t": 1796709782.699555,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/fan-sign-event-1213-이한결lee-han-gyul-1st-mini-album-noise-random-ver/1291/category/69/display/1/": {
+  "_t": 1796709782.7035754,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11896/": {
+  "_t": 1796709783.4315462,
   "gone": false,
   "start": null,
   "end": null,

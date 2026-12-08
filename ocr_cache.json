@@ -3458,7 +3458,7 @@
   "venue": null
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999759&num2=00000&number=236&lock=N": {
-  "_t": 1796622072.0969427,
+  "_t": 1796710434.4525154,
   "images": 1,
   "formats": [
    "대면",
@@ -3899,7 +3899,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1771&mari_mode=view@view": {
-  "_t": 1796622072.1148164,
+  "_t": 1796710434.458423,
   "images": 2,
   "formats": [],
   "last": false,
@@ -3907,7 +3907,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1770&mari_mode=view@view": {
-  "_t": 1796622072.1148164,
+  "_t": 1796710434.458423,
   "images": 1,
   "formats": [],
   "last": false,
@@ -4000,7 +4000,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1777&mari_mode=view@view": {
-  "_t": 1796622072.1090252,
+  "_t": 1796710434.458423,
   "images": 4,
   "formats": [],
   "last": false,
@@ -4008,7 +4008,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1776&mari_mode=view@view": {
-  "_t": 1796622072.1090252,
+  "_t": 1796710434.458423,
   "images": 1,
   "formats": [],
   "last": false,
@@ -4193,6 +4193,58 @@
   "apply_start": "2026-12-08T14:00+09:00",
   "apply_end": "2026-12-10T11:59+09:00",
   "winner": "2026-12-11T19:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11231&cate_no=48&display_group=1": {
+  "_t": 1796710434.4545224,
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11230&cate_no=48&display_group=1": {
+  "_t": 1796710434.4545224,
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/fan-sign-event-1213-이한결lee-han-gyul-1st-mini-album-noise-random-ver/1291/category/69/display/1/": {
+  "_t": 1796710434.4545224,
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/11896/": {
+  "_t": 1796710434.458015,
+  "images": 2,
+  "apply_start": "2026-12-08T15:00+09:00",
+  "apply_end": "2026-12-10T23:59+09:00",
+  "winner": "2026-12-11T15:00+09:00",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://kr.ktown4u.com/eventinfo?eve_no=44638577&biz_no=967": {
+  "_t": 1796710434.4645193,
+  "images": 1,
+  "apply_start": "2026-12-08T15:00+09:00",
+  "apply_end": "2026-12-10T23:59+09:00",
+  "winner": "2026-12-11T17:00+09:00",
+  "event_date": "2026-12-18",
   "formats": [
    "대면",
    "영상통화"
