@@ -201,7 +201,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996446&num2=00000": {
-  "_t": 1796659566.6224873,
+  "_t": 1796706311.4483557,
   "gone": false,
   "start": null,
   "end": null,
@@ -417,7 +417,7 @@
   "last": false
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998926&num2=00000&number=690&lock=N": {
-  "_t": 1796659565.4285758,
+  "_t": 1796706309.9387338,
   "gone": false,
   "start": null,
   "end": null,
@@ -427,7 +427,7 @@
   "last": false
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998927&num2=00000&number=689&lock=N": {
-  "_t": 1796659565.4305873,
+  "_t": 1796706309.9387338,
   "gone": false,
   "start": null,
   "end": null,
@@ -437,7 +437,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996438&num2=00000": {
-  "_t": 1796659565.4366462,
+  "_t": 1796706310.923798,
   "gone": false,
   "start": null,
   "end": null,
@@ -490,7 +490,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996437&num2=00000": {
-  "_t": 1796659565.4342935,
+  "_t": 1796706310.893457,
   "gone": false,
   "start": null,
   "end": null,
@@ -635,7 +635,7 @@
   "last": false
  },
  "https://everlineshop.com/events/dd06dd35-9681-4cec-8cdd-04f5f4dfd54f": {
-  "_t": 1796464441.6329176,
+  "_t": 1796706309.9326932,
   "gone": false,
   "start": null,
   "end": null,
@@ -895,7 +895,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1780&mari_mode=view@view": {
-  "_t": 1796659565.4326015,
+  "_t": 1796706310.8779979,
   "event_date": "2026-12-21",
   "gone": false,
   "start": null,
@@ -906,7 +906,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1781&mari_mode=view@view": {
-  "_t": 1796659565.4326015,
+  "_t": 1796706310.6745577,
   "event_date": "2026-12-21",
   "gone": false,
   "start": null,
@@ -1302,6 +1302,57 @@
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1783&mari_mode=view@view": {
   "_t": 1796684464.7530112,
   "event_date": "2026-12-21",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://everlineshop.com/events/53b23936-8257-4960-979a-3392baf462e5": {
+  "_t": 1796706309.9326932,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "대면",
+   "영상통화"
+  ]
+ },
+ "https://everlineshop.com/events/4502485d-5a4c-4d02-99dc-c9e64000c120": {
+  "_t": 1796706309.9347072,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "대면",
+   "영상통화"
+  ]
+ },
+ "https://everlineshop.com/events/82b22505-9676-4480-b6ed-124511fc57e1": {
+  "_t": 1796706309.9326932,
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "영상통화"
+  ]
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996426&num2=00000": {
+  "_t": 1796706310.887413,
   "gone": false,
   "start": null,
   "end": null,
