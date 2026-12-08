@@ -1036,7 +1036,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996430&num2=00000": {
-  "_t": 1796676891.7737687,
+  "_t": 1796720595.5425506,
   "gone": false,
   "start": null,
   "end": null,
@@ -1046,9 +1046,9 @@
   "last": false
  },
  "https://everlineshop.com/events/006e39cc-00a9-4763-a88b-978a965faf56": {
-  "_t": 1796676890.556686,
+  "_t": 1796720594.0041845,
   "gone": false,
-  "start": "2026-12-06T00:00+09:00",
+  "start": "2026-12-06T15:00+09:00",
   "end": "2026-12-08T23:59+09:00",
   "winner": null,
   "public": false,
@@ -1060,7 +1060,7 @@
   ]
  },
  "https://jumpupent.com/product/detail.html?product_no=11215&cate_no=48&display_group=1": {
-  "_t": 1796676890.562468,
+  "_t": 1796720594.0100422,
   "gone": false,
   "start": null,
   "end": null,
@@ -1070,7 +1070,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11216&cate_no=48&display_group=1": {
-  "_t": 1796676890.5609088,
+  "_t": 1796720594.0095787,
   "gone": false,
   "start": null,
   "end": null,
@@ -1080,14 +1080,14 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1640": {
-  "_t": 1796676890.5604525,
+  "_t": 1796720594.0080225,
   "event_date": "2026-12-23",
   "seg_formats": [
    "영상통화"
   ],
   "gone": false,
-  "start": "2026-12-06T15:00+09:00",
-  "end": "2026-12-08T23:59+09:00",
+  "start": null,
+  "end": null,
   "winner": "2026-12-09T15:00+09:00",
   "public": false,
   "venue": null,
@@ -1260,7 +1260,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1653": {
-  "_t": 1796676890.5575383,
+  "_t": 1796720594.0061972,
   "event_date": "2026-12-20",
   "seg_formats": [
    "대면",
@@ -1275,7 +1275,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1646": {
-  "_t": 1796676890.5575383,
+  "_t": 1796720594.0061972,
   "event_date": "2026-12-15",
   "seg_formats": [
    "대면",
