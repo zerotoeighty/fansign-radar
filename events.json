@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-08T11:25+09:00",
- "took_seconds": 54.6,
+ "checked_at": "2026-12-08T11:27+09:00",
+ "took_seconds": 40.3,
  "events": [
   {
    "id": "6d500c577d49",
@@ -2692,31 +2692,6 @@
    "first_seen": "2026-12-03T15:19+09:00"
   },
   {
-   "id": "fff41e9dd3a7",
-   "store": "프롬스토어",
-   "artist": "KIM JAE JOONG (김재중)",
-   "title": "KIM JAE JOONG 2027 SEASON'S GREETINGS : UNFREEZE CLUB",
-   "url": "https://store.frommyarti.com/bundle/31024",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-16",
-   "apply_start": null,
-   "apply_end": "2026-12-06T23:59+09:00",
-   "winner": null,
-   "posted": "2026-11-23",
-   "winner_posted": false,
-   "event_date_src": "image",
-   "status": "closed",
-   "artist_raw": "KIM JAE JOONG",
-   "first_seen": "2026-11-25T17:45+09:00"
-  },
-  {
    "id": "cbfb12cbfc62",
    "store": "애플뮤직",
    "artist": "NOWZ (나우즈)",
@@ -2964,7 +2939,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 0.9,
+   "seconds": 1.0,
    "status": "ok",
    "found": 12,
    "fansign": 7,
@@ -2984,7 +2959,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.4,
+   "seconds": 1.6,
    "status": "empty",
    "found": 8,
    "fansign": 5,
@@ -2994,19 +2969,17 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 33.3,
-   "status": "parse_error",
-   "found": 0,
-   "fansign": 0,
+   "seconds": 35.0,
+   "status": "ok",
+   "found": 32,
+   "fansign": 11,
    "empty_ok": false,
-   "carried": 7,
-   "count": 7,
-   "message": "목록 구조를 못 찾았어요 (사이트가 바뀌었을 수 있어요)"
+   "count": 7
   },
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 1.7,
+   "seconds": 1.4,
    "status": "ok",
    "found": 10,
    "fansign": 9,
@@ -3016,7 +2989,7 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 27.4,
+   "seconds": 26.1,
    "status": "ok",
    "found": 59,
    "fansign": 42,
@@ -3026,7 +2999,7 @@
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 1.0,
+   "seconds": 0.5,
    "status": "ok",
    "found": 19,
    "fansign": 4,
@@ -3046,7 +3019,7 @@
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.3,
+   "seconds": 1.4,
    "status": "ok",
    "found": 15,
    "fansign": 10,
@@ -3056,7 +3029,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.4,
+   "seconds": 1.2,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -3076,7 +3049,7 @@
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.5,
+   "seconds": 1.8,
    "status": "ok",
    "found": 39,
    "fansign": 18,
@@ -3086,7 +3059,7 @@
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.7,
+   "seconds": 1.1,
    "status": "ok",
    "found": 20,
    "fansign": 10,
@@ -3106,7 +3079,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 1.6,
+   "seconds": 3.1,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -3116,7 +3089,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 3.5,
+   "seconds": 2.7,
    "status": "ok",
    "found": 5,
    "fansign": 2,
@@ -3126,7 +3099,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 38.5,
+   "seconds": 32.5,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -3136,7 +3109,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 3.0,
+   "seconds": 2.2,
    "status": "empty",
    "found": 309,
    "fansign": 0,
@@ -3146,7 +3119,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 2.9,
+   "seconds": 1.9,
    "status": "ok",
    "found": 17,
    "fansign": 13,
@@ -3156,12 +3129,12 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 8.1,
+   "seconds": 6.8,
    "status": "ok",
-   "found": 6,
-   "fansign": 6,
+   "found": 2,
+   "fansign": 2,
    "empty_ok": true,
-   "count": 3
+   "count": 2
   }
  ]
 }
