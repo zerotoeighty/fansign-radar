@@ -16,9 +16,8 @@
   "alerted": false
  },
  "위드뮤": {
-  "fails": 1,
-  "alerted": false,
-  "last": "RuntimeError: 크롬 렌더링 시간 초과"
+  "fails": 0,
+  "alerted": false
  },
  "메이크스타": {
   "fails": 0,
