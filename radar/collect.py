@@ -176,7 +176,7 @@ GONE = re.compile(r"삭제된\s*(?:상품|게시물)|존재하지\s*않는\s*(?:
                   r"판매\s*종료된\s*상품")
 
 
-EVENT_SEG = re.compile(r"(?:이벤트|행사|팬\s*사인회|사인회)\s*(?:일시|일정)")
+EVENT_SEG = re.compile(r"(?:이벤트|행사|팬\s*사인회|사인회|비디오\s*콜|영상\s*통화|영통|팬\s*미팅)\s*(?:일시|일정)")
 
 
 def schedule_segment(text: str) -> dict:
@@ -186,7 +186,7 @@ def schedule_segment(text: str) -> dict:
     if not m:
         return {}
     seg = normalize(text[m.end(): m.end() + 260])
-    seg = re.split(r"응모\s*기간|응모\s*방법|당첨", seg)[0]
+    seg = re.split(r"응모\s*기간|응모\s*방법|당첨|티켓\s*오픈", seg)[0]
     out = {}
     for dm in SINGLE.finditer(seg):
         dt = _mk(dm.groups())

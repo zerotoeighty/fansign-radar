@@ -111,6 +111,7 @@ def render(url: str, budget_ms: int = 15000, timeout: int = 75) -> str:
                          "--disable-extensions", "--mute-audio", f"--user-data-dir={profile}",
                          f"--virtual-time-budget={budget_ms}", "--dump-dom", url],
                         stdout=out, stderr=subprocess.DEVNULL, timeout=timeout, creationflags=flags,
+                        env={**os.environ, "TZ": "Asia/Seoul"},  # 서버(UTC)에서도 한국 시각으로 그리게
                     )
                 except subprocess.TimeoutExpired as e:
                     raise RuntimeError("크롬 렌더링 시간 초과") from e

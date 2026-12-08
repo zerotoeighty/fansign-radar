@@ -31,6 +31,8 @@ jobs:
     runs-on: windows-latest
     timeout-minutes: 45
     steps:
+      - name: 서버 시간대를 한국 시간으로 (헬로라이브 등 크롬 화면이 브라우저 시간대로 시각을 그림)
+        run: tzutil /s "Korea Standard Time"
       - uses: actions/checkout@v4
       - name: 지난 기록 가져오기 (data 브랜치)
         uses: actions/checkout@v4

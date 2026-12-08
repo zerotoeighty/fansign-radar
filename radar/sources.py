@@ -85,7 +85,9 @@ def everline() -> Result:
     for a, link in _anchors(fetch(url), url, r"^/events/[0-9a-f-]{20,}"):
         t = text_of(a)
         start, end = parse_period(t)
-        title = re.sub(r"^.*?\d{4}\.\s*\d{1,2}\.\s*\d{1,2}\s*~\s*\d{4}\.\s*\d{1,2}\.\s*\d{1,2}\s*", "", t)
+        # 기간 모양: 「2026. 12. 7 14:00 ~ 2026. 12. 9 12:00」 (시각은 있을 수도 없을 수도)
+        title = re.sub(r"^.*?\d{4}\.\s*\d{1,2}\.\s*\d{1,2}\.?(?:\s*\d{1,2}:\d{2})?\s*~\s*"
+                       r"\d{4}\.\s*\d{1,2}\.\s*\d{1,2}\.?(?:\s*\d{1,2}:\d{2})?\s*", "", t)
         title = re.sub(r"^(진행중|종료|마감|예정)\s*", "", title)
         res.found += 1
         res.items.append({"title": clean_title(title), "url": link, "row": t, "start": start, "end": end,
