@@ -36,7 +36,7 @@ PROXY = CLOUD and bool(os.environ.get("FANSIGN_PROXY") and os.environ.get("SUBS_
 POSTED_KEEP_DAYS = 21      # 날짜가 제목에 없는 공지는 올라온 지 이 기간까지만 보여 준다
 DETAIL_TTL_HOURS = 12
 # 상세·이미지(OCR) 읽는 규칙을 바꾸면 이 값을 올린다 → 저장된 상세(12시간)·날짜 못 찾은 OCR(1일)을 기다리지 않고 바로 다시 읽음
-DETAIL_RULES = "2026-12-09b"
+DETAIL_RULES = "2026-12-09d"
 
 
 def load_json(path, default):
@@ -325,7 +325,8 @@ def dedupe(events: list[dict]) -> list[dict]:
 
 OCR_CACHE = os.path.join(DATA, "ocr_cache.json")
 OCR_PER_RUN = 80          # 한 번 수집할 때 새로 읽을 최대 공지 수
-OCR_IMAGES_PER_EVENT = 4
+OCR_IMAGES_PER_EVENT = 6   # 공통 배너는 따로 건너뛰므로 공지 이미지만 6장까지
+OCR_SHARED = os.path.join(DATA, "ocr_shared.json")   # 공통 배너 기억 (이미지 주소 → 나온 공지들)
 OCR_SKIP_STORES = {"헬로라이브", "메이크스타"}   # 목록·API에 일정이 이미 있음
 RENDER_STORES = {"위드뮤", "후즈팬", "프롬스토어"}             # 상세 페이지도 크롬으로 열어야 함
 
@@ -382,6 +383,11 @@ def apply_ocr(ev: dict, sched: dict):
         w = sched.get("winner")
         if w and w > e and (not evd or w.date() <= evd) and not ev.get("winner"):
             ev["winner"], ev["_winner_img"] = w, True
+    elif isinstance(ev.get("apply_end"), datetime) and not ev.get("winner") and sched.get("winner"):
+        # 응모 기간은 상세 글자·X에서 이미 얻었고 발표일만 이미지에 있는 경우 (비트로드 베리베리)
+        w, a = sched["winner"], ev["apply_end"]
+        if a < w <= a + timedelta(days=10) and (not evd or w.date() <= evd):
+            ev["winner"], ev["_winner_img"] = w, True
 
 
 def _ocr_mismatch(ev: dict, hit: dict) -> bool:
@@ -430,20 +436,31 @@ def ocr_pass(events: list[dict], now: datetime, allow_new: bool = True) -> int:
                 continue
         todo.append(ev)
     # 행사가 가까운 것부터
-    todo.sort(key=lambda e: e["event_date"] if isinstance(e.get("event_date"), date) else date(2100, 1, 1))
+    def _soon(e):   # 행사일이 없으면 응모 마감일로 (응모 중인데 행사일만 이미지에 있는 공지가 뒤로 밀리지 않게)
+        if isinstance(e.get("event_date"), date):
+            return e["event_date"]
+        a = e.get("apply_end")
+        return a.date() if isinstance(a, datetime) else date(2100, 1, 1)
+    todo.sort(key=_soon)
     todo = todo[:OCR_PER_RUN]
     if not todo or not allow_new:
         if from_cache:
             log(f"  이미지 일정: 저장된 결과 {from_cache}건 사용" + (f", 새로 읽을 공지 {len(todo)}건은 알림 뒤에" if todo else ""))
         return len(todo)
 
-    def gather(ev):
+    def find(ev):
         try:
             html = render(ev["url"], budget_ms=15000) if ev["store"] in RENDER_STORES else fetch(ev["url"], timeout=15, retries=1)
         except Exception:  # noqa: BLE001
             return ev, []
+        return ev, ocr.find_images(html, ev["url"])[:20]
+
+    def gather(item):
+        ev, urls = item
         paths = []
-        for u in ocr.find_images(html, ev["url"])[:12]:
+        for u in urls:
+            if u in shared:
+                continue   # 여러 공지에 똑같이 붙는 판매처 공통 배너 (비트로드 한터·써클차트 안내 등)
             p = ocr.download(u, referer=ev["url"])
             if p and p not in paths:
                 paths.append(p)
@@ -453,7 +470,23 @@ def ocr_pass(events: list[dict], now: datetime, allow_new: bool = True) -> int:
 
     t0 = time.time()
     with ThreadPoolExecutor(max_workers=4) as pool:
-        gathered = list(pool.map(gather, todo))
+        found_imgs = list(pool.map(find, todo))
+    # 공통 배너 기억: 이미지 주소 → 그 이미지가 나온 공지들. 서로 다른 공지 2곳 이상에서 나오면 공통 배너로 보고 건너뛴다.
+    # 공지 이미지가 배너 뒤에 있어 장수 제한에 밀리던 문제 (2026-12-09 비트로드 베리베리: 응모 기간이 5번째 장)
+    seen_imgs = load_json(OCR_SHARED, {})
+    now_t = time.time()
+    # 같은 아티스트의 대면·영상통화 상품은 공지 이미지를 같이 쓴다(디어마이뮤즈 정대현) → 아티스트가 서로 다를 때만 배너로 본다
+    for ev, urls in found_imgs:
+        who = re.sub(r"\W", "", (ev.get("artist") or "").lower()) or ev["url"]
+        for u in urls:
+            seen_imgs.setdefault(u, {})[ev["url"]] = [now_t, who]
+    seen_imgs = {u: {k: v for k, v in m.items() if isinstance(v, list) and now_t - v[0] < 60 * 86400}
+                 for u, m in seen_imgs.items()}
+    seen_imgs = {u: m for u, m in seen_imgs.items() if m}
+    save_json(OCR_SHARED, seen_imgs)
+    shared = {u for u, m in seen_imgs.items() if len({v[1] for v in m.values()}) >= 2}
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        gathered = list(pool.map(gather, found_imgs))
     all_paths = sorted({p for _ev, ps in gathered for p in ps})
     texts = dict(zip(all_paths, ocr.ocr_files(all_paths, timeout=60 + 8 * len(all_paths)))) if all_paths else {}
     found = 0
