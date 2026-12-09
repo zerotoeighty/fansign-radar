@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-10T06:25+09:00",
- "took_seconds": 121.3,
+ "checked_at": "2026-12-10T07:09+09:00",
+ "took_seconds": 42.6,
  "events": [
   {
    "id": "56d9a5156b13",
@@ -1166,30 +1166,6 @@
    "first_seen": "2026-12-09T18:25+09:00"
   },
   {
-   "id": "56fb978f27c3",
-   "store": "헬로라이브",
-   "artist": "xikers (싸이커스)",
-   "title": "[MEET&CALL EVENT 2] xikers(싸이커스) 8TH MINI ALBUM ‘ROUTE ZERO : The CALLING’",
-   "url": "https://hellolive.tv/ko/detail/1646",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-15",
-   "apply_start": "2026-12-07T15:00+09:00",
-   "apply_end": "2026-12-09T12:00+09:00",
-   "winner": "2026-12-10T16:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "status": "closed",
-   "artist_raw": "xikers",
-   "first_seen": "2026-12-07T16:25+09:00"
-  },
-  {
    "id": "901600a3e108",
    "store": "위드뮤",
    "artist": "HEART OF WOMAN (하트오브우먼)",
@@ -1332,29 +1308,6 @@
    "schedule_src": "image",
    "status": "open",
    "artist_raw": "KickFlip",
-   "first_seen": "2026-12-09T15:25+09:00"
-  },
-  {
-   "id": "4d00f0b9f2cd",
-   "store": "헬로라이브",
-   "artist": "idntt (아이덴티티)",
-   "title": "[VIDEO CALL EVENT 11] idntt <itsnotover> Objekt Music Album",
-   "url": "https://hellolive.tv/ko/detail/1650",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-16",
-   "apply_start": "2026-12-09T15:00+09:00",
-   "apply_end": "2026-12-12T00:00+09:00",
-   "winner": "2026-12-14T15:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "status": "open",
-   "artist_raw": "idntt",
    "first_seen": "2026-12-09T15:25+09:00"
   },
   {
@@ -1682,30 +1635,6 @@
    "first_seen": "2026-12-08T14:04+09:00"
   },
   {
-   "id": "36c8b456782f",
-   "store": "헬로라이브",
-   "artist": "FLARE U (플레어 유)",
-   "title": "[MEET&CALL EVENT 2] FLARE U (플레어 유) 2nd Mini Album [LOVEHOOD]",
-   "url": "https://hellolive.tv/ko/detail/1648",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-19",
-   "apply_start": "2026-12-09T15:00+09:00",
-   "apply_end": "2026-12-12T00:00+09:00",
-   "winner": "2026-12-12T17:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "status": "open",
-   "artist_raw": "FLARE U",
-   "first_seen": "2026-12-09T15:25+09:00"
-  },
-  {
    "id": "f6d0be428501",
    "store": "뮤직아트",
    "artist": "JEON SOMI (전소미)",
@@ -1853,30 +1782,6 @@
    "status": "closed",
    "artist_raw": "YUHZ(유어즈)",
    "first_seen": "2026-12-06T14:00+09:00"
-  },
-  {
-   "id": "501fbac108d8",
-   "store": "헬로라이브",
-   "artist": "ATEEZ (에이티즈)",
-   "title": "[MEET&CALL EVENT 2] ATEEZ(에이티즈) 15TH MINI ALBUM [GOLDEN HOUR : Part.6]",
-   "url": "https://hellolive.tv/ko/detail/1653",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-20",
-   "apply_start": "2026-12-07T15:00+09:00",
-   "apply_end": "2026-12-10T00:00+09:00",
-   "winner": "2026-12-10T17:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "status": "closed",
-   "artist_raw": "에이티즈",
-   "first_seen": "2026-12-07T16:25+09:00"
   },
   {
    "id": "fd720dcb9d26",
@@ -2138,29 +2043,6 @@
    "status": "closed",
    "artist_raw": "ATEEZ",
    "first_seen": "base@2026-12-07T19:16+09:00"
-  },
-  {
-   "id": "91edaffda751",
-   "store": "헬로라이브",
-   "artist": "ARTMS (아르테미스)",
-   "title": "[VIDEO CALL EVENT 6] ARTMS <Hyper-Ego>",
-   "url": "https://hellolive.tv/ko/detail/1640",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-23",
-   "apply_start": "2026-12-06T15:00+09:00",
-   "apply_end": "2026-12-09T00:00+09:00",
-   "winner": "2026-12-09T15:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "status": "closed",
-   "artist_raw": "ARTMS",
-   "first_seen": "2026-12-06T16:05+09:00"
   },
   {
    "id": "ca36f27e909b",
@@ -2597,29 +2479,6 @@
    "status": "closed",
    "artist_raw": "원어스(ONEUS)",
    "first_seen": "2026-11-26T16:12+09:00"
-  },
-  {
-   "id": "41dece620f3f",
-   "store": "헬로라이브",
-   "artist": "EPTS",
-   "title": "[VIDEO CALL EVENT] EPTS VIDEO CALL In December",
-   "url": "https://hellolive.tv/ko/detail/1644",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-27",
-   "apply_start": "2026-12-02T18:00+09:00",
-   "apply_end": "2026-12-27T10:00+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "open",
-   "artist_raw": "EPTS",
-   "first_seen": "2026-12-01T18:40+09:00"
   },
   {
    "id": "01512086e037",
@@ -3220,7 +3079,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.2,
+   "seconds": 1.5,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -3230,7 +3089,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.3,
+   "seconds": 1.6,
    "status": "empty",
    "found": 2,
    "fansign": 0,
@@ -3240,26 +3099,27 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 31.7,
-   "status": "ok",
-   "found": 33,
-   "fansign": 12,
+   "seconds": 34.1,
+   "status": "empty",
+   "found": 20,
+   "fansign": 0,
    "empty_ok": false,
-   "count": 6
+   "count": 0
   },
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 110.8,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='musicart.kr', port=443): Max retries exceeded with url: /m/board.html?code=musicart_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='musicart.kr',",
-   "count": 0,
-   "carried": 5
+   "seconds": 2.0,
+   "status": "ok",
+   "found": 10,
+   "fansign": 9,
+   "empty_ok": false,
+   "count": 5
   },
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 27.2,
+   "seconds": 26.2,
    "status": "ok",
    "found": 57,
    "fansign": 41,
@@ -3279,7 +3139,7 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.2,
+   "seconds": 1.5,
    "status": "ok",
    "found": 11,
    "fansign": 7,
@@ -3289,7 +3149,7 @@
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.8,
+   "seconds": 1.6,
    "status": "ok",
    "found": 15,
    "fansign": 9,
@@ -3299,7 +3159,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.3,
+   "seconds": 1.4,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -3309,25 +3169,27 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 110.7,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='www.kpop2gether.com', port=443): Max retries exceeded with url: /board/board.html?code=912enter_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='w",
-   "count": 0,
-   "carried": 4
+   "seconds": 1.3,
+   "status": "ok",
+   "found": 11,
+   "fansign": 7,
+   "empty_ok": false,
+   "count": 4
   },
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 110.5,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='applemusic.co.kr', port=443): Max retries exceeded with url: /board/board.html?code=applemusic_board2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ap",
-   "count": 0,
-   "carried": 18
+   "seconds": 1.8,
+   "status": "ok",
+   "found": 40,
+   "fansign": 19,
+   "empty_ok": false,
+   "count": 18
   },
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.6,
+   "seconds": 1.8,
    "status": "ok",
    "found": 20,
    "fansign": 10,
@@ -3337,7 +3199,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 1.1,
+   "seconds": 0.9,
    "status": "ok",
    "found": 19,
    "fansign": 2,
@@ -3347,16 +3209,17 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 110.5,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='thebdm.co.kr', port=443): Max retries exceeded with url: /shop/shopbrand.html?xcode=003&type=N&mcode=001 (Caused by ConnectTimeoutError(<HTTPSConnection(host=",
-   "count": 0,
-   "carried": 0
+   "seconds": 1.8,
+   "status": "empty",
+   "found": 0,
+   "fansign": 0,
+   "empty_ok": true,
+   "count": 0
   },
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 1.6,
+   "seconds": 3.7,
    "status": "ok",
    "found": 8,
    "fansign": 4,
@@ -3366,7 +3229,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 17.2,
+   "seconds": 30.9,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -3376,7 +3239,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 3.6,
+   "seconds": 2.7,
    "status": "empty",
    "found": 310,
    "fansign": 0,
@@ -3386,7 +3249,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 1.3,
+   "seconds": 2.6,
    "status": "ok",
    "found": 17,
    "fansign": 13,
@@ -3396,7 +3259,7 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 8.8,
+   "seconds": 7.4,
    "status": "ok",
    "found": 8,
    "fansign": 8,
