@@ -3712,5 +3712,19 @@
   "last": false,
   "public": false,
   "venue": null
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998923&num2=00000&number=692&lock=N": {
+  "_t": 1796795641.135045,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2026-12-09T14:00+09:00",
+  "apply_end": "2026-12-13T23:59+09:00",
+  "winner": "2026-12-14T18:00+09:00",
+  "formats": [
+   "대면"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
  }
 }
