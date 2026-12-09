@@ -743,132 +743,9 @@
   "public": false,
   "venue": null
  },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11492/": {
-  "_t": 1795597382.9738007,
-  "images": 2,
-  "apply_start": "2026-11-18T15:00+09:00",
-  "apply_end": "2026-11-20T23:59+09:00",
-  "winner": "2026-11-23T15:00+09:00",
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11310/": {
-  "_t": 1795597382.9778354,
-  "images": 2,
-  "apply_start": "2026-11-11T15:00+09:00",
-  "apply_end": "2026-11-13T23:59+09:00",
-  "winner": "2026-11-16T15:00+09:00",
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11552/": {
-  "_t": 1795597382.9798498,
-  "images": 2,
-  "apply_start": "2026-11-20T03:00+09:00",
-  "apply_end": "2026-11-22T23:59+09:00",
-  "winner": "2026-11-23T15:00+09:00",
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11414/": {
   "_t": 1795800411.7582366,
   "images": 2,
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11532/": {
-  "_t": 1795597382.9994676,
-  "images": 2,
-  "apply_start": "2026-11-23T17:00+09:00",
-  "apply_end": "2026-11-25T23:59+09:00",
-  "winner": "2026-11-26T00:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11385/": {
-  "_t": 1795597383.0082874,
-  "images": 2,
-  "apply_start": "2026-11-13T15:00+09:00",
-  "apply_end": "2026-11-15T23:59+09:00",
-  "winner": "2026-11-16T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11509/": {
-  "_t": 1795597383.0173244,
-  "images": 2,
-  "apply_start": "2026-11-19T15:00+09:00",
-  "apply_end": "2026-11-22T23:59+09:00",
-  "winner": "2026-11-23T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11510/": {
-  "_t": 1795597383.0253763,
-  "images": 2,
-  "apply_start": "2026-11-20T15:00+09:00",
-  "apply_end": "2026-11-22T23:59+09:00",
-  "winner": "2026-11-23T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11441/": {
-  "_t": 1795597383.0331733,
-  "images": 2,
-  "apply_start": "2026-11-23T15:00+09:00",
-  "apply_end": "2026-11-25T23:59+09:00",
-  "winner": "2026-11-26T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11599/": {
-  "_t": 1795597383.0412207,
-  "images": 2,
-  "apply_start": "2026-11-25T15:00+09:00",
-  "apply_end": "2026-11-27T23:59+09:00",
-  "winner": "2026-11-30T15:00+09:00",
   "formats": [
    "대면",
    "영상통화"
@@ -903,32 +780,6 @@
   "public": false,
   "venue": null,
   "retried": true
- },
- "https://store.frommyarti.com/bundle/31088": {
-  "_t": 1795597383.0530496,
-  "images": 4,
-  "apply_start": "2026-11-24T14:00+09:00",
-  "apply_end": "2026-11-26T23:59+09:00",
-  "winner": "2026-11-27T15:00+09:00",
-  "event_date": "2026-12-12",
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://store.frommyarti.com/bundle/31186": {
-  "_t": 1795597383.055066,
-  "images": 4,
-  "apply_start": "2026-11-25T15:00+09:00",
-  "apply_end": "2026-11-28T23:59+09:00",
-  "winner": "2026-11-30T17:00+09:00",
-  "event_date": "2026-12-06",
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
  },
  "https://store.frommyarti.com/bundle/31024": {
   "_t": 1796757404.70548,
@@ -3812,6 +3663,21 @@
   "formats": [
    "대면",
    "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://kr.ktown4u.com/eventinfo?eve_no=44703105&biz_no=967": {
+  "_t": 1796809328.649121,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "apply_start": "2026-12-09T18:00+09:00",
+  "apply_end": "2026-12-11T17:59+09:00",
+  "winner": "2026-12-11T19:00+09:00",
+  "event_date": "2026-12-13",
+  "formats": [
+   "대면"
   ],
   "last": false,
   "public": false,

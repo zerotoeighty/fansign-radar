@@ -1605,5 +1605,16 @@
   "public": false,
   "venue": null,
   "last": false
+ },
+ "https://kr.ktown4u.com/eventinfo?eve_no=44703105&biz_no=967": {
+  "_t": 1796808466.5830164,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
  }
 }
