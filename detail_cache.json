@@ -327,39 +327,6 @@
   "venue": null,
   "last": false
  },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1753&mari_mode=view@view": {
-  "_t": 1796568561.0220234,
-  "event_date": "2026-12-06",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1752&mari_mode=view@view": {
-  "_t": 1796568562.220232,
-  "event_date": "2026-12-06",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1751&mari_mode=view@view": {
-  "_t": 1796568562.3114896,
-  "event_date": "2026-10-24",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996437&num2=00000": {
   "_t": 1796797606.0224788,
   "_v": "2026-12-09e",
@@ -1568,6 +1535,17 @@
  },
  "https://kr.ktown4u.com/eventinfo?eve_no=44703105&biz_no=967": {
   "_t": 1796808466.5830164,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://dearmymuse.com/product/1213-네컷-포토-이벤트-윤서빈-yoon-seobin-special-event/6749/category/65/display/1/": {
+  "_t": 1796829983.1243758,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,

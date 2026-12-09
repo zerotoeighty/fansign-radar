@@ -768,19 +768,6 @@
   "public": false,
   "venue": null
  },
- "https://store.frommyarti.com/bundle/31087": {
-  "_t": 1795604644.4839365,
-  "images": 5,
-  "apply_start": "2026-12-05T00:00+09:00",
-  "apply_end": "2027-01-01T23:59+09:00",
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null,
-  "retried": true
- },
  "https://store.frommyarti.com/bundle/31024": {
   "_t": 1796757404.70548,
   "_v": "2026-12-09e",
@@ -3678,6 +3665,20 @@
   "event_date": "2026-12-13",
   "formats": [
    "대면"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://dearmymuse.com/product/1213-네컷-포토-이벤트-윤서빈-yoon-seobin-special-event/6749/category/65/display/1/": {
+  "_t": 1796831117.2698889,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-04T20:00+09:00",
+  "apply_end": "2026-12-09T23:59+09:00",
+  "winner": "2026-12-10T15:00+09:00",
+  "formats": [
+   "영상통화"
   ],
   "last": false,
   "public": false,
