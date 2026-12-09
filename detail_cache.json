@@ -394,16 +394,6 @@
   "venue": null,
   "last": false
  },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996434&num2=00000": {
-  "_t": 1796590139.1460972,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996433&num2=00000": {
   "_t": 1796840807.225899,
   "_v": "2026-12-09e",
@@ -1534,7 +1524,7 @@
   "last": false
  },
  "https://kr.ktown4u.com/eventinfo?eve_no=44703105&biz_no=967": {
-  "_t": 1796808466.5830164,
+  "_t": 1796851668.0101068,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
