@@ -1437,5 +1437,32 @@
   "public": false,
   "venue": null,
   "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1774&mari_mode=view@view": {
+  "_t": 1796794064.2782032,
+  "_v": "2026-12-09e",
+  "event_date": "2026-12-26",
+  "seg_formats": [
+   "대면"
+  ],
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1773&mari_mode=view@view": {
+  "_t": 1796794064.2782032,
+  "_v": "2026-12-09e",
+  "event_date": "2026-12-26",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
  }
 }
