@@ -8,13 +8,13 @@
   "alerted": false
  },
  "헬로라이브": {
-  "fails": 0,
-  "alerted": false
- },
- "뮤직아트": {
   "fails": 1,
   "alerted": false,
-  "last": "ConnectTimeout: HTTPSConnectionPool(host='musicart.kr', port=443): Max retries exceeded with url: /m/board.html?code=musicart_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='musicart.kr',"
+  "last": "목록 구조를 못 찾았어요 (사이트가 바뀌었을 수 있어요)"
+ },
+ "뮤직아트": {
+  "fails": 0,
+  "alerted": false
  },
  "위드뮤": {
   "fails": 0,
@@ -37,14 +37,12 @@
   "alerted": false
  },
  "케이팝투게더": {
-  "fails": 1,
-  "alerted": false,
-  "last": "ConnectTimeout: HTTPSConnectionPool(host='www.kpop2gether.com', port=443): Max retries exceeded with url: /board/board.html?code=912enter_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='w"
+  "fails": 0,
+  "alerted": false
  },
  "애플뮤직": {
-  "fails": 1,
-  "alerted": false,
-  "last": "ConnectTimeout: HTTPSConnectionPool(host='applemusic.co.kr', port=443): Max retries exceeded with url: /board/board.html?code=applemusic_board2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ap"
+  "fails": 0,
+  "alerted": false
  },
  "디어마이뮤즈": {
   "fails": 0,
@@ -55,9 +53,8 @@
   "alerted": false
  },
  "블루드림미디어": {
-  "fails": 1,
-  "alerted": false,
-  "last": "ConnectTimeout: HTTPSConnectionPool(host='thebdm.co.kr', port=443): Max retries exceeded with url: /shop/shopbrand.html?xcode=003&type=N&mcode=001 (Caused by ConnectTimeoutError(<HTTPSConnection(host="
+  "fails": 0,
+  "alerted": false
  },
  "스타라이크뮤직": {
   "fails": 0,
@@ -68,9 +65,8 @@
   "alerted": false
  },
  "알라딘": {
-  "fails": 1,
-  "alerted": false,
-  "last": "HTTPError: 403 Client Error: Forbidden for url: https://www.aladin.co.kr/events/wevent_main_music.aspx"
+  "fails": 0,
+  "alerted": false
  },
  "에버라인": {
   "fails": 0,
