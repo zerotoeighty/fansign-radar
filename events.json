@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-09T18:53+09:00",
- "took_seconds": 46.8,
+ "checked_at": "2026-12-09T20:25+09:00",
+ "took_seconds": 131.1,
  "events": [
   {
    "id": "c24afdabf5ed",
@@ -1536,6 +1536,30 @@
    "status": "open",
    "artist_raw": "NEXZ (넥스지)",
    "first_seen": "2026-12-08T10:07+09:00"
+  },
+  {
+   "id": "dd3d94b93351",
+   "store": "메이크스타",
+   "artist": "Mark Lee (마크)",
+   "title": "Mark Lee Studio Album [WINDMILL] 발매기념 대면&포토&영상통화 이벤트",
+   "url": "https://www.makestar.com/product/22971",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-16",
+   "apply_start": "2026-12-09T19:00+09:00",
+   "apply_end": "2026-12-11T17:59+09:00",
+   "winner": "2026-12-12T14:00+09:00",
+   "posted": null,
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "Mark Lee (마크)",
+   "first_seen": "2026-12-09T20:25+09:00"
   },
   {
    "id": "b8c1da8f9739",
@@ -3091,6 +3115,29 @@
    "first_seen": "2026-12-07T16:25+09:00"
   },
   {
+   "id": "5568e6090cab",
+   "store": "메이크스타",
+   "artist": "82MAJOR (에이티투메이저)",
+   "title": "82MAJOR(82메이저) 2ND SINGLE ALBUM [HEAT] (POCAALBUM) HAPPY NEW YEAR VIDEO CALL EVENT",
+   "url": "https://www.makestar.com/product/22990",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-02",
+   "apply_start": "2026-12-09T19:00+09:00",
+   "apply_end": "2026-12-10T23:59+09:00",
+   "winner": "2026-12-11T15:00+09:00",
+   "posted": null,
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "82MAJOR",
+   "first_seen": "2026-12-09T20:25+09:00"
+  },
+  {
    "id": "8f69330f5d28",
    "store": "메이크스타",
    "artist": "82MAJOR (에이티투메이저)",
@@ -3261,29 +3308,6 @@
    "first_seen": "2026-12-09T18:25+09:00"
   },
   {
-   "id": "21d2c883e750",
-   "store": "메이크스타",
-   "artist": "Mark Lee (마크)",
-   "title": "Mark Lee Studio Album [WINDMILL] FANSIGN & PHOTO EVENT in JAKARTA",
-   "url": "https://www.makestar.com/product/22986",
-   "formats": [
-    "대면"
-   ],
-   "overseas": true,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-15",
-   "apply_start": "2026-12-09T18:00+09:00",
-   "apply_end": "2026-12-13T23:59+09:00",
-   "winner": "2026-12-14T17:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "status": "open",
-   "artist_raw": "Mark Lee (마크)",
-   "first_seen": "2026-12-09T18:25+09:00"
-  },
-  {
    "id": "0ad55e321891",
    "store": "애플뮤직",
    "artist": "NOWZ (나우즈)",
@@ -3381,31 +3405,6 @@
    "status": "closed",
    "artist_raw": "옹성우(ONG SEONGWU)",
    "first_seen": "2026-12-03T15:19+09:00"
-  },
-  {
-   "id": "fff41e9dd3a7",
-   "store": "프롬스토어",
-   "artist": "KIM JAE JOONG (김재중)",
-   "title": "KIM JAE JOONG 2027 SEASON'S GREETINGS : UNFREEZE CLUB",
-   "url": "https://store.frommyarti.com/bundle/31024",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-16",
-   "apply_start": null,
-   "apply_end": "2026-12-06T23:59+09:00",
-   "winner": "2026-12-14T17:00+09:00",
-   "posted": "2026-11-23",
-   "winner_posted": false,
-   "event_date_src": "image",
-   "status": "closed",
-   "artist_raw": "KIM JAE JOONG",
-   "first_seen": "2026-11-25T17:45+09:00"
   },
   {
    "id": "cbfb12cbfc62",
@@ -3609,7 +3608,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.2,
+   "seconds": 1.1,
    "status": "ok",
    "found": 12,
    "fansign": 11,
@@ -3619,7 +3618,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.5,
+   "seconds": 1.7,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -3629,7 +3628,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 2.0,
+   "seconds": 2.2,
    "status": "ok",
    "found": 5,
    "fansign": 2,
@@ -3639,7 +3638,7 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 30.6,
+   "seconds": 27.6,
    "status": "ok",
    "found": 33,
    "fansign": 12,
@@ -3649,17 +3648,16 @@
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 2.0,
-   "status": "ok",
-   "found": 10,
-   "fansign": 9,
-   "empty_ok": false,
-   "count": 6
+   "seconds": 111.0,
+   "status": "error",
+   "message": "ConnectTimeout: HTTPSConnectionPool(host='musicart.kr', port=443): Max retries exceeded with url: /m/board.html?code=musicart_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='musicart.kr',",
+   "count": 0,
+   "carried": 6
   },
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 27.9,
+   "seconds": 26.6,
    "status": "ok",
    "found": 58,
    "fansign": 42,
@@ -3671,15 +3669,15 @@
    "url": "https://www.makestar.com/event?status=ON_SALE",
    "seconds": 0.6,
    "status": "ok",
-   "found": 24,
-   "fansign": 8,
+   "found": 25,
+   "fansign": 9,
    "empty_ok": false,
-   "count": 8
+   "count": 9
   },
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.7,
+   "seconds": 1.5,
    "status": "ok",
    "found": 13,
    "fansign": 9,
@@ -3699,7 +3697,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.6,
+   "seconds": 1.7,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -3709,22 +3707,20 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 1.4,
-   "status": "ok",
-   "found": 11,
-   "fansign": 7,
-   "empty_ok": false,
-   "count": 4
+   "seconds": 110.9,
+   "status": "error",
+   "message": "ConnectTimeout: HTTPSConnectionPool(host='www.kpop2gether.com', port=443): Max retries exceeded with url: /board/board.html?code=912enter_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='w",
+   "count": 0,
+   "carried": 4
   },
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.6,
-   "status": "ok",
-   "found": 40,
-   "fansign": 19,
-   "empty_ok": false,
-   "count": 18
+   "seconds": 110.9,
+   "status": "error",
+   "message": "ConnectTimeout: HTTPSConnectionPool(host='applemusic.co.kr', port=443): Max retries exceeded with url: /board/board.html?code=applemusic_board2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ap",
+   "count": 0,
+   "carried": 18
   },
   {
    "store": "디어마이뮤즈",
@@ -3739,7 +3735,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 1.3,
+   "seconds": 1.4,
    "status": "ok",
    "found": 19,
    "fansign": 2,
@@ -3749,17 +3745,16 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 2.0,
-   "status": "empty",
-   "found": 0,
-   "fansign": 0,
-   "empty_ok": true,
-   "count": 0
+   "seconds": 111.0,
+   "status": "error",
+   "message": "ConnectTimeout: HTTPSConnectionPool(host='thebdm.co.kr', port=443): Max retries exceeded with url: /shop/shopbrand.html?xcode=003&type=N&mcode=001 (Caused by ConnectTimeoutError(<HTTPSConnection(host=",
+   "count": 0,
+   "carried": 0
   },
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 4.2,
+   "seconds": 1.9,
    "status": "ok",
    "found": 8,
    "fansign": 4,
@@ -3769,7 +3764,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 35.1,
+   "seconds": 26.8,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -3779,7 +3774,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 4.0,
+   "seconds": 4.4,
    "status": "empty",
    "found": 310,
    "fansign": 0,
@@ -3789,7 +3784,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 3.2,
+   "seconds": 1.5,
    "status": "ok",
    "found": 17,
    "fansign": 13,
@@ -3799,12 +3794,12 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 10.9,
+   "seconds": 4.9,
    "status": "ok",
-   "found": 8,
-   "fansign": 8,
+   "found": 2,
+   "fansign": 2,
    "empty_ok": true,
-   "count": 2
+   "count": 1
   }
  ]
 }
