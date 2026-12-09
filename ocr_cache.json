@@ -685,34 +685,6 @@
   "public": false,
   "venue": null
  },
- "https://withmuu.com/goods/event_sale.php?sno=1696&type=ing": {
-  "_t": 1795586442.2392194,
-  "images": 4,
-  "apply_start": "2026-11-25T15:00+09:00",
-  "apply_end": "2026-11-27T11:59+09:00",
-  "winner": "2026-11-27T16:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://everlineshop.com/events/00ae069c-0f77-4bf9-bf45-e10be83fd764": {
-  "_t": 1795586442.2392194,
-  "images": 2,
-  "apply_start": "2026-11-25T14:00+09:00",
-  "apply_end": "2026-11-27T23:59+09:00",
-  "winner": "2026-11-30T19:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://withmuu.com/goods/event_sale.php?sno=1694&type=ing": {
   "_t": 1796192464.322727,
   "images": 4,
@@ -738,22 +710,6 @@
    "영상통화"
   ],
   "last": true,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11145&cate_no=48&display_group=1": {
-  "_t": 1795586442.2558458,
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11144&cate_no=48&display_group=1": {
-  "_t": 1795586442.2558458,
-  "images": 2,
-  "formats": [],
-  "last": false,
   "public": false,
   "venue": null
  },
@@ -3722,6 +3678,140 @@
   "winner": "2026-12-14T18:00+09:00",
   "formats": [
    "대면"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11227&cate_no=48&display_group=1": {
+  "_t": 1796802013.5711434,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11223&cate_no=48&display_group=1": {
+  "_t": 1796802013.5711434,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://withmuu.com/goods/event_sale.php?sno=1720&type=ing": {
+  "_t": 1796802013.5771768,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-09T15:00+09:00",
+  "apply_end": "2026-12-11T23:59+09:00",
+  "winner": "2026-12-12T15:00+09:00",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/11-video-call-event-1218-whib-휘브-the-2nd-mini-album-cherry-pie-random-/1301/category/69/display/1/": {
+  "_t": 1796802013.591005,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-09T15:00+09:00",
+  "apply_end": "2026-12-11T23:59+09:00",
+  "winner": "2026-12-14T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/fan-sign-event-1218-whib-휘브-the-2nd-mini-album-cherry-pie-random-ver/1298/category/69/display/1/": {
+  "_t": 1796802013.6028216,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-09T15:00+09:00",
+  "apply_end": "2026-12-11T23:59+09:00",
+  "winner": "2026-12-14T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/11-video-call-event-1220-dailydirection-데일리디렉션-the-1st-mini-album-whic/1296/category/69/display/1/": {
+  "_t": 1796802013.6126277,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-09T15:00+09:00",
+  "apply_end": "2026-12-11T23:59+09:00",
+  "winner": "2026-12-14T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/fan-sign-event-1220-dailydirection-데일리디렉션-the-1st-mini-album-which-way/1294/category/69/display/1/": {
+  "_t": 1796802013.6246915,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-09T15:00+09:00",
+  "apply_end": "2026-12-11T23:59+09:00",
+  "winner": "2026-12-14T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11234&cate_no=48&display_group=1": {
+  "_t": 1796802013.6246915,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11233&cate_no=48&display_group=1": {
+  "_t": 1796802013.6246915,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11232&cate_no=48&display_group=1": {
+  "_t": 1796802013.6267028,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://withmuu.com/goods/event_sale.php?sno=1721&type=ing": {
+  "_t": 1796802013.6390224,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-09T15:00+09:00",
+  "apply_end": "2026-12-11T23:59+09:00",
+  "winner": "2026-12-12T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
   ],
   "last": false,
   "public": false,
