@@ -28,7 +28,7 @@
   "alerted": false
  },
  "사운드웨이브": {
-  "fails": 1,
+  "fails": 2,
   "alerted": false,
   "last": "목록 구조를 못 찾았어요 (사이트가 바뀌었을 수 있어요)"
  },
