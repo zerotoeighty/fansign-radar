@@ -821,20 +821,6 @@
   "public": false,
   "venue": null
  },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11602/": {
-  "_t": 1795673751.8843837,
-  "images": 2,
-  "apply_start": "2026-11-26T15:00+09:00",
-  "apply_end": "2026-11-28T23:59+09:00",
-  "winner": "2026-11-30T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998930&num2=00000&number=686&lock=N": {
   "_t": 1795945074.76223,
   "images": 1,
@@ -860,34 +846,6 @@
    "영상통화"
   ],
   "last": true,
-  "public": false,
-  "venue": null
- },
- "https://starlikemusic.com/product/video-call-event-1206-dailydirection-데일리디렉션-the-1st-mini-album-which-w/1265/category/69/display/1/": {
-  "_t": 1795673751.9042323,
-  "images": 3,
-  "apply_start": "2026-11-26T15:00+09:00",
-  "apply_end": "2026-11-28T23:59+09:00",
-  "winner": "2026-11-30T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://starlikemusic.com/product/fan-sign-event-1206-dailydirection-데일리디렉션-the-1st-mini-album-which-way/1264/category/69/display/1/": {
-  "_t": 1795673751.916036,
-  "images": 3,
-  "apply_start": "2026-11-26T15:00+09:00",
-  "apply_end": "2026-11-28T23:59+09:00",
-  "winner": "2026-11-30T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
   "public": false,
   "venue": null
  },
@@ -3655,6 +3613,103 @@
   "winner": "2026-12-14T15:00+09:00",
   "formats": [
    "대면"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://store.frommyarti.com/bundle/31384": {
+  "_t": 1796888468.8718977,
+  "_v": "2026-12-09e",
+  "images": 4,
+  "apply_start": "2026-12-10T15:00+09:00",
+  "apply_end": "2026-12-12T23:59+09:00",
+  "winner": "2026-12-14T00:00+09:00",
+  "event_date": "2026-12-21",
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11236&cate_no=48&display_group=1": {
+  "_t": 1796888468.8731139,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11235&cate_no=48&display_group=1": {
+  "_t": 1796888468.8731139,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1785&mari_mode=view@view": {
+  "_t": 1796888468.8739095,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://withmuu.com/goods/event_sale.php?sno=1725&type=ing": {
+  "_t": 1796888468.8809004,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-10T15:00+09:00",
+  "apply_end": "2026-12-12T23:59+09:00",
+  "winner": "2026-12-14T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11244&cate_no=48&display_group=1": {
+  "_t": 1796888468.8829105,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11243&cate_no=48&display_group=1": {
+  "_t": 1796888468.8849206,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11240&cate_no=48&display_group=1": {
+  "_t": 1796888468.8849206,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/6200abef-02cf-4bb8-8be1-b59d33c07734": {
+  "_t": 1796888468.8947136,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2026-12-10T15:00+09:00",
+  "apply_end": "2026-12-13T23:59+09:00",
+  "winner": "2026-12-14T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
   ],
   "last": false,
   "public": false,
