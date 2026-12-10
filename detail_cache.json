@@ -723,26 +723,6 @@
   "venue": null,
   "last": false
  },
- "https://jumpupent.com/product/detail.html?product_no=11200&cate_no=48&display_group=1": {
-  "_t": 1796670676.4167306,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://jumpupent.com/product/detail.html?product_no=11199&cate_no=48&display_group=1": {
-  "_t": 1796670676.4627998,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11809/": {
   "_t": 1796887620.7767606,
   "_v": "2026-12-09e",
@@ -1336,7 +1316,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1774&mari_mode=view@view": {
-  "_t": 1796881452.8831725,
+  "_t": 1796930492.958464,
   "_v": "2026-12-09e",
   "event_date": "2026-12-26",
   "seg_formats": [
@@ -1351,7 +1331,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1773&mari_mode=view@view": {
-  "_t": 1796881452.8831725,
+  "_t": 1796930492.958464,
   "_v": "2026-12-09e",
   "event_date": "2026-12-26",
   "gone": false,
