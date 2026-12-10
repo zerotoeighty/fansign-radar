@@ -3714,5 +3714,20 @@
   "last": false,
   "public": false,
   "venue": null
+ },
+ "https://everlineshop.com/events/c1c2b779-01df-4d26-842b-48d328f6804b": {
+  "_t": 1796895688.4316883,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2026-12-10T00:00+09:00",
+  "apply_end": "2026-12-12T23:59+09:00",
+  "winner": "2026-12-14T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
  }
 }

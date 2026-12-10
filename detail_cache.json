@@ -67,7 +67,7 @@
   "last": false
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999764&num2=00000&number=231&lock=N": {
-  "_t": 1796847397.5174453,
+  "_t": 1796894789.2178187,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -78,7 +78,7 @@
   "last": false
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999763&num2=00000&number=232&lock=N": {
-  "_t": 1796847397.5166552,
+  "_t": 1796894789.2157996,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -384,7 +384,7 @@
   "last": false
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999759&num2=00000&number=236&lock=N": {
-  "_t": 1796847397.5146399,
+  "_t": 1796894789.2157996,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -897,7 +897,7 @@
   ]
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999758&num2=00000&number=237&lock=N": {
-  "_t": 1796847397.5146399,
+  "_t": 1796894789.2157996,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1673,5 +1673,20 @@
   "public": false,
   "venue": null,
   "last": false
+ },
+ "https://everlineshop.com/events/c1c2b779-01df-4d26-842b-48d328f6804b": {
+  "_t": 1796894789.1819391,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": "2026-12-10T17:00+09:00",
+  "end": "2026-12-12T23:59+09:00",
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "대면",
+   "영상통화"
+  ]
  }
 }
