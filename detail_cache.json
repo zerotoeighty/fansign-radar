@@ -198,17 +198,6 @@
   "venue": null,
   "last": false
  },
- "https://sound-wave.co.kr/board/free/read.html?no=262184&board_no=1": {
-  "_t": 1796752796.136505,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996441&num2=00000": {
   "_t": 1796981220.8357837,
   "_v": "2026-12-09e",
@@ -367,33 +356,6 @@
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996433&num2=00000": {
   "_t": 1796981220.5201845,
   "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1764&mari_mode=view@view": {
-  "_t": 1796752798.0158384,
-  "_v": "2026-12-09e",
-  "event_date": "2026-12-24",
-  "seg_formats": [
-   "대면"
-  ],
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1763&mari_mode=view@view": {
-  "_t": 1796752798.1659253,
-  "_v": "2026-12-09e",
-  "event_date": "2026-12-24",
   "gone": false,
   "start": null,
   "end": null,
@@ -799,28 +761,6 @@
   "venue": null,
   "last": false
  },
- "https://starlikemusic.com/product/11-video-call-event-1213-triples트리플에스-lovepop-pt1-objekt-music-album-v/1290/category/69/display/1/": {
-  "_t": 1796752803.5395486,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://starlikemusic.com/product/fan-sign-event-1213-triples트리플에스-lovepop-pt1-objekt-music-album-ver/1289/category/69/display/1/": {
-  "_t": 1796752803.93799,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11798/": {
   "_t": 1796981225.6156456,
   "_v": "2026-12-09e",
@@ -988,17 +928,6 @@
  },
  "https://jumpupent.com/product/detail.html?product_no=11230&cate_no=48&display_group=1": {
   "_t": 1796887609.3571815,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://starlikemusic.com/product/fan-sign-event-1213-이한결lee-han-gyul-1st-mini-album-noise-random-ver/1291/category/69/display/1/": {
-  "_t": 1796752803.4924657,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1355,7 +1284,7 @@
   "last": false
  },
  "https://dearmymuse.com/product/1213-네컷-포토-이벤트-윤서빈-yoon-seobin-special-event/6749/category/65/display/1/": {
-  "_t": 1796966870.567188,
+  "_t": 1797013597.3230352,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1366,7 +1295,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996422&num2=00000": {
-  "_t": 1796967870.0341773,
+  "_t": 1797013596.4104636,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1377,7 +1306,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996423&num2=00000": {
-  "_t": 1796967870.034929,
+  "_t": 1797013596.412475,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1388,7 +1317,7 @@
   "last": false
  },
  "https://everlineshop.com/events/197f0526-e281-46f4-b436-e16d2919f7ae": {
-  "_t": 1796966870.5651782,
+  "_t": 1797013596.4084516,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-10T14:00+09:00",
@@ -1545,7 +1474,7 @@
   "last": false
  },
  "https://everlineshop.com/events/e6b3cb7e-2e46-49fa-af02-7dc91bba0ef7": {
-  "_t": 1796966870.5631666,
+  "_t": 1797013596.4064307,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-11T14:00+09:00",
@@ -1560,7 +1489,7 @@
   ]
  },
  "https://beatroad.co.kr/product/팬이벤트-82major-2nd-single-album-heat-발매기념-video-call-event-poca-ver-3차-응/12132/category/150/display/1/": {
-  "_t": 1796966870.567188,
+  "_t": 1797013596.4104636,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-11T14:00+09:00",
@@ -1571,7 +1500,7 @@
   "last": false
  },
  "https://beatroad.co.kr/product/팬이벤트-82major-2nd-single-album-heat-발매기념-fan-sign-event-photobook-ver-3/12131/category/150/display/1/": {
-  "_t": 1796966870.567188,
+  "_t": 1797013596.4104636,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-11T14:00+09:00",
