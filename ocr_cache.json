@@ -911,21 +911,6 @@
   "public": false,
   "venue": null
  },
- "https://kr.ktown4u.com/eventinfo?eve_no=44635899&biz_no=967": {
-  "_t": 1795752516.873208,
-  "images": 1,
-  "apply_start": "2026-11-27T12:00+09:00",
-  "apply_end": "2026-11-29T23:59+09:00",
-  "winner": "2026-11-30T14:00+09:00",
-  "event_date": "2026-12-20",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996442&num2=00000": {
   "_t": 1796754091.8004928,
   "_v": "2026-12-09e",
@@ -3719,6 +3704,50 @@
   "_v": "2026-12-09e",
   "images": 3,
   "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://beatroad.co.kr/product/팬이벤트-82major-2nd-single-album-heat-발매기념-video-call-event-poca-ver-3차-응/12132/category/150/display/1/": {
+  "_t": 1796967792.7785113,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-11T14:00+09:00",
+  "apply_end": "2026-12-13T23:59+09:00",
+  "winner": "2026-12-14T15:00+09:00",
+  "event_date": "2027-01-03",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://beatroad.co.kr/product/팬이벤트-82major-2nd-single-album-heat-발매기념-fan-sign-event-photobook-ver-3/12131/category/150/display/1/": {
+  "_t": 1796967792.7883196,
+  "_v": "2026-12-09e",
+  "images": 5,
+  "apply_start": "2026-12-11T14:00+09:00",
+  "apply_end": "2026-12-13T23:59+09:00",
+  "winner": "2026-12-14T15:00+09:00",
+  "event_date": "2027-01-03",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/e6b3cb7e-2e46-49fa-af02-7dc91bba0ef7": {
+  "_t": 1796967792.796367,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
   "last": false,
   "public": false,
   "venue": null

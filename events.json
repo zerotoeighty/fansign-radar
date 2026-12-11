@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-11T12:36+09:00",
- "took_seconds": 42.1,
+ "checked_at": "2026-12-11T14:25+09:00",
+ "took_seconds": 1041.1,
  "events": [
   {
    "id": "c10a2dfd034f",
@@ -1313,6 +1313,30 @@
    "status": "open",
    "artist_raw": "idntt (아이덴티티)",
    "first_seen": "2026-12-10T16:25+09:00"
+  },
+  {
+   "id": "a49259102df0",
+   "store": "에버라인",
+   "artist": "JUNG DAE HYUN (정대현)",
+   "title": "[261218] 정대현(JUNG DAE HYUN) 2nd Mini Album [PUZZL(OV)E] 사인회 이벤트",
+   "url": "https://everlineshop.com/events/e6b3cb7e-2e46-49fa-af02-7dc91bba0ef7",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-18",
+   "apply_start": "2026-12-11T14:00+09:00",
+   "apply_end": "2026-12-14T12:00+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "정대현(JUNG DAE HYUN)",
+   "first_seen": "2026-12-11T14:25+09:00"
   },
   {
    "id": "d9fc4651968e",
@@ -2718,6 +2742,55 @@
    "first_seen": "2026-12-07T16:25+09:00"
   },
   {
+   "id": "5f178a38f501",
+   "store": "비트로드",
+   "artist": "82MAJOR (에이티투메이저)",
+   "title": "[팬이벤트] 82MAJOR 2ND SINGLE ALBUM [HEAT] 발매기념 VIDEO CALL EVENT (POCA ver.) 3차 응모",
+   "url": "https://beatroad.co.kr/product/팬이벤트-82major-2nd-single-album-heat-발매기념-video-call-event-poca-ver-3차-응/12132/category/150/display/1/",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-03",
+   "apply_start": "2026-12-11T14:00+09:00",
+   "apply_end": "2026-12-14T00:00+09:00",
+   "winner": "2026-12-14T15:00+09:00",
+   "posted": null,
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "82MAJOR",
+   "first_seen": "2026-12-11T14:25+09:00",
+   "event_date_src": "image"
+  },
+  {
+   "id": "b082cf381b8c",
+   "store": "비트로드",
+   "artist": "82MAJOR (에이티투메이저)",
+   "title": "[팬이벤트] 82MAJOR 2ND SINGLE ALBUM [HEAT] 발매기념 FAN SIGN EVENT (PHOTOBOOK ver.) 3차 응모",
+   "url": "https://beatroad.co.kr/product/팬이벤트-82major-2nd-single-album-heat-발매기념-fan-sign-event-photobook-ver-3/12131/category/150/display/1/",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-03",
+   "apply_start": "2026-12-11T14:00+09:00",
+   "apply_end": "2026-12-14T00:00+09:00",
+   "winner": "2026-12-14T15:00+09:00",
+   "posted": null,
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "82MAJOR",
+   "first_seen": "2026-12-11T14:25+09:00",
+   "event_date_src": "image"
+  },
+  {
    "id": "f4decb08e93b",
    "store": "에버라인",
    "artist": "LNGSHOT (롱샷)",
@@ -3170,12 +3243,12 @@
    "found": 12,
    "fansign": 12,
    "empty_ok": false,
-   "count": 11
+   "count": 12
   },
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.4,
+   "seconds": 1.2,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -3185,17 +3258,17 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.8,
-   "status": "empty",
-   "found": 1,
-   "fansign": 0,
+   "seconds": 4.4,
+   "status": "ok",
+   "found": 4,
+   "fansign": 2,
    "empty_ok": false,
-   "count": 0
+   "count": 2
   },
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 37.8,
+   "seconds": 30.7,
    "status": "ok",
    "found": 32,
    "fansign": 11,
@@ -3205,17 +3278,16 @@
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 2.1,
-   "status": "ok",
-   "found": 10,
-   "fansign": 9,
-   "empty_ok": false,
-   "count": 5
+   "seconds": 110.4,
+   "status": "error",
+   "message": "ConnectTimeout: HTTPSConnectionPool(host='musicart.kr', port=443): Max retries exceeded with url: /m/board.html?code=musicart_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='musicart.kr',",
+   "count": 0,
+   "carried": 5
   },
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 29.5,
+   "seconds": 26.5,
    "status": "ok",
    "found": 60,
    "fansign": 42,
@@ -3225,7 +3297,7 @@
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 0.6,
+   "seconds": 0.4,
    "status": "ok",
    "found": 18,
    "fansign": 5,
@@ -3235,7 +3307,7 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.5,
+   "seconds": 1.0,
    "status": "ok",
    "found": 11,
    "fansign": 9,
@@ -3245,7 +3317,7 @@
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.6,
+   "seconds": 1.1,
    "status": "ok",
    "found": 15,
    "fansign": 9,
@@ -3255,7 +3327,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.6,
+   "seconds": 1.0,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -3265,27 +3337,25 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 1.3,
-   "status": "ok",
-   "found": 11,
-   "fansign": 7,
-   "empty_ok": false,
-   "count": 3
+   "seconds": 110.7,
+   "status": "error",
+   "message": "ConnectTimeout: HTTPSConnectionPool(host='www.kpop2gether.com', port=443): Max retries exceeded with url: /board/board.html?code=912enter_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='w",
+   "count": 0,
+   "carried": 3
   },
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.4,
-   "status": "ok",
-   "found": 43,
-   "fansign": 21,
-   "empty_ok": false,
-   "count": 19
+   "seconds": 110.5,
+   "status": "error",
+   "message": "ConnectTimeout: HTTPSConnectionPool(host='applemusic.co.kr', port=443): Max retries exceeded with url: /board/board.html?code=applemusic_board2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ap",
+   "count": 0,
+   "carried": 19
   },
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.6,
+   "seconds": 1.2,
    "status": "ok",
    "found": 20,
    "fansign": 10,
@@ -3295,7 +3365,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 1.2,
+   "seconds": 1.0,
    "status": "ok",
    "found": 19,
    "fansign": 1,
@@ -3305,17 +3375,16 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 2.3,
-   "status": "empty",
-   "found": 0,
-   "fansign": 0,
-   "empty_ok": true,
-   "count": 0
+   "seconds": 110.7,
+   "status": "error",
+   "message": "ConnectTimeout: HTTPSConnectionPool(host='thebdm.co.kr', port=443): Max retries exceeded with url: /shop/shopbrand.html?xcode=003&type=N&mcode=001 (Caused by ConnectTimeoutError(<HTTPSConnection(host=",
+   "count": 0,
+   "carried": 0
   },
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 2.2,
+   "seconds": 1.3,
    "status": "ok",
    "found": 8,
    "fansign": 4,
@@ -3325,7 +3394,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 33.7,
+   "seconds": 22.6,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -3335,7 +3404,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 4.0,
+   "seconds": 2.8,
    "status": "empty",
    "found": 310,
    "fansign": 0,
@@ -3345,7 +3414,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 3.2,
+   "seconds": 1.3,
    "status": "ok",
    "found": 17,
    "fansign": 13,
@@ -3355,7 +3424,7 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 10.7,
+   "seconds": 9.1,
    "status": "ok",
    "found": 9,
    "fansign": 9,
