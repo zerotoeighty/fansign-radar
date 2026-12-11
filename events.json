@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-11T14:25+09:00",
- "took_seconds": 1041.1,
+ "checked_at": "2026-12-11T14:43+09:00",
+ "took_seconds": 40.8,
  "events": [
   {
    "id": "c10a2dfd034f",
@@ -2760,10 +2760,10 @@
    "winner": "2026-12-14T15:00+09:00",
    "posted": null,
    "winner_posted": false,
+   "event_date_src": "image",
    "status": "open",
    "artist_raw": "82MAJOR",
-   "first_seen": "2026-12-11T14:25+09:00",
-   "event_date_src": "image"
+   "first_seen": "2026-12-11T14:25+09:00"
   },
   {
    "id": "b082cf381b8c",
@@ -2785,10 +2785,10 @@
    "winner": "2026-12-14T15:00+09:00",
    "posted": null,
    "winner_posted": false,
+   "event_date_src": "image",
    "status": "open",
    "artist_raw": "82MAJOR",
-   "first_seen": "2026-12-11T14:25+09:00",
-   "event_date_src": "image"
+   "first_seen": "2026-12-11T14:25+09:00"
   },
   {
    "id": "f4decb08e93b",
@@ -3238,7 +3238,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.2,
+   "seconds": 0.8,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -3248,7 +3248,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.2,
+   "seconds": 1.0,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -3258,7 +3258,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 4.4,
+   "seconds": 1.2,
    "status": "ok",
    "found": 4,
    "fansign": 2,
@@ -3268,7 +3268,7 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 30.7,
+   "seconds": 32.3,
    "status": "ok",
    "found": 32,
    "fansign": 11,
@@ -3278,16 +3278,17 @@
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 110.4,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='musicart.kr', port=443): Max retries exceeded with url: /m/board.html?code=musicart_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='musicart.kr',",
-   "count": 0,
-   "carried": 5
+   "seconds": 1.1,
+   "status": "ok",
+   "found": 10,
+   "fansign": 9,
+   "empty_ok": false,
+   "count": 5
   },
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 26.5,
+   "seconds": 25.7,
    "status": "ok",
    "found": 60,
    "fansign": 42,
@@ -3327,7 +3328,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.0,
+   "seconds": 2.0,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -3337,25 +3338,27 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 110.7,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='www.kpop2gether.com', port=443): Max retries exceeded with url: /board/board.html?code=912enter_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='w",
-   "count": 0,
-   "carried": 3
+   "seconds": 0.9,
+   "status": "ok",
+   "found": 11,
+   "fansign": 7,
+   "empty_ok": false,
+   "count": 3
   },
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 110.5,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='applemusic.co.kr', port=443): Max retries exceeded with url: /board/board.html?code=applemusic_board2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ap",
-   "count": 0,
-   "carried": 19
+   "seconds": 1.4,
+   "status": "ok",
+   "found": 43,
+   "fansign": 21,
+   "empty_ok": false,
+   "count": 19
   },
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.2,
+   "seconds": 1.3,
    "status": "ok",
    "found": 20,
    "fansign": 10,
@@ -3365,7 +3368,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 1.0,
+   "seconds": 0.7,
    "status": "ok",
    "found": 19,
    "fansign": 1,
@@ -3375,16 +3378,17 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 110.7,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='thebdm.co.kr', port=443): Max retries exceeded with url: /shop/shopbrand.html?xcode=003&type=N&mcode=001 (Caused by ConnectTimeoutError(<HTTPSConnection(host=",
-   "count": 0,
-   "carried": 0
+   "seconds": 1.8,
+   "status": "empty",
+   "found": 0,
+   "fansign": 0,
+   "empty_ok": true,
+   "count": 0
   },
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 1.3,
+   "seconds": 1.5,
    "status": "ok",
    "found": 8,
    "fansign": 4,
@@ -3394,7 +3398,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 22.6,
+   "seconds": 31.7,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -3404,7 +3408,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 2.8,
+   "seconds": 2.1,
    "status": "empty",
    "found": 310,
    "fansign": 0,
@@ -3414,7 +3418,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 1.3,
+   "seconds": 1.8,
    "status": "ok",
    "found": 17,
    "fansign": 13,
@@ -3424,7 +3428,7 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 9.1,
+   "seconds": 7.6,
    "status": "ok",
    "found": 9,
    "fansign": 9,
