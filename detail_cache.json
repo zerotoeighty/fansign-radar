@@ -121,16 +121,6 @@
   "venue": null,
   "last": false
  },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11560/": {
-  "_t": 1796692059.311833,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://store.frommyarti.com/bundle/31024": {
   "_t": 1796797612.6449552,
   "_v": "2026-12-09e",
@@ -1665,6 +1655,17 @@
   "_t": 1796916385.4503078,
   "_v": "2026-12-09e",
   "event_date": "2026-12-24",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11245&cate_no=48&display_group=1": {
+  "_t": 1796952383.5383234,
+  "_v": "2026-12-09e",
   "gone": false,
   "start": null,
   "end": null,
