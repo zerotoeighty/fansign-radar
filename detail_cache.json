@@ -67,7 +67,7 @@
   "last": false
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999764&num2=00000&number=231&lock=N": {
-  "_t": 1796941601.7718365,
+  "_t": 1796988397.699154,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -364,7 +364,7 @@
   "last": false
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999759&num2=00000&number=236&lock=N": {
-  "_t": 1796941601.7718365,
+  "_t": 1796988397.699154,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -404,16 +404,6 @@
   "_t": 1796752798.1659253,
   "_v": "2026-12-09e",
   "event_date": "2026-12-24",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://store.frommyarti.com/bundle/31286": {
-  "_t": 1796729192.2621593,
   "gone": false,
   "start": null,
   "end": null,
@@ -570,36 +560,6 @@
   "start": "2026-12-04T15:00+09:00",
   "end": "2026-12-06T23:59+09:00",
   "winner": "2026-12-07T15:00+09:00",
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://jumpupent.com/product/detail.html?product_no=11207&cate_no=48&display_group=1": {
-  "_t": 1796729189.3932562,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://jumpupent.com/product/detail.html?product_no=11211&cate_no=48&display_group=1": {
-  "_t": 1796729189.3892229,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://jumpupent.com/product/detail.html?product_no=11210&cate_no=48&display_group=1": {
-  "_t": 1796729189.3892229,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
   "public": false,
   "venue": null,
   "last": false
@@ -817,7 +777,7 @@
   ]
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999758&num2=00000&number=237&lock=N": {
-  "_t": 1796941601.7705843,
+  "_t": 1796988397.6971433,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1082,16 +1042,6 @@
   "formats": [
    "영상통화"
   ]
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1786&mari_mode=view@view": {
-  "_t": 1796724611.5197282,
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
  },
  "https://everlineshop.com/events/7303e64e-ffcc-4ab9-9b4b-77d357f5809a": {
   "_t": 1796981184.601115,
@@ -1555,7 +1505,7 @@
   "last": false
  },
  "https://everlineshop.com/events/c1c2b779-01df-4d26-842b-48d328f6804b": {
-  "_t": 1796941601.7678084,
+  "_t": 1796988397.6734807,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-10T17:00+09:00",
