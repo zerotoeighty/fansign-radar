@@ -1060,26 +1060,6 @@
   "public": false,
   "venue": null
  },
- "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bmp8W1w%3D": {
-  "_t": 1795813580.3318295,
-  "images": 2,
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm14W1w%3D": {
-  "_t": 1795817190.042785,
-  "images": 2,
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=aWZ3UQ%3D%3D": {
   "_t": 1795821008.2139153,
   "images": 2,
@@ -2549,7 +2529,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1771&mari_mode=view@view": {
-  "_t": 1796937980.2718537,
+  "_t": 1797027902.6442552,
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
@@ -2558,7 +2538,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1770&mari_mode=view@view": {
-  "_t": 1796937980.2718537,
+  "_t": 1797027902.6442552,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
