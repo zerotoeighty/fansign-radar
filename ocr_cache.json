@@ -693,17 +693,6 @@
   "public": false,
   "venue": null
  },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11414/": {
-  "_t": 1795800411.7582366,
-  "images": 2,
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11560/": {
   "_t": 1796364981.1878145,
   "images": 2,
@@ -1025,26 +1014,6 @@
   "public": false,
   "venue": null
  },
- "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=aGp3UQ%3D%3D": {
-  "_t": 1795774741.639947,
-  "images": 2,
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bmt4W1w%3D": {
-  "_t": 1795777796.2331867,
-  "images": 2,
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bWp3UQ%3D%3D": {
   "_t": 1795871485.273113,
   "images": 2,
@@ -1067,36 +1036,6 @@
   "_t": 1796233283.1088536,
   "images": 4,
   "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bmp9W1w%3D": {
-  "_t": 1795790456.5167217,
-  "images": 2,
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bGp3UQ%3D%3D": {
-  "_t": 1795792110.0292234,
-  "images": 2,
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=a2x3UQ%3D%3D": {
-  "_t": 1795795960.5086122,
-  "images": 2,
-  "formats": [
-   "영상통화"
-  ],
   "last": false,
   "public": false,
   "venue": null
@@ -3560,7 +3499,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1788&mari_mode=view@view": {
-  "_t": 1796916975.150962,
+  "_t": 1797010922.245544,
   "_v": "2026-12-09e",
   "images": 6,
   "formats": [],
@@ -3569,7 +3508,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1787&mari_mode=view@view": {
-  "_t": 1796916975.1529686,
+  "_t": 1797010922.245544,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],

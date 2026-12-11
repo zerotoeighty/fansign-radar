@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-12T00:33+09:00",
- "took_seconds": 121.6,
+ "checked_at": "2026-12-12T02:24+09:00",
+ "took_seconds": 1045.5,
  "events": [
   {
    "id": "63e7939de298",
@@ -247,6 +247,32 @@
    "status": "closed",
    "artist_raw": "AHOF (아홉)",
    "first_seen": "2026-12-03T11:25+09:00"
+  },
+  {
+   "id": "ce01a83aab1f",
+   "store": "점프업이엔티",
+   "artist": "USPEER (유스피어)",
+   "title": "USPEER (유스피어) - 1st MINI ALBUM [BITE DISTRICT] MEET&CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2128368635399774410",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-12",
+   "apply_start": null,
+   "apply_end": "2026-12-05T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2128368635399774410",
+   "status": "closed",
+   "artist_raw": "USPEER (유스피어)",
+   "first_seen": "base@2026-12-06T00:44+09:00"
   },
   {
    "id": "0f64b32b0d34",
@@ -551,32 +577,6 @@
    "first_seen": "base@2026-12-10T00:25+09:00"
   },
   {
-   "id": "f87778eedb75",
-   "store": "퍼스트뮤직",
-   "artist": "WOOAH (우아)",
-   "title": "[1213] WOOAH(우아) Wish With W : Vol.4 대면 & 하트 거울 꾸미기 & 1:1 영상통화",
-   "url": "https://1stmusic.co.kr/article/팬사인회-공지/1002/11795/",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-13",
-   "apply_start": "2026-12-07T15:00+09:00",
-   "apply_end": "2026-12-09T23:59+09:00",
-   "winner": null,
-   "posted": "2026-12-01",
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/1stmusicx/status/2129818197557760384",
-   "status": "closed",
-   "artist_raw": "WOOAH(우아)",
-   "first_seen": "2026-12-07T15:11+09:00"
-  },
-  {
    "id": "57b8e5ad0c07",
    "store": "디어마이뮤즈",
    "artist": "Yoon Seobin (윤서빈)",
@@ -675,6 +675,32 @@
    "status": "closed",
    "artist_raw": "TRENDZ",
    "first_seen": "base@2026-12-11T00:25+09:00"
+  },
+  {
+   "id": "f87778eedb75",
+   "store": "퍼스트뮤직",
+   "artist": "WOOAH (우아)",
+   "title": "[1213] WOOAH(우아) Wish With W : Vol.4 대면 & 하트 거울 꾸미기 & 1:1 영상통화",
+   "url": "https://1stmusic.co.kr/article/팬사인회-공지/1002/11795/",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-13",
+   "apply_start": "2026-12-11T15:00+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "winner": null,
+   "posted": "2026-12-01",
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/1stmusicx/status/2131267748172877827",
+   "status": "open",
+   "artist_raw": "WOOAH(우아)",
+   "first_seen": "2026-12-07T15:11+09:00"
   },
   {
    "id": "56fb978f27c3",
@@ -920,6 +946,31 @@
    "first_seen": "2026-12-08T15:02+09:00"
   },
   {
+   "id": "3c85e4f1171e",
+   "store": "점프업이엔티",
+   "artist": "NEXZ (넥스지)",
+   "title": "[12/17 1:1 영상통화 EVENT] NEXZ (넥스지) - 미니 4집 SAUCIN’ [앨범 2종 중 랜덤 1종]",
+   "url": "https://jumpupent.com/product/detail.html?product_no=11245&cate_no=48&display_group=1",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-17",
+   "apply_start": null,
+   "apply_end": "2026-12-13T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2131192286218453364",
+   "status": "open",
+   "artist_raw": "NEXZ (넥스지)",
+   "first_seen": "2026-12-11T10:25+09:00"
+  },
+  {
    "id": "a71600fefc0b",
    "store": "에버라인",
    "artist": "XngHan&Xoul",
@@ -941,29 +992,6 @@
    "status": "open",
    "artist_raw": "XngHan&Xoul",
    "first_seen": "2026-12-11T18:25+09:00"
-  },
-  {
-   "id": "3c85e4f1171e",
-   "store": "점프업이엔티",
-   "artist": "NEXZ (넥스지)",
-   "title": "[12/17 1:1 영상통화 EVENT] NEXZ (넥스지) - 미니 4집 SAUCIN’ [앨범 2종 중 랜덤 1종]",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11245&cate_no=48&display_group=1",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-17",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "unknown",
-   "artist_raw": "NEXZ (넥스지)",
-   "first_seen": "2026-12-11T10:25+09:00"
   },
   {
    "id": "25b6e0b32b8e",
@@ -1116,6 +1144,32 @@
    "first_seen": "base@2026-11-25T06:07+09:00"
   },
   {
+   "id": "25258ebfce3a",
+   "store": "점프업이엔티",
+   "artist": "ChRocktikal (크록티칼)",
+   "title": "ChRocktikal (크록티칼) 1st Mini Album [Bloom & Gloom] MEET&CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2128398846271123508",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-19",
+   "apply_start": null,
+   "apply_end": "2026-12-03T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2128398846271123508",
+   "status": "closed",
+   "artist_raw": "ChRocktikal (크록티칼)",
+   "first_seen": "base@2026-12-04T00:24+09:00"
+  },
+  {
    "id": "484fee687296",
    "store": "퍼스트뮤직",
    "artist": "JUSTB (저스트비)",
@@ -1164,6 +1218,32 @@
    "status": "closed",
    "artist_raw": "FIFTY FIFTY (피프티 피프티)",
    "first_seen": "2026-12-03T15:19+09:00"
+  },
+  {
+   "id": "beed08131cf7",
+   "store": "점프업이엔티",
+   "artist": "TEEN TOP (틴탑)",
+   "title": "TEEN TOP (틴탑) - 11th EP [DON’T STOP] MEET&CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2128731024398156244",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-19",
+   "apply_start": null,
+   "apply_end": "2026-12-08T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2128731024398156244",
+   "status": "closed",
+   "artist_raw": "TEEN TOP (틴탑)",
+   "first_seen": "2026-12-04T14:59+09:00"
   },
   {
    "id": "71bde23e11bb",
@@ -1240,6 +1320,32 @@
    "first_seen": "2026-12-11T16:25+09:00"
   },
   {
+   "id": "25754e53ede9",
+   "store": "퍼스트뮤직",
+   "artist": "HITGS (힛지스)",
+   "title": "[1219] HITGS(힛지스) [Things We Dream : Vol.4] 대면 & 펜꽂이 꾸미기 & 1:1 영상통화 이벤트",
+   "url": "https://1stmusic.co.kr/article/팬사인회-공지/1002/11951/",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-19",
+   "apply_start": "2026-12-11T15:00+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "winner": null,
+   "posted": "2026-12-09",
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/1stmusicx/status/2131352247166763422",
+   "status": "open",
+   "artist_raw": "HITGS(힛지스)",
+   "first_seen": "2026-12-11T16:25+09:00"
+  },
+  {
    "id": "f6d0be428501",
    "store": "뮤직아트",
    "artist": "JEON SOMI (전소미)",
@@ -1262,6 +1368,32 @@
    "status": "open",
    "artist_raw": "JEON SOMI (전소미)",
    "first_seen": "2026-12-09T14:40+09:00"
+  },
+  {
+   "id": "adb7ae950fc4",
+   "store": "퍼스트뮤직",
+   "artist": "WOOAH (우아)",
+   "title": "[1219] WOOAH(우아) Wish With W : Vol.4 대면 & 펜꽂이 꾸미기 & 1:1 영상통화",
+   "url": "https://1stmusic.co.kr/article/팬사인회-공지/1002/11950/",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-19",
+   "apply_start": "2026-12-11T15:00+09:00",
+   "apply_end": "2026-12-13T23:59+09:00",
+   "winner": null,
+   "posted": "2026-12-09",
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/1stmusicx/status/2131353617819226573",
+   "status": "open",
+   "artist_raw": "WOOAH(우아)",
+   "first_seen": "2026-12-11T16:25+09:00"
   },
   {
    "id": "9c9ed28091f4",
@@ -1309,54 +1441,6 @@
    "status": "closed",
    "artist_raw": "A2O SOUL (에이 투 오 소울)",
    "first_seen": "base@2026-12-10T16:25+09:00"
-  },
-  {
-   "id": "25754e53ede9",
-   "store": "퍼스트뮤직",
-   "artist": "HITGS (힛지스)",
-   "title": "[1219] HITGS(힛지스) [Things We Dream : Vol.4] 대면 & 펜꽂이 꾸미기 & 1:1 영상통화 이벤트",
-   "url": "https://1stmusic.co.kr/article/팬사인회-공지/1002/11951/",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-19",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": "2026-12-09",
-   "winner_posted": false,
-   "status": "unknown",
-   "artist_raw": "HITGS(힛지스)",
-   "first_seen": "2026-12-11T16:25+09:00"
-  },
-  {
-   "id": "adb7ae950fc4",
-   "store": "퍼스트뮤직",
-   "artist": "WOOAH (우아)",
-   "title": "[1219] WOOAH(우아) Wish With W : Vol.4 대면 & 펜꽂이 꾸미기 & 1:1 영상통화",
-   "url": "https://1stmusic.co.kr/article/팬사인회-공지/1002/11950/",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-19",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": "2026-12-09",
-   "winner_posted": false,
-   "status": "unknown",
-   "artist_raw": "WOOAH(우아)",
-   "first_seen": "2026-12-11T16:25+09:00"
   },
   {
    "id": "526b37309034",
@@ -1557,6 +1641,56 @@
    "first_seen": "2026-12-10T16:25+09:00"
   },
   {
+   "id": "42bfe3b3aaa1",
+   "store": "점프업이엔티",
+   "artist": "A2O SOUL (에이투오 소울)",
+   "title": "[12/20 단체 영상통화 EVENT] A2O SOUL EP [SUPERSTAR] (CARABINER Ver.)",
+   "url": "https://jumpupent.com/product/detail.html?product_no=11252&cate_no=48&display_group=1",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-20",
+   "apply_start": null,
+   "apply_end": "2026-12-13T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2131267740719550539",
+   "status": "open",
+   "artist_raw": "A2O SOUL",
+   "first_seen": "2026-12-11T16:25+09:00"
+  },
+  {
+   "id": "60e934e83322",
+   "store": "점프업이엔티",
+   "artist": "A2O SOUL (에이투오 소울)",
+   "title": "[12/20 대면 EVENT] A2O SOUL EP [SUPERSTAR] (CARABINER Ver.)",
+   "url": "https://jumpupent.com/product/detail.html?product_no=11251&cate_no=48&display_group=1",
+   "formats": [
+    "대면"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-20",
+   "apply_start": null,
+   "apply_end": "2026-12-13T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2131267740719550539",
+   "status": "open",
+   "artist_raw": "A2O SOUL",
+   "first_seen": "2026-12-11T16:25+09:00"
+  },
+  {
    "id": "41631951c4d5",
    "store": "에버라인",
    "artist": "LUN8 (루네이트)",
@@ -1648,52 +1782,6 @@
    "status": "soon",
    "artist_raw": "M.O.N.T",
    "first_seen": "2026-12-11T18:25+09:00"
-  },
-  {
-   "id": "42bfe3b3aaa1",
-   "store": "점프업이엔티",
-   "artist": "A2O SOUL (에이투오 소울)",
-   "title": "[12/20 단체 영상통화 EVENT] A2O SOUL EP [SUPERSTAR] (CARABINER Ver.)",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11252&cate_no=48&display_group=1",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-20",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "unknown",
-   "artist_raw": "A2O SOUL",
-   "first_seen": "2026-12-11T16:25+09:00"
-  },
-  {
-   "id": "60e934e83322",
-   "store": "점프업이엔티",
-   "artist": "A2O SOUL (에이투오 소울)",
-   "title": "[12/20 대면 EVENT] A2O SOUL EP [SUPERSTAR] (CARABINER Ver.)",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11251&cate_no=48&display_group=1",
-   "formats": [
-    "대면"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-20",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "unknown",
-   "artist_raw": "A2O SOUL",
-   "first_seen": "2026-12-11T16:25+09:00"
   },
   {
    "id": "80d3a002042a",
@@ -3200,7 +3288,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.0,
+   "seconds": 1.2,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -3210,7 +3298,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.4,
+   "seconds": 1.2,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -3220,7 +3308,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.2,
+   "seconds": 1.5,
    "status": "ok",
    "found": 4,
    "fansign": 2,
@@ -3230,7 +3318,7 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 33.7,
+   "seconds": 54.2,
    "status": "ok",
    "found": 36,
    "fansign": 13,
@@ -3240,16 +3328,17 @@
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 110.9,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='musicart.kr', port=443): Max retries exceeded with url: /m/board.html?code=musicart_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='musicart.kr',",
-   "count": 0,
-   "carried": 5
+   "seconds": 1.8,
+   "status": "ok",
+   "found": 10,
+   "fansign": 9,
+   "empty_ok": false,
+   "count": 5
   },
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 37.2,
+   "seconds": 45.4,
    "status": "ok",
    "found": 62,
    "fansign": 43,
@@ -3259,7 +3348,7 @@
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 0.4,
+   "seconds": 0.6,
    "status": "ok",
    "found": 21,
    "fansign": 9,
@@ -3269,17 +3358,17 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.1,
+   "seconds": 1.3,
    "status": "ok",
    "found": 10,
    "fansign": 8,
    "empty_ok": false,
-   "count": 16
+   "count": 19
   },
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.2,
+   "seconds": 1.4,
    "status": "ok",
    "found": 15,
    "fansign": 8,
@@ -3289,7 +3378,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.8,
+   "seconds": 1.3,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -3299,25 +3388,27 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 110.7,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='www.kpop2gether.com', port=443): Max retries exceeded with url: /board/board.html?code=912enter_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='w",
-   "count": 0,
-   "carried": 2
+   "seconds": 1.1,
+   "status": "ok",
+   "found": 11,
+   "fansign": 7,
+   "empty_ok": false,
+   "count": 2
   },
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 111.0,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='applemusic.co.kr', port=443): Max retries exceeded with url: /board/board.html?code=applemusic_board2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ap",
-   "count": 0,
-   "carried": 18
+   "seconds": 1.9,
+   "status": "ok",
+   "found": 44,
+   "fansign": 22,
+   "empty_ok": false,
+   "count": 18
   },
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.6,
+   "seconds": 1.5,
    "status": "ok",
    "found": 20,
    "fansign": 10,
@@ -3327,7 +3418,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 1.1,
+   "seconds": 1.3,
    "status": "empty",
    "found": 19,
    "fansign": 0,
@@ -3337,16 +3428,17 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 110.9,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='thebdm.co.kr', port=443): Max retries exceeded with url: /shop/shopbrand.html?xcode=003&type=N&mcode=001 (Caused by ConnectTimeoutError(<HTTPSConnection(host=",
-   "count": 0,
-   "carried": 0
+   "seconds": 1.8,
+   "status": "empty",
+   "found": 0,
+   "fansign": 0,
+   "empty_ok": true,
+   "count": 0
   },
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 1.3,
+   "seconds": 3.5,
    "status": "empty",
    "found": 3,
    "fansign": 0,
@@ -3356,7 +3448,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 15.3,
+   "seconds": 57.0,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -3366,7 +3458,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 2.5,
+   "seconds": 2.9,
    "status": "empty",
    "found": 311,
    "fansign": 0,
@@ -3376,7 +3468,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 1.6,
+   "seconds": 2.8,
    "status": "ok",
    "found": 17,
    "fansign": 13,
@@ -3386,7 +3478,7 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 3.4,
+   "seconds": 3.8,
    "status": "ok",
    "found": 2,
    "fansign": 2,
