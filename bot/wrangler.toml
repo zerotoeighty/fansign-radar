@@ -16,5 +16,6 @@ database_name = "fansign-radar-db"
 database_id = "ece1f314-2389-4a7a-a76f-0806bb17a3e6"
 
 # 예비 장치: 매시 25분에 GitHub 수집이 빠졌는지 확인 (src/index.js backupDispatch)
+# 응모 마감 1시간 전 알림: 10분마다 (src/index.js remindHour, 2026-12-12)
 [triggers]
-crons = ["25 * * * *"]
+crons = ["25 * * * *", "*/10 * * * *"]

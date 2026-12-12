@@ -438,11 +438,11 @@ function renderTelegram() {
         <li><code>/now</code> 지금 응모 중인 아티스트</li>
         <li><code>/all</code> 모든 새 공지 받기 (켜기/끄기)</li>
         <li><code>/overseas</code> 해외 팬싸도 받기 (켜기/끄기)</li>
-        <li><code>/remind</code> 응모 마감·당첨자 발표 알림 (켜기/끄기)</li>
+        <li><code>/remind</code> 응모 마감·당첨자 발표 알림, 마감 1시간 전 알림 (켜기/끄기)</li>
         <li><code>/stop</code> 알림 그만 받기</li>
       </ul>
     </details>
-    <p class="hint" style="margin-top:10px">1시간마다 새 공지를 확인해요. 등록한 아티스트는 응모 마감 날과 당첨자 발표 날에도 한 번 더 알려 드려요.</p>
+    <p class="hint" style="margin-top:10px">1시간마다 새 공지를 확인해요. 등록한 아티스트는 응모 마감 날과 당첨자 발표 날에 한 번 더, 응모 마감 1시간 전에 또 한 번 알려 드려요.</p>
     <p class="hint">🔒 봇에 저장되는 건 텔레그램 채팅 ID와 등록한 아티스트뿐이에요. 봇에 <code>/stop</code>을 보내면 바로 지워져요.</p>`;
   botLink(favs).then(href => { const a = $("#tgOpen"); if (a) a.href = href; });
 }

@@ -13,3 +13,7 @@ CREATE TABLE IF NOT EXISTS links (     -- 웹 관심 아티스트 → t.me/봇?s
   artists  TEXT NOT NULL,
   expires  INTEGER NOT NULL
 );
+CREATE TABLE IF NOT EXISTS sent1h (    -- 응모 마감 1시간 전 알림 보낸 기록 (채팅|아티스트|판매처|마감, 3일 보관, 2026-12-12)
+  k   TEXT PRIMARY KEY,
+  at  INTEGER NOT NULL
+);

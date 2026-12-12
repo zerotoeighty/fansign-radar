@@ -20,14 +20,14 @@ const HELP = [
   "/list — 내 목록 (버튼으로 빼기)",
   "/all — 아티스트 상관없이 모든 새 공지 받기 (켜기/끄기)",
   "/overseas — 해외 팬싸도 받기 (켜기/끄기)",
-  "/remind — 응모 마감·당첨자 발표 알림 (켜기/끄기, 기본 켜짐)",
+  "/remind — 응모 마감·당첨자 발표 알림, 마감 1시간 전 알림 (켜기/끄기, 기본 켜짐)",
   "/today — 오늘 마감·오늘 발표하는 내 아티스트 팬싸",
   "/now — 지금 응모 중인 아티스트 보기",
   "/stop — 알림 그만 받기 (목록 삭제)",
   "",
   "이름은 영문·한글 아무거나 넣어도 돼요. 같은 팀은 하나로 묶어 저장해요 (EUNHA SINB UMJI = 은하 신비 엄지).",
   "영문 이름은 단어 단위로 맞춰요 (IVE ≠ DRIVE). 한글은 띄어쓰기 상관없어요.",
-  "새 공지는 매시 확인해요. 등록한 아티스트는 응모 마감 날(오전 마감이면 전날 저녁)과 당첨자 발표 날 아침에 한 번 더 알려 드려요.",
+  "새 공지는 매시 확인해요. 등록한 아티스트는 응모 마감 날(오전 마감이면 전날 저녁)과 당첨자 발표 날 아침에 한 번 더, 응모 마감 1시간 전에 또 한 번 알려 드려요.",
   "",
   "🌐 전체 목록·캘린더: https://fansign-radar.pages.dev",
   "🔒 저장하는 건 텔레그램 채팅 ID와 등록한 아티스트뿐이에요. /stop 하면 바로 지워져요.",
@@ -242,7 +242,7 @@ ${nowList(sub)} (/list)`);
   if (cmd === "remind") {
     sub.remind = sub.remind === false;
     await putSub(env, chat, sub);
-    return say(env, chat, sub.remind ? "⏰ 응모 마감·당첨자 발표 알림을 받아요. (다시 /remind 하면 꺼져요)" : "🔕 마감·발표 알림을 껐어요. 새 공지 알림은 그대로 와요.");
+    return say(env, chat, sub.remind ? "⏰ 응모 마감·당첨자 발표 알림과 마감 1시간 전 알림을 받아요. (다시 /remind 하면 꺼져요)" : "🔕 마감·발표 알림과 마감 1시간 전 알림을 껐어요. 새 공지 알림은 그대로 와요.");
   }
   if (cmd === "today") return say(env, chat, await todayList(env, sub));
   if (cmd === "now") return say(env, chat, await nowOpen(env));
@@ -315,8 +315,51 @@ async function sendSubsBackup(env) {
   return (await r.json()).ok ? `보냄 ${results.length}명` : "실패";
 }
 
+// ───────── 응모 마감 1시간 전 알림 (2026-12-12) ─────────
+// 10분마다(cron */10) 공지 목록을 보고, 마감이 45~65분 남은 응모 중 공지를 관심 아티스트로 등록한 사람에게 보냄.
+// GitHub 수집은 정시에 못 돌 때가 많아 1시간 전을 맞추기 어려움 → Cloudflare cron(정시)에서. /remind가 꺼져 있으면 안 보냄.
+// 모든 공지 받기(/all)만 켠 사람에겐 보내지 않음(관심 아티스트만). 보낸 기록 = D1 sent1h(채팅|아티스트|판매처|마감, 3일 보관).
+async function remindHour(env, force = false) {
+  const data = await getJSON(EVENTS_URL + (force ? "?t=" + Date.now() : ""));
+  if (!data) return "목록 못 읽음";
+  const now = Date.now();
+  const soon = (data.events || []).filter((e) => {
+    if (e.status !== "open" || !e.apply_end) return false;
+    const left = (new Date(e.apply_end).getTime() - now) / 60000;
+    return left > 45 && left <= 65;
+  });
+  if (!soon.length) return "해당 없음";
+  const { results: subs } = await env.DB.prepare("SELECT chat_id, artists, overseas, remind FROM subs").all();
+  await env.DB.prepare("DELETE FROM sent1h WHERE at < ?").bind(now - 3 * 86400000).run();
+  let sent = 0;
+  for (const s of subs || []) {
+    if (s.remind === 0) continue;
+    const artists = JSON.parse(s.artists || "[]");
+    if (!artists.length) continue;
+    const mine = soon.filter((e) => (!e.overseas || s.overseas) && artists.some((f) => favMatch(`${e.artist} ${e.title}`, f)));
+    const rows = [], keys = [], seen = new Set();
+    for (const e of mine.sort((a, b) => a.apply_end.localeCompare(b.apply_end))) {
+      const k = `${s.chat_id}|${e.artist}|${e.store}|${e.apply_end.slice(0, 16)}`;   // 같은 팬싸 공지 여러 개(1:1·릴레이 등)는 한 줄
+      if (seen.has(k)) continue;
+      seen.add(k);
+      const r = await env.DB.prepare("INSERT OR IGNORE INTO sent1h (k, at) VALUES (?, ?)").bind(k, now).run();
+      if (!r.meta.changes) continue;   // 이미 보냄
+      keys.push(k);
+      const ocr = e.schedule_src === "image" ? " · <i>이미지에서 읽은 시각이라 원문 확인</i>" : "";
+      rows.push(`• <b>${esc(e.artist)}</b> (${esc(e.store)}) — <b>${hhmm(new Date(e.apply_end))} 마감</b>${e.event_date ? ` · 행사 ${e.event_date.slice(5).replace("-", "/")}` : ""} <a href="${esc(e.url)}">원문</a>${ocr}`);
+    }
+    if (!rows.length) continue;
+    const res = await tg(env, "sendMessage", { chat_id: s.chat_id, parse_mode: "HTML", disable_web_page_preview: true,
+      text: `⏰ <b>응모 마감 1시간 전</b>\n${rows.join("\n")}\n\n(/remind 로 마감·발표 알림 끄기)` });
+    if (res && res.ok) sent++;
+    else for (const k of keys) await env.DB.prepare("DELETE FROM sent1h WHERE k = ?").bind(k).run();   // 못 보냈으면 다음에 다시
+  }
+  return `대상 공지 ${soon.length}건 · 보냄 ${sent}명`;
+}
+
 export default {
   async scheduled(event, env, ctx) {
+    if (event.cron === "*/10 * * * *") { ctx.waitUntil(remindHour(env).then((m) => console.log("1시간 전 알림:", m))); return; }
     ctx.waitUntil(backupDispatch(env).then((m) => console.log("예비 장치:", m)));
     // 매주 월요일 오전 9시 25분(한국) = 월요일 00:25 UTC → 구독자 목록 백업 파일을 관리자에게
     const t = new Date(event.scheduledTime);
@@ -358,6 +401,10 @@ export default {
     if (url.pathname === "/backup-test" && req.method === "POST") {
       if (!keyOk(req, env)) return new Response("forbidden", { status: 403 });
       return json({ result: await backupDispatch(env, true) });
+    }
+    if (url.pathname === "/remind-test" && req.method === "POST") {   // 관리용: 1시간 전 알림을 지금 한 번 (보낸 기록이 있으면 다시 안 보냄)
+      if (!keyOk(req, env)) return new Response("forbidden", { status: 403 });
+      return json({ result: await remindHour(env, true) });
     }
     if (url.pathname === "/subs-backup-test" && req.method === "POST") {
       if (!keyOk(req, env)) return new Response("forbidden", { status: 403 });
