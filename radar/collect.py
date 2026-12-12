@@ -1037,6 +1037,12 @@ def _collect(notify: bool, pc_export: bool = False) -> dict:
             log(f"주간 리포트 실패: {e}")
         if os.environ.get("TEST_ALERT") == "1":
             _test_alert(live)
+        elif os.path.exists(os.path.join(os.path.dirname(__file__), "x_alert_test.flag")):   # 한 번만 쓰는 시험 표시 파일 (2026-12-12) — 끝나면 지움
+            try:
+                from .xfeed import test_alerts
+                log(f"  X 알림 시험: {sum(test_alerts())}/4통 보냄")
+            except Exception as e:  # noqa: BLE001
+                log(f"  X 알림 시험 실패: {e}")
 
     # 서버: 알림을 보낸 뒤 새 공지 이미지 읽기 (OCR 설치 포함) → 응모 기간 채워서 저장
     if pending_ocr:
