@@ -561,6 +561,11 @@ def matches_favorite(ev: dict, favorites: list[str]) -> bool:
     text = f"{ev['artist']} {ev['title']}".lower()
     nospace = text.replace(" ", "")
     for f in favorites:
+        pr = re.match(r"^(.+?)\s*\(([^()]+)\)$", f.strip())   # 「영문 (한글)」(봇이 통일해 저장한 이름)은 둘 중 하나만 맞아도
+        if pr:
+            if matches_favorite(ev, [pr.group(1), pr.group(2)]):
+                return True
+            continue
         f = f.strip().lower()
         if not f:
             continue

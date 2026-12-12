@@ -33,6 +33,8 @@ function md(d) { return `${d.getMonth() + 1}/${d.getDate()}(${WEEK[d.getDay()]})
 function hm(d) { return `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`; }
 const norm = s => String(s || "").toLowerCase().replace(/\s+/g, "");
 function favMatch(text, f) {
+  const pr = String(f || "").trim().match(/^(.+?)\s*\(([^()]+)\)$/);   // 「영문 (한글)」은 둘 중 하나만 맞아도 (봇과 같은 규칙)
+  if (pr) return favMatch(text, pr[1]) || favMatch(text, pr[2]);
   f = String(f || "").trim().toLowerCase(); if (!f) return false;
   const t = String(text).toLowerCase();
   if (/^[a-z0-9 .&'!:\-]+$/.test(f)) {

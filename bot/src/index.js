@@ -72,6 +72,51 @@ function listMessage(sub) {
 const splitNames = (s) =>
   s.split(/[,，\n]/).map((x) => x.trim().replace(/\s+/g, " ")).filter((x) => x && x.length <= 40);
 
+// 아티스트 이름 통일: 영문·한글·붙여 쓰기·쉼표 표기(은하, 신비, 엄지) 어느 것으로 넣어도
+// 수집 서버가 쓰는 하나의 이름 「영문 (한글)」로 저장한다. (radar/artist.py와 같은 key 규칙)
+const FIX_URL = "https://raw.githubusercontent.com/zerotoeighty/fansign-radar/main/artist_fix.json";
+const NAMES_URL = "https://raw.githubusercontent.com/zerotoeighty/fansign-radar/data/artist_names.json";
+const akey = (s) => String(s || "").toLowerCase().replace(/[^0-9a-z가-힣]/g, "");
+const pairOf = (c) => { const m = String(c).match(/^(.+?)\s*\(([^()]+)\)$/); return m ? [m[1].trim(), m[2].trim()] : [String(c)]; };
+const getJSON = async (u) => { try { const r = await fetch(u, { cf: { cacheTtl: 300 } }); return r.ok ? await r.json() : null; } catch { return null; } };
+
+async function aliasMap() {
+  const map = new Map();
+  const add = (k, c) => { const x = akey(k); if (x && !map.has(x)) map.set(x, c); };
+  const addAll = (c) => { add(c, c); for (const p of pairOf(c)) add(p, c); };
+  const [fix, data, names] = await Promise.all([getJSON(FIX_URL), getJSON(EVENTS_URL), getJSON(NAMES_URL)]);
+  for (const [k, v] of Object.entries(fix || {})) if (!k.startsWith("_")) { addAll(v); add(k, v); }   // 사용자가 정한 이름이 먼저
+  for (const e of (data && data.events) || []) if (e.artist) addAll(e.artist);
+  for (const [ko, ens] of Object.entries((names && names.ko2en) || {})) {
+    const top = Object.entries(ens).sort((a, b) => b[1] - a[1])[0];
+    if (!top) continue;
+    const c = map.get(akey(ko)) || map.get(akey(top[0])) || `${top[0]} (${(names.ko_pretty || {})[ko] || ko})`;
+    add(ko, c); for (const en of Object.keys(ens)) add(en, c);
+  }
+  return map;
+}
+const canon = (map, n) => map.get(akey(n)) || n;
+
+// 쉼표로 나눈 조각이 이어서 한 이름이면(은하, 신비, 엄지) 하나로 묶는다
+function resolveNames(arg, map) {
+  const whole = map.get(akey(arg));
+  if (whole) return [whole];
+  const parts = splitNames(arg), out = [];
+  for (let i = 0; i < parts.length; i++) {
+    let hit = null;
+    for (let j = parts.length; j > i; j--) {
+      const c = map.get(akey(parts.slice(i, j).join("")));
+      if (c) { hit = c; i = j - 1; break; }
+    }
+    out.push(hit || parts[i]);
+  }
+  const seen = new Set();
+  return out.filter((n) => { const k = akey(n) || n; return seen.has(k) ? false : (seen.add(k), true); });
+}
+
+// 추가한 뒤 답: 방금 넣은 이름 + 지금 받는 전체 목록 (「3팀」이 방금 넣은 이름이 셋으로 나뉜 것처럼 읽히지 않게)
+const nowList = (sub) => `지금 받는 아티스트 (${sub.artists.length}팀): ${sub.artists.map(esc).join(", ")}`;
+
 async function nowOpen(env) {
   try {
     const r = await fetch(EVENTS_URL, { cf: { cacheTtl: 300 } });
@@ -90,6 +135,8 @@ async function nowOpen(env) {
 
 // 웹 app.js favMatch와 같은 규칙: 영문은 단어 단위(IVE ≠ DRIVE), 한글은 띄어쓰기 무시
 function favMatch(text, f) {
+  const pr = String(f || "").trim().match(/^(.+?)\s*\(([^()]+)\)$/);   // 「영문 (한글)」은 둘 중 하나만 맞아도
+  if (pr) return favMatch(text, pr[1]) || favMatch(text, pr[2]);
   f = String(f || "").trim().toLowerCase(); if (!f) return false;
   const t = String(text).toLowerCase();
   if (/^[a-z0-9 .&'!:\-]+$/.test(f)) {
@@ -142,15 +189,16 @@ async function handleMessage(env, msg) {
 
   if (cmd === "start" && /^[A-Za-z0-9]{6,16}$/.test(arg)) {
     const row = await env.DB.prepare("SELECT artists FROM links WHERE code = ? AND expires > ?").bind(arg, Date.now()).first();
-    const linked = row ? JSON.parse(row.artists) : [];
+    const amap = await aliasMap();
+    const linked = row ? [...new Set(JSON.parse(row.artists).map((n) => canon(amap, n)))] : [];
     if (linked.length) {
-      const have = new Set(sub.artists.map((a) => a.toLowerCase()));
-      const added = linked.filter((n) => !have.has(n.toLowerCase()));
+      const have = new Set(sub.artists.map((a) => akey(canon(amap, a)) || a));
+      const added = linked.filter((n) => !have.has(akey(n) || n));
       sub.artists = [...sub.artists, ...added].slice(0, MAX_ARTISTS);
       await putSub(env, chat, { ...sub, joined: sub.joined || new Date().toISOString() });
       await say(env, chat, HELP);
       return say(env, chat, `✅ 웹에서 고른 관심 아티스트를 등록했어요${added.length ? `: ${added.map(esc).join(", ")}` : " (이미 다 있어요)"}
-지금 ${sub.artists.length}팀을 받아요. (/list)`);
+${nowList(sub)} (/list)`);
     }
   }
   if (cmd === "start" || cmd === "help") {
@@ -159,18 +207,20 @@ async function handleMessage(env, msg) {
   }
   if (!cmd) return say(env, chat, "아티스트를 추가하려면 앞에 /add 를 붙여 주세요. 예: <code>/add 아이브</code>\n사용법은 /help");
   if (cmd === "add") {
-    const names = splitNames(arg);
+    const amap = await aliasMap();
+    const names = resolveNames(arg, amap);
     if (!names.length) return say(env, chat, "아티스트 이름을 같이 보내 주세요. 예: <code>/add 아이브</code>");
-    const have = new Set(sub.artists.map((a) => a.toLowerCase()));
-    const added = names.filter((n) => !have.has(n.toLowerCase()));
+    const have = new Set(sub.artists.map((a) => akey(canon(amap, a)) || a));
+    const added = names.filter((n) => !have.has(akey(n) || n));
     sub.artists = [...sub.artists, ...added].slice(0, MAX_ARTISTS);
     await putSub(env, chat, { ...sub, joined: sub.joined || new Date().toISOString() });
-    return say(env, chat, added.length ? `✅ 추가했어요: ${added.map(esc).join(", ")}\n지금 ${sub.artists.length}팀을 받아요. (/list)` : "이미 목록에 있어요. (/list)");
+    return say(env, chat, added.length ? `✅ 추가했어요: ${added.map(esc).join(", ")}\n${nowList(sub)} (/list)` : `이미 목록에 있어요.\n${nowList(sub)} (/list)`);
   }
   if (cmd === "del") {
-    const names = splitNames(arg).map((n) => n.toLowerCase());
+    const amap = await aliasMap();
+    const names = new Set([...resolveNames(arg, amap), ...splitNames(arg)].map((n) => akey(n) || n));
     const before = sub.artists.length;
-    sub.artists = sub.artists.filter((a) => !names.includes(a.toLowerCase()));
+    sub.artists = sub.artists.filter((a) => !names.has(akey(a) || a) && !names.has(akey(canon(amap, a)) || a));
     await putSub(env, chat, sub);
     return say(env, chat, before !== sub.artists.length ? "🗑 뺐어요. (/list)" : "목록에 없는 이름이에요. /list 에서 버튼으로 빼도 돼요.");
   }
