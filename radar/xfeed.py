@@ -16,7 +16,11 @@ import requests
 from .common import ROOT
 from .ocr import SINGLE, _mk, normalize
 
+# fxtwitter 장애 대응 (2026-12-12 — fancam\\[MD]\\[261212] X 확인 실패 원인 보고서.html):
+#  ① 기본 타임라인이 12/10 21:52 UTC부터 500 (FxEmbed 이슈 #2850) → ?with_replies=1
+#  ② 아이디 → 계정 조회가 몰아서 404 → 계정 번호 id:<번호> 로 (조회 건너뜀)
 API = "https://api.fxtwitter.com/2/profile/{handle}/statuses"
+X_IDS = {"JumpUp_ent": "1385429863482281988", "dearmymuse_forU": "1333633313391529987", "1stmusicx": "1701868337519886336", "fromm_store": "1286204242265432065"}
 CACHE = os.path.join(ROOT, "data", "x_cache.json")
 CACHE_TTL = 50 * 60      # 50분 (매시 수집 때 한 번씩만 새로 받기)
 PAGES = 3                # 한 번에 최근 약 60개 트윗
@@ -37,13 +41,28 @@ def fetch_tweets(handle: str) -> list[dict]:
     if hit and time.time() - hit.get("_t", 0) < CACHE_TTL:
         return hit["tweets"]
     tweets, cursor = [], None
+    paths = ([f"id:{X_IDS[handle]}"] if handle in X_IDS else []) + [handle]
     for _ in range(PAGES):
-        r = requests.get(API.format(handle=handle), params={"cursor": cursor} if cursor else None,
-                         headers=HEADERS, timeout=20)
-        if r.status_code != 200:
+        r = None
+        for path in paths:
+            for _try in range(2):
+                params = {"with_replies": "1", **({"cursor": cursor} if cursor else {})}
+                try:
+                    r = requests.get(API.format(handle=path), params=params, headers=HEADERS, timeout=20)
+                except requests.RequestException:
+                    r = None
+                if r is not None and r.status_code == 200:
+                    break
+                time.sleep(2)
+            if r is not None and r.status_code == 200:
+                break
+        if r is None or r.status_code != 200:
             break
         d = r.json()
         for t in d.get("results") or []:
+            rt = t.get("replying_to") or {}
+            if rt and str(rt.get("screen_name") or "").lower() != handle.lower():
+                continue   # with_replies 라서 남에게 단 답글은 뺌 (기존 타임라인과 같게)
             tweets.append({"id": t.get("id"), "url": t.get("url"), "text": t.get("text") or "",
                            "ts": t.get("created_timestamp")})
         cursor = (d.get("cursor") or {}).get("bottom")
