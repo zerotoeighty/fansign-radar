@@ -44,6 +44,51 @@ function favMatch(text, f) {
   }
   return t.replace(/\s+/g, "").includes(f.replace(/\s+/g, ""));
 }
+// ───────── 아티스트 이름 통일 (봇 bot/src/index.js aliasMap·resolveNames와 같은 규칙) ─────────
+// 영문·한글·붙여 쓰기·쉼표 표기(은하, 신비, 엄지)를 수집 서버가 쓰는 「영문 (한글)」 하나로
+const FIX_URL = "https://raw.githubusercontent.com/zerotoeighty/fansign-radar/main/artist_fix.json";
+const NAMES_URL = "https://raw.githubusercontent.com/zerotoeighty/fansign-radar/data/artist_names.json";
+const akey = s => String(s || "").toLowerCase().replace(/[^0-9a-z가-힣]/g, "");
+const pairOf = c => { const m = String(c).match(/^(.+?)\s*\(([^()]+)\)$/); return m ? [m[1].trim(), m[2].trim()] : [String(c)]; };
+let aliasExtra = null;
+async function loadAliasExtra() {
+  if (aliasExtra) return aliasExtra;
+  const get = async u => { try { const r = await fetch(u, { cache: "no-cache" }); return r.ok ? await r.json() : null; } catch { return null; } };
+  const [fix, names] = await Promise.all([get(FIX_URL), get(NAMES_URL)]);
+  return (aliasExtra = { fix: fix || {}, names: names || {} });
+}
+async function aliasMap() {
+  const { fix, names } = await loadAliasExtra();
+  const map = new Map();
+  const add = (k, c) => { const x = akey(k); if (x && !map.has(x)) map.set(x, c); };
+  const addAll = c => { add(c, c); for (const p of pairOf(c)) add(p, c); };
+  for (const [k, v] of Object.entries(fix)) if (!k.startsWith("_")) { addAll(v); add(k, v); }
+  for (const e of state.events || []) if (e.artist) addAll(e.artist);
+  for (const [ko, ens] of Object.entries(names.ko2en || {})) {
+    const top = Object.entries(ens).sort((a, b) => b[1] - a[1])[0];
+    if (!top) continue;
+    const c = map.get(akey(ko)) || map.get(akey(top[0])) || `${top[0]} (${(names.ko_pretty || {})[ko] || ko})`;
+    add(ko, c); for (const en of Object.keys(ens)) add(en, c);
+  }
+  return map;
+}
+const canonName = (map, n) => map.get(akey(n)) || n;
+function resolveNames(arg, map) {
+  const whole = map.get(akey(arg));
+  if (whole) return [whole];
+  const parts = arg.split(/[,，\n]/).map(x => x.trim().replace(/\s+/g, " ")).filter(x => x && x.length <= 40), out = [];
+  for (let i = 0; i < parts.length; i++) {
+    let hit = null;
+    for (let j = parts.length; j > i; j--) { const c = map.get(akey(parts.slice(i, j).join(""))); if (c) { hit = c; i = j - 1; break; } }
+    out.push(hit || parts[i]);
+  }
+  return out;
+}
+// 같은 팀(영문·한글 따로 넣은 것)은 하나로, 앞에 넣은 순서 유지
+async function unifyFavs(favs) {
+  const map = await aliasMap(), seen = new Set();
+  return favs.map(f => canonName(map, f)).filter(f => { const k = akey(f) || f; return seen.has(k) ? false : (seen.add(k), true); });
+}
 function isFav(ev) { return (state.config.favorites || []).some(f => favMatch(ev.artist + " " + ev.title, f)); }
 const isClosed = e => e.status === "closed";
 // 오늘(한국 시간) 응모 마감 + 마감 시각이 아직 안 지남
@@ -72,6 +117,12 @@ async function load() {
       const data = await r.json();
       state.data = data; state.events = data.events || []; state.config = { favorites: localFavs() };
       renderAll();
+    }
+    // 예전에 따로 넣은 같은 팀(영문·한글·쉼표 표기)은 한 이름으로 합쳐 둠
+    const before = state.config.favorites || [];
+    if (before.length) {
+      const after = await unifyFavs(before);
+      if (JSON.stringify(after) !== JSON.stringify(before)) await saveFavs(after);
     }
   } catch (e) {
     $("#list").innerHTML = LOCAL
@@ -344,7 +395,7 @@ function renderFavs() {
   $("#favOnly").classList.toggle("on", state.favOnly);
 }
 async function saveFavs(favs) {
-  favs = [...new Set(favs)];
+  favs = await unifyFavs(favs);
   if (LOCAL) state.config = await api("/api/favorites", { favorites: favs });
   else { localStorage.setItem(FAV_KEY, JSON.stringify(favs)); state.config = { ...state.config, favorites: favs }; }
   renderFavs(); renderList(); renderTelegram();
@@ -474,7 +525,7 @@ document.addEventListener("submit", async (ev) => {
   const f = ev.target;
   try {
     if (f.id === "favForm") {
-      const v = $("#favInput").value.split(",").map(s => s.trim()).filter(Boolean);
+      const v = resolveNames($("#favInput").value, await aliasMap());
       if (!v.length) return;
       await saveFavs([...(state.config.favorites || []), ...v]);
       $("#favInput").value = "";
