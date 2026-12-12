@@ -31,6 +31,67 @@ X_ACCOUNTS = {"점프업이엔티": "JumpUp_ent", "디어마이뮤즈": "dearmym
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; fansign-radar/1.0; personal use)"}
 
 
+# 유료 예비 경로 + 못 읽음 알림 (사용자 2026-12-12 — 점프업은 응모 기간을 X에만 올려서 X가 막히면 응모를 놓침)
+#  fxtwitter가 그 계정에서 2번 연속 실패 → 공식 X API(since_id 이후만, 받은 글 $0.005/개, 레이더 월 $0.5 — 아카이브 Worker $4.5와 합쳐 $5)
+#  3시간 넘게 못 읽으면 관리자 알림 → 안 풀리면 12시간마다 → 풀리면 한 번 · 예비 경로로 넘어가거나 끌 때도 한 번
+#  쓴 돈 = x_cache.json "_paid" → 비비지 아카이브 PC(live_pull)가 공식 API 장부에 옮김
+PAID_CAP = 0.5
+PAID_PER = 0.005
+DOWN_H = 3
+
+
+def _admin(msg: str):
+    try:
+        from .telegram import send_admin
+        send_admin(msg)
+    except Exception:
+        pass
+
+
+def _paid(handle: str, hit: dict | None, cache: dict) -> list[dict] | None:
+    tok, uid = os.environ.get("X_API_BEARER", ""), X_IDS.get(handle)
+    if not (tok and uid and hit and hit.get("tweets")):
+        return None
+    P = cache.setdefault("_paid", {"log": []})
+    month = datetime.utcnow().strftime("%Y-%m")
+    if sum(e["usd"] for e in P["log"] if e["d"].startswith(month)) >= PAID_CAP - 0.01:
+        if P.get("stop") != month:
+            P["stop"] = month
+            _admin(f"⚠ 판매처 X 예비 경로 멈춤 · 이번 달 상한 ${PAID_CAP} 다 씀 (@{handle})")
+        return None
+    since = max(int(t["id"]) for t in hit["tweets"])
+    new, got, nxt = [], 0, None
+    for _ in range(3):
+        params = {"since_id": since, "max_results": 100, "exclude": "retweets", "tweet.fields": "created_at,in_reply_to_user_id,note_tweet,entities"}
+        if nxt:
+            params["pagination_token"] = nxt
+        r = requests.get(f"https://api.x.com/2/users/{uid}/tweets", params=params, headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+        if r.status_code != 200:
+            return None
+        j = r.json()
+        data = j.get("data") or []
+        got += len(data)
+        for t in data:
+            if t.get("in_reply_to_user_id") and str(t["in_reply_to_user_id"]) != uid:
+                continue   # 남에게 단 답글 ✗
+            ts = int(datetime.fromisoformat(t["created_at"].replace("Z", "+00:00")).timestamp())
+            text = (t.get("note_tweet") or {}).get("text") or t.get("text") or ""
+            for u in ((t.get("note_tweet") or {}).get("entities") or t.get("entities") or {}).get("urls") or []:
+                if u.get("url") and u.get("expanded_url"):
+                    text = text.replace(u["url"], u["expanded_url"])   # t.co → 원래 주소 (fxtwitter 본문과 같게)
+            new.append({"id": str(t["id"]), "url": f"https://x.com/{handle}/status/{t['id']}",
+                        "text": text, "ts": ts})
+        nxt = (j.get("meta") or {}).get("next_token")
+        if not nxt:
+            break
+    if got:
+        cut = datetime.utcfromtimestamp(time.time() - 40 * 86400).strftime("%Y-%m-%d")
+        P["log"] = [e for e in P["log"] if e["d"] >= cut] + [{"k": f"radar-{int(time.time())}-{handle}", "d": datetime.utcnow().strftime("%Y-%m-%d"),
+                                                               "usd": round(got * PAID_PER, 3), "posts": got, "acct": handle}]
+    have = {t["id"] for t in new}
+    return sorted(new, key=lambda t: -int(t["id"])) + [t for t in hit["tweets"] if t["id"] not in have]
+
+
 def fetch_tweets(handle: str) -> list[dict]:
     try:
         with open(CACHE, encoding="utf-8") as f:
@@ -69,12 +130,39 @@ def fetch_tweets(handle: str) -> list[dict]:
         if not cursor:
             break
         time.sleep(1.0)
+    now = time.time()
+    st = cache.setdefault("_st", {}).setdefault(handle, {})
+    st.setdefault("ok", (hit or {}).get("_t", now))
     if tweets:
-        cache[handle] = {"_t": time.time(), "tweets": tweets}
-        os.makedirs(os.path.dirname(CACHE), exist_ok=True)
-        with open(CACHE, "w", encoding="utf-8") as f:
-            json.dump(cache, f, ensure_ascii=False)
-    elif hit:
+        st["fail"], st["ok"] = 0, now
+        if st.pop("paid", None):
+            _admin(f"✅ 판매처 X @{handle} fxtwitter로 다시 읽혀요 · 예비 경로 끔")
+        if st.pop("alert", None):
+            _admin(f"✅ 판매처 X @{handle} 다시 읽혀요 (응모 기간 다시 채워져요)")
+    else:
+        st["fail"] = st.get("fail", 0) + 1
+        if st["fail"] >= 2:
+            try:
+                res = _paid(handle, hit, cache)
+            except Exception:
+                res = None
+            if res is not None:
+                tweets, st["ok"] = res, now
+                if not st.get("paid"):
+                    st["paid"] = True
+                    _admin(f"⚠ 판매처 X @{handle}: fxtwitter가 안 돼서 예비 경로(공식 X API)로 읽는 중이에요 · 글당 ${PAID_PER} · 레이더 월 상한 ${PAID_CAP}")
+        if not tweets and now - st["ok"] > DOWN_H * 3600 and now - st.get("alert", 0) > 12 * 3600:
+            first = "alert" not in st
+            st["alert"] = now
+            _admin(f"⚠ 판매처 X @{handle} {'못 읽고 있어요' if first else '아직 못 읽어요'} · 마지막 성공 "
+                   f"{datetime.fromtimestamp(st['ok']).strftime('%m-%d %H:%M')} · 연속 실패 {st['fail']}번\n"
+                   f"그동안 이 판매처 응모 기간은 지난 결과로 보여요 → Claude에게 「팬싸 레이더 X 알림 왔어」")
+    if tweets:
+        cache[handle] = {"_t": now, "tweets": tweets}
+    os.makedirs(os.path.dirname(CACHE), exist_ok=True)
+    with open(CACHE, "w", encoding="utf-8") as f:
+        json.dump(cache, f, ensure_ascii=False)
+    if not tweets and hit:
         return hit["tweets"]   # 실패하면 지난 결과라도
     return tweets
 
