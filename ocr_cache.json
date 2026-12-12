@@ -3415,7 +3415,7 @@
   "venue": null
  },
  "https://everlineshop.com/events/e6b3cb7e-2e46-49fa-af02-7dc91bba0ef7": {
-  "_t": 1796967792.796367,
+  "_t": 1797057763.096418,
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [
@@ -3590,6 +3590,96 @@
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/aff132df-2124-4a7c-8606-124c1e1f15c2": {
+  "_t": 1797057763.1063936,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2026-12-12T15:00+09:00",
+  "apply_end": "2026-12-14T23:59+09:00",
+  "winner": "2026-12-15T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999757&num2=00000&number=238&lock=N": {
+  "_t": 1797057763.1144273,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "apply_start": "2026-12-12T15:00+09:00",
+  "apply_end": "2026-12-14T23:59+09:00",
+  "winner": "2026-12-15T00:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/special-event-1219-이한결lee-han-gyul-1st-mini-album-noise-random-ver/1303/category/69/display/1/": {
+  "_t": 1797057763.1258285,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-12T15:00+09:00",
+  "apply_end": "2026-12-15T23:59+09:00",
+  "winner": "2026-12-16T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/fan-sign-event-1219-이한결lee-han-gyul-1st-mini-album-noise-random-ver/1302/category/69/display/1/": {
+  "_t": 1797057763.1376693,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-12T15:00+09:00",
+  "apply_end": "2026-12-15T23:59+09:00",
+  "winner": "2026-12-16T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/2f002fa6-7e20-4e7b-83cd-74ab845b799b": {
+  "_t": 1797057763.1457367,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2026-12-12T00:00+09:00",
+  "apply_end": "2026-12-14T23:59+09:00",
+  "winner": "2026-12-15T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/02db6a09-6516-4d8d-acc3-244e6c1c41ec": {
+  "_t": 1797057763.165633,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2026-12-12T15:00+09:00",
+  "apply_end": "2026-12-14T23:59+09:00",
+  "winner": "2026-12-15T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
   "last": false,
   "public": false,
   "venue": null

@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-12T14:21+09:00",
- "took_seconds": 876.4,
+ "checked_at": "2026-12-12T15:25+09:00",
+ "took_seconds": 1014.3,
  "events": [
   {
    "id": "63e7939de298",
@@ -1112,10 +1112,10 @@
    "winner": "2026-12-15T14:00+09:00",
    "posted": null,
    "winner_posted": false,
+   "schedule_src": "image",
    "status": "open",
    "artist_raw": "WhOLLiN(홀린)",
-   "first_seen": "2026-12-12T14:21+09:00",
-   "schedule_src": "image"
+   "first_seen": "2026-12-12T14:21+09:00"
   },
   {
    "id": "d9fc4651968e",
@@ -1444,6 +1444,105 @@
    "first_seen": "2026-12-11T16:25+09:00"
   },
   {
+   "id": "5a1fac2fa32b",
+   "store": "케이팝투게더",
+   "artist": "CLOSE YOUR EYES (클로즈 유어 아이즈)",
+   "title": "[1219] CLOSE YOUR EYES - The 4th Mini Album ‘256th Note’ 대면 사인회 & 유닛 & 1:1 영상통화 이벤트",
+   "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999757&num2=00000&number=238&lock=N",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-19",
+   "apply_start": "2026-12-12T15:00+09:00",
+   "apply_end": "2026-12-14T23:59+09:00",
+   "winner": "2026-12-15T00:00+09:00",
+   "posted": null,
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "CLOSE YOUR EYES",
+   "first_seen": "2026-12-12T15:25+09:00",
+   "schedule_src": "image"
+  },
+  {
+   "id": "cd3ee766c872",
+   "store": "에버라인",
+   "artist": "idntt (아이덴티티)",
+   "title": "[261219] idntt (아이덴티티) [itsnotover] 사인회 이벤트",
+   "url": "https://everlineshop.com/events/aff132df-2124-4a7c-8606-124c1e1f15c2",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-19",
+   "apply_start": "2026-12-12T15:00+09:00",
+   "apply_end": "2026-12-14T23:59+09:00",
+   "winner": "2026-12-15T17:00+09:00",
+   "posted": null,
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "idntt (아이덴티티)",
+   "first_seen": "2026-12-12T15:25+09:00"
+  },
+  {
+   "id": "475136b6af9d",
+   "store": "스타라이크뮤직",
+   "artist": "LEE HAN GYUL (이한결)",
+   "title": "[SPECIAL EVENT] 12/19 이한결(LEE HAN GYUL) 1st Mini Album [NOISE] (Random ver.)",
+   "url": "https://starlikemusic.com/product/special-event-1219-이한결lee-han-gyul-1st-mini-album-noise-random-ver/1303/category/69/display/1/",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-19",
+   "apply_start": "2026-12-12T15:00+09:00",
+   "apply_end": "2026-12-15T23:59+09:00",
+   "winner": "2026-12-16T15:00+09:00",
+   "posted": null,
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "이한결(LEE HAN GYUL)",
+   "first_seen": "2026-12-12T15:25+09:00",
+   "schedule_src": "image"
+  },
+  {
+   "id": "5989b8f2510f",
+   "store": "스타라이크뮤직",
+   "artist": "LEE HAN GYUL (이한결)",
+   "title": "[FAN SIGN EVENT] 12/19 이한결(LEE HAN GYUL) 1st Mini Album [NOISE] (Random ver.)",
+   "url": "https://starlikemusic.com/product/fan-sign-event-1219-이한결lee-han-gyul-1st-mini-album-noise-random-ver/1302/category/69/display/1/",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-19",
+   "apply_start": "2026-12-12T15:00+09:00",
+   "apply_end": "2026-12-15T23:59+09:00",
+   "winner": "2026-12-16T15:00+09:00",
+   "posted": null,
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "이한결(LEE HAN GYUL)",
+   "first_seen": "2026-12-12T15:25+09:00",
+   "schedule_src": "image"
+  },
+  {
    "id": "736020425c79",
    "store": "뮤직플랜트",
    "artist": "A2O SOUL (에이 투 오 소울)",
@@ -1715,27 +1814,52 @@
    "first_seen": "2026-12-11T16:25+09:00"
   },
   {
-   "id": "41631951c4d5",
+   "id": "d923cbed21ab",
    "store": "에버라인",
-   "artist": "LUN8 (루네이트)",
-   "title": "[261220] 루네이트 (LUN8) 4TH MINI ALBUM [Off the Grid] JAPAN SPECIAL EVENT",
-   "url": "https://everlineshop.com/events/875e3875-66ee-4626-b099-6a278038aca0",
+   "artist": "AMPERS&ONE (앰퍼샌드원)",
+   "title": "[261220] 앰퍼샌드원 (AMPERS&ONE) 1ST ALBUM 'PATHFINDER' 사인회 이벤트",
+   "url": "https://everlineshop.com/events/2f002fa6-7e20-4e7b-83cd-74ab845b799b",
    "formats": [
-    "대면"
+    "대면",
+    "영상통화"
    ],
-   "overseas": true,
+   "overseas": false,
    "public": false,
    "last_fansign": false,
    "venue": null,
    "event_date": "2026-12-20",
-   "apply_start": "2026-12-04T14:00+09:00",
-   "apply_end": "2026-12-13T23:59+09:00",
-   "winner": "2026-12-14T11:00+09:00",
+   "apply_start": "2026-12-12T00:00+09:00",
+   "apply_end": "2026-12-14T23:59+09:00",
+   "winner": "2026-12-15T17:00+09:00",
    "posted": null,
    "winner_posted": false,
    "status": "open",
-   "artist_raw": "루네이트 (LUN8)",
-   "first_seen": "2026-12-09T00:49+09:00"
+   "artist_raw": "앰퍼샌드원 (AMPERS&ONE)",
+   "first_seen": "2026-12-12T15:25+09:00",
+   "schedule_src": "image"
+  },
+  {
+   "id": "7378a1a90dce",
+   "store": "헬로라이브",
+   "artist": "AEN (에이엔)",
+   "title": "[MEET&CALL EVENT 3] AEN THE 1ST EP [A NEW ERA OF NOW]",
+   "url": "https://hellolive.tv/ko/detail/1656",
+   "formats": [
+    "대면"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-20",
+   "apply_start": "2026-12-12T15:00+09:00",
+   "apply_end": "2026-12-15T00:00+09:00",
+   "winner": "2026-12-15T15:00+09:00",
+   "posted": null,
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "AEN",
+   "first_seen": "2026-12-12T15:25+09:00"
   },
   {
    "id": "e9de4bfee1b5",
@@ -2257,11 +2381,13 @@
    "venue": null,
    "event_date": "2026-12-25",
    "apply_start": null,
-   "apply_end": null,
+   "apply_end": "2026-12-14T23:59+09:00",
    "winner": null,
    "posted": null,
    "winner_posted": false,
-   "status": "unknown",
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2131615031825453223",
+   "status": "open",
    "artist_raw": "루네이트 (LUN8)",
    "first_seen": "2026-12-12T14:21+09:00"
   },
@@ -2280,11 +2406,13 @@
    "venue": null,
    "event_date": "2026-12-25",
    "apply_start": null,
-   "apply_end": null,
+   "apply_end": "2026-12-14T23:59+09:00",
    "winner": null,
    "posted": null,
    "winner_posted": false,
-   "status": "unknown",
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2131615031825453223",
+   "status": "open",
    "artist_raw": "루네이트 (LUN8)",
    "first_seen": "2026-12-12T14:21+09:00"
   },
@@ -2411,6 +2539,30 @@
    "status": "open",
    "artist_raw": "베리베리 (VERIVERY)",
    "first_seen": "2026-12-10T18:25+09:00"
+  },
+  {
+   "id": "4a2ef189b9bd",
+   "store": "에버라인",
+   "artist": "FIFTY FIFTY (피프티 피프티)",
+   "title": "[261226] 피프티 피프티 (FIFTY FIFTY) [Imperfect-I'mperfect] 사인회 이벤트",
+   "url": "https://everlineshop.com/events/02db6a09-6516-4d8d-acc3-244e6c1c41ec",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-26",
+   "apply_start": "2026-12-12T15:00+09:00",
+   "apply_end": "2026-12-14T23:59+09:00",
+   "winner": "2026-12-15T17:00+09:00",
+   "posted": null,
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "피프티 피프티 (FIFTY FIFTY)",
+   "first_seen": "2026-12-12T15:25+09:00"
   },
   {
    "id": "f1d59989e978",
@@ -2866,30 +3018,6 @@
    "first_seen": "2026-12-10T16:25+09:00"
   },
   {
-   "id": "b7748c6396be",
-   "store": "에버라인",
-   "artist": "ASC2NT (어센트)",
-   "title": "[270107] ASC2NT (어센트) 2ND MINI ALBUM [Still with you] 사인회 이벤트",
-   "url": "https://everlineshop.com/events/fb9bb98e-8bd4-4ab8-afa6-98b1d0d5f240",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-07",
-   "apply_start": "2026-12-05T15:00+09:00",
-   "apply_end": "2026-12-07T23:59+09:00",
-   "winner": "2026-12-08T17:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "status": "closed",
-   "artist_raw": "ASC2NT (어센트)",
-   "first_seen": "2026-12-05T16:05+09:00"
-  },
-  {
    "id": "2c66c0ab2352",
    "store": "위드뮤",
    "artist": "CHADONGHYEOP",
@@ -3335,17 +3463,17 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.3,
+   "seconds": 1.0,
    "status": "ok",
    "found": 12,
    "fansign": 12,
    "empty_ok": false,
-   "count": 11
+   "count": 12
   },
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.4,
+   "seconds": 1.1,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -3355,7 +3483,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.5,
+   "seconds": 1.3,
    "status": "ok",
    "found": 4,
    "fansign": 2,
@@ -3365,17 +3493,17 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 32.9,
+   "seconds": 33.2,
    "status": "ok",
-   "found": 36,
-   "fansign": 13,
+   "found": 37,
+   "fansign": 14,
    "empty_ok": false,
-   "count": 7
+   "count": 8
   },
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 1.8,
+   "seconds": 1.3,
    "status": "ok",
    "found": 10,
    "fansign": 9,
@@ -3385,7 +3513,7 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 24.6,
+   "seconds": 23.3,
    "status": "ok",
    "found": 64,
    "fansign": 44,
@@ -3405,7 +3533,7 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.4,
+   "seconds": 1.1,
    "status": "ok",
    "found": 14,
    "fansign": 10,
@@ -3415,7 +3543,7 @@
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.8,
+   "seconds": 1.2,
    "status": "ok",
    "found": 15,
    "fansign": 8,
@@ -3425,7 +3553,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 3.3,
+   "seconds": 1.2,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -3435,17 +3563,17 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 1.3,
+   "seconds": 1.0,
    "status": "ok",
    "found": 11,
-   "fansign": 7,
+   "fansign": 8,
    "empty_ok": false,
-   "count": 2
+   "count": 3
   },
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 2.0,
+   "seconds": 1.3,
    "status": "ok",
    "found": 44,
    "fansign": 22,
@@ -3455,7 +3583,7 @@
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 2.0,
+   "seconds": 1.4,
    "status": "ok",
    "found": 20,
    "fansign": 10,
@@ -3465,7 +3593,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 1.2,
+   "seconds": 0.7,
    "status": "empty",
    "found": 19,
    "fansign": 0,
@@ -3475,7 +3603,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 1.9,
+   "seconds": 2.1,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -3486,16 +3614,16 @@
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
    "seconds": 1.6,
-   "status": "empty",
-   "found": 3,
-   "fansign": 0,
+   "status": "ok",
+   "found": 6,
+   "fansign": 2,
    "empty_ok": false,
-   "count": 0
+   "count": 2
   },
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 26.4,
+   "seconds": 28.9,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -3505,16 +3633,17 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 26.6,
-   "status": "error",
-   "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "count": 0,
-   "carried": 0
+   "seconds": 4.0,
+   "status": "empty",
+   "found": 311,
+   "fansign": 0,
+   "empty_ok": true,
+   "count": 0
   },
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 1.7,
+   "seconds": 3.2,
    "status": "ok",
    "found": 17,
    "fansign": 13,
@@ -3524,10 +3653,10 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 4.0,
+   "seconds": 17.2,
    "status": "ok",
-   "found": 2,
-   "fansign": 2,
+   "found": 8,
+   "fansign": 8,
    "empty_ok": true,
    "count": 2
   }

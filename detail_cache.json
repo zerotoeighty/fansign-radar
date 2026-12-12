@@ -484,38 +484,6 @@
   "venue": null,
   "last": false
  },
- "https://hellolive.tv/ko/detail/1641": {
-  "_t": 1796797586.3041606,
-  "_v": "2026-12-09e",
-  "event_date": "2026-12-10",
-  "seg_formats": [
-   "대면",
-   "영상통화"
-  ],
-  "gone": false,
-  "start": "2026-12-04T15:00+09:00",
-  "end": "2026-12-06T23:59+09:00",
-  "winner": "2026-12-07T15:00+09:00",
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://hellolive.tv/ko/detail/1643": {
-  "_t": 1796797581.8137002,
-  "_v": "2026-12-09e",
-  "event_date": "2026-12-11",
-  "seg_formats": [
-   "대면",
-   "영상통화"
-  ],
-  "gone": false,
-  "start": "2026-12-04T15:00+09:00",
-  "end": "2026-12-06T23:59+09:00",
-  "winner": "2026-12-07T15:00+09:00",
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996431&num2=00000": {
   "_t": 1796981220.378068,
   "_v": "2026-12-09e",
@@ -1055,28 +1023,6 @@
   "gone": false,
   "start": null,
   "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://beatroad.co.kr/product/팬이벤트-verivery베리베리-8th-mini-album-confetti-발매기념-11-video-call-event-3차-/12124/category/150/display/1/": {
-  "_t": 1796797580.4223378,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": "2026-12-07T17:00+09:00",
-  "end": "2026-12-10T00:00+09:00",
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://beatroad.co.kr/product/팬이벤트-verivery베리베리-8th-mini-album-confetti-발매기념-fan-sign-event-3차-응모-lu/12122/category/150/display/1/": {
-  "_t": 1796797580.6749814,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": "2026-12-07T17:00+09:00",
-  "end": "2026-12-10T00:00+09:00",
   "winner": null,
   "public": false,
   "venue": null,
@@ -1676,6 +1622,99 @@
   "start": null,
   "end": null,
   "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://everlineshop.com/events/aff132df-2124-4a7c-8606-124c1e1f15c2": {
+  "_t": 1797056783.4704337,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": "2026-12-12T15:00+09:00",
+  "end": "2026-12-14T23:59+09:00",
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "대면",
+   "영상통화"
+  ]
+ },
+ "https://everlineshop.com/events/02db6a09-6516-4d8d-acc3-244e6c1c41ec": {
+  "_t": 1797056783.4445288,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": "2026-12-12T15:00+09:00",
+  "end": "2026-12-14T23:59+09:00",
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "대면",
+   "영상통화"
+  ]
+ },
+ "https://everlineshop.com/events/2f002fa6-7e20-4e7b-83cd-74ab845b799b": {
+  "_t": 1797056783.4704337,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "대면",
+   "영상통화"
+  ]
+ },
+ "https://starlikemusic.com/product/special-event-1219-이한결lee-han-gyul-1st-mini-album-noise-random-ver/1303/category/69/display/1/": {
+  "_t": 1797056783.4782507,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/fan-sign-event-1219-이한결lee-han-gyul-1st-mini-album-noise-random-ver/1302/category/69/display/1/": {
+  "_t": 1797056784.6668625,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999757&num2=00000&number=238&lock=N": {
+  "_t": 1797056783.4782507,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://hellolive.tv/ko/detail/1656": {
+  "_t": 1797056783.4762337,
+  "_v": "2026-12-09e",
+  "event_date": "2026-12-20",
+  "seg_formats": [
+   "대면"
+  ],
+  "gone": false,
+  "start": "2026-12-12T15:00+09:00",
+  "end": "2026-12-14T23:59+09:00",
+  "winner": "2026-12-15T15:00+09:00",
   "public": false,
   "venue": null,
   "last": false
