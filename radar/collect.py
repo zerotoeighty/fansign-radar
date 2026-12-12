@@ -808,6 +808,11 @@ def _test_alert(live: list[dict]):
         log("  테스트 알림 보냄" if telegram.send_admin(text) else "  테스트 알림 못 보냄 (설정 없음)")
     except Exception as e:  # noqa: BLE001
         log(f"  테스트 알림 실패: {e}")
+    try:   # X 알림 4종 (2026-12-12)
+        from .xfeed import test_alerts
+        log(f"  X 알림 시험: {sum(test_alerts())}/4통 보냄")
+    except Exception as e:  # noqa: BLE001
+        log(f"  X 알림 시험 실패: {e}")
 
 
 def _load_pc_events() -> tuple[list[dict], dict]:

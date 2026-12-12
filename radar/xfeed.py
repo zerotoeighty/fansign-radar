@@ -92,6 +92,31 @@ def _paid(handle: str, hit: dict | None, cache: dict) -> list[dict] | None:
     return sorted(new, key=lambda t: -int(t["id"])) + [t for t in hit["tweets"] if t["id"] not in have]
 
 
+def msg_paid(handle):
+    return f"⚠ 판매처 X @{handle}: fxtwitter가 안 돼서 예비 경로(공식 X API)로 읽는 중이에요 · 글당 ${PAID_PER} · 레이더 월 상한 ${PAID_CAP}"
+
+
+def msg_down(handle, ok, fail, first=True):
+    return (f"⚠ 판매처 X @{handle} {'못 읽고 있어요' if first else '아직 못 읽어요'} · 마지막 성공 "
+            f"{datetime.fromtimestamp(ok).strftime('%m-%d %H:%M')} · 연속 실패 {fail}번\n"
+            f"그동안 이 판매처 응모 기간은 지난 결과로 보여요 → Claude에게 「팬싸 레이더 X 알림 왔어」")
+
+
+def msg_up(handle):
+    return f"✅ 판매처 X @{handle} 다시 읽혀요 (응모 기간 다시 채워져요)"
+
+
+def msg_up_paid(handle):
+    return f"✅ 판매처 X @{handle} fxtwitter로 다시 읽혀요 · 예비 경로 끔"
+
+
+def test_alerts():
+    """수동 실행 「테스트 알림」 때 X 알림 4종도 실제 문구로 (2026-12-12)"""
+    from .telegram import send_admin
+    h = "JumpUp_ent"
+    return [send_admin("🧪 (시험) " + m) for m in (msg_paid(h), msg_down(h, time.time() - 4 * 3600, 3), msg_up_paid(h), msg_up(h))]
+
+
 def fetch_tweets(handle: str) -> list[dict]:
     try:
         with open(CACHE, encoding="utf-8") as f:
@@ -136,9 +161,9 @@ def fetch_tweets(handle: str) -> list[dict]:
     if tweets:
         st["fail"], st["ok"] = 0, now
         if st.pop("paid", None):
-            _admin(f"✅ 판매처 X @{handle} fxtwitter로 다시 읽혀요 · 예비 경로 끔")
+            _admin(msg_up_paid(handle))
         if st.pop("alert", None):
-            _admin(f"✅ 판매처 X @{handle} 다시 읽혀요 (응모 기간 다시 채워져요)")
+            _admin(msg_up(handle))
     else:
         st["fail"] = st.get("fail", 0) + 1
         if st["fail"] >= 2:
@@ -150,13 +175,11 @@ def fetch_tweets(handle: str) -> list[dict]:
                 tweets, st["ok"] = res, now
                 if not st.get("paid"):
                     st["paid"] = True
-                    _admin(f"⚠ 판매처 X @{handle}: fxtwitter가 안 돼서 예비 경로(공식 X API)로 읽는 중이에요 · 글당 ${PAID_PER} · 레이더 월 상한 ${PAID_CAP}")
+                    _admin(msg_paid(handle))
         if not tweets and now - st["ok"] > DOWN_H * 3600 and now - st.get("alert", 0) > 12 * 3600:
             first = "alert" not in st
             st["alert"] = now
-            _admin(f"⚠ 판매처 X @{handle} {'못 읽고 있어요' if first else '아직 못 읽어요'} · 마지막 성공 "
-                   f"{datetime.fromtimestamp(st['ok']).strftime('%m-%d %H:%M')} · 연속 실패 {st['fail']}번\n"
-                   f"그동안 이 판매처 응모 기간은 지난 결과로 보여요 → Claude에게 「팬싸 레이더 X 알림 왔어」")
+            _admin(msg_down(handle, st['ok'], st['fail'], first))
     if tweets:
         cache[handle] = {"_t": now, "tweets": tweets}
     os.makedirs(os.path.dirname(CACHE), exist_ok=True)
