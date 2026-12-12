@@ -910,6 +910,7 @@ def _collect(notify: bool, pc_export: bool = False) -> dict:
     # 응모 기간을 X(트위터)에만 올리는 판매처 (점프업이엔티) → FxTwitter 공개 API
     try:
         from .xfeed import apply_x
+        log(f"  X 예비 경로(공식 API) 키: {'있음' if os.environ.get('X_API_BEARER') else '없음'}")   # 2026-12-12 — GitHub 비밀 값 확인용
         filled, extra = apply_x(events) if not pc_export else (0, [])
         added = 0
         for store, raw in extra:
