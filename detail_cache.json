@@ -394,18 +394,6 @@
   "venue": null,
   "last": false
  },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1766&mari_mode=view@view": {
-  "_t": 1796840806.1927056,
-  "_v": "2026-12-09e",
-  "event_date": "2026-12-29",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://sound-wave.co.kr/board/free/read.html?no=263017&board_no=1": {
   "_t": 1797071315.4632318,
   "_v": "2026-12-09e",
@@ -763,21 +751,6 @@
  },
  "https://everlineshop.com/events/53b23936-8257-4960-979a-3392baf462e5": {
   "_t": 1796887590.7570167,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false,
-  "formats": [
-   "대면",
-   "영상통화"
-  ]
- },
- "https://everlineshop.com/events/4502485d-5a4c-4d02-99dc-c9e64000c120": {
-  "_t": 1796840789.5881093,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1572,7 +1545,7 @@
   "last": false
  },
  "https://everlineshop.com/events/aff132df-2124-4a7c-8606-124c1e1f15c2": {
-  "_t": 1797056783.4704337,
+  "_t": 1797102395.8978753,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-12T15:00+09:00",
@@ -1587,7 +1560,7 @@
   ]
  },
  "https://everlineshop.com/events/02db6a09-6516-4d8d-acc3-244e6c1c41ec": {
-  "_t": 1797056783.4445288,
+  "_t": 1797102395.895861,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-12T15:00+09:00",
@@ -1602,7 +1575,7 @@
   ]
  },
  "https://everlineshop.com/events/2f002fa6-7e20-4e7b-83cd-74ab845b799b": {
-  "_t": 1797056783.4704337,
+  "_t": 1797102395.895861,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1617,7 +1590,7 @@
   ]
  },
  "https://starlikemusic.com/product/special-event-1219-이한결lee-han-gyul-1st-mini-album-noise-random-ver/1303/category/69/display/1/": {
-  "_t": 1797056783.4782507,
+  "_t": 1797102395.90165,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1628,7 +1601,7 @@
   "last": false
  },
  "https://starlikemusic.com/product/fan-sign-event-1219-이한결lee-han-gyul-1st-mini-album-noise-random-ver/1302/category/69/display/1/": {
-  "_t": 1797056784.6668625,
+  "_t": 1797102395.90165,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1650,7 +1623,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1656": {
-  "_t": 1797056783.4762337,
+  "_t": 1797102395.90165,
   "_v": "2026-12-09e",
   "event_date": "2026-12-20",
   "seg_formats": [
