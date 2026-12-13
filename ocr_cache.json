@@ -867,14 +867,6 @@
   "public": false,
   "venue": null
  },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1743&mari_mode=view@view": {
-  "_t": 1795936617.925207,
-  "images": 1,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://sound-wave.co.kr/board/free/read.html?no=262184&board_no=1": {
   "_t": 1796757404.6859632,
   "_v": "2026-12-09e",
@@ -1056,16 +1048,6 @@
   "public": false,
   "venue": null
  },
- "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm11W1w%3D": {
-  "_t": 1795932643.0704298,
-  "images": 2,
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://jumpupent.com/product/detail.html?product_no=11160&cate_no=48&display_group=1": {
   "_t": 1796038854.5975451,
   "images": 2,
@@ -1090,56 +1072,6 @@
   "winner": "2026-12-02T15:00+09:00",
   "formats": [
    "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11155&cate_no=48&display_group=1": {
-  "_t": 1795936617.9211907,
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11154&cate_no=48&display_group=1": {
-  "_t": 1795936617.9211907,
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11152&cate_no=48&display_group=1": {
-  "_t": 1795936617.9231994,
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11158&cate_no=48&display_group=1": {
-  "_t": 1795936617.9231994,
-  "images": 1,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11157&cate_no=48&display_group=1": {
-  "_t": 1795936617.9231994,
-  "images": 1,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=Z293UQ%3D%3D": {
-  "_t": 1795936617.9231994,
-  "images": 2,
-  "formats": [
    "영상통화"
   ],
   "last": false,
@@ -3180,7 +3112,7 @@
   "venue": null
  },
  "https://everlineshop.com/events/e6b3cb7e-2e46-49fa-af02-7dc91bba0ef7": {
-  "_t": 1797057763.096418,
+  "_t": 1797147555.5894787,
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [
@@ -3460,6 +3392,51 @@
    "대면",
    "영상통화"
   ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11257&cate_no=48&display_group=1": {
+  "_t": 1797147555.5894787,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11256&cate_no=48&display_group=1": {
+  "_t": 1797147555.591491,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11253&cate_no=48&display_group=1": {
+  "_t": 1797147555.591491,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11238&cate_no=48&display_group=1": {
+  "_t": 1797147555.5932453,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11237&cate_no=48&display_group=1": {
+  "_t": 1797147555.5932453,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
   "last": false,
   "public": false,
   "venue": null

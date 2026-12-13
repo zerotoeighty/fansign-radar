@@ -749,21 +749,6 @@
   "venue": null,
   "last": false
  },
- "https://everlineshop.com/events/53b23936-8257-4960-979a-3392baf462e5": {
-  "_t": 1796887590.7570167,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false,
-  "formats": [
-   "대면",
-   "영상통화"
-  ]
- },
  "https://everlineshop.com/events/82b22505-9676-4480-b6ed-124511fc57e1": {
   "_t": 1796934385.249356,
   "_v": "2026-12-09e",
@@ -873,21 +858,6 @@
   "last": false,
   "formats": [
    "대면"
-  ]
- },
- "https://everlineshop.com/events/8e9bfa94-b37e-424e-9c1b-82feaf5f18d3": {
-  "_t": 1796887590.6307666,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false,
-  "formats": [
-   "대면",
-   "영상통화"
   ]
  },
  "https://m2urecord.com/article/m2u-event/1/11151/": {
@@ -1510,7 +1480,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1797&mari_mode=view@view": {
-  "_t": 1797098578.5122156,
+  "_t": 1797146785.4263973,
   "_v": "2026-12-09e",
   "event_date": "2026-12-17",
   "gone": false,
@@ -1522,7 +1492,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11247&cate_no=48&display_group=1": {
-  "_t": 1797098578.5122156,
+  "_t": 1797146784.955275,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1533,7 +1503,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11248&cate_no=48&display_group=1": {
-  "_t": 1797098578.511704,
+  "_t": 1797146784.945411,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1544,7 +1514,7 @@
   "last": false
  },
  "https://everlineshop.com/events/aff132df-2124-4a7c-8606-124c1e1f15c2": {
-  "_t": 1797102395.8978753,
+  "_t": 1797146783.4581642,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-12T15:00+09:00",
@@ -1559,7 +1529,7 @@
   ]
  },
  "https://everlineshop.com/events/02db6a09-6516-4d8d-acc3-244e6c1c41ec": {
-  "_t": 1797102395.895861,
+  "_t": 1797146783.4564042,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-12T15:00+09:00",
@@ -1574,7 +1544,7 @@
   ]
  },
  "https://everlineshop.com/events/2f002fa6-7e20-4e7b-83cd-74ab845b799b": {
-  "_t": 1797102395.895861,
+  "_t": 1797146783.4581642,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1589,7 +1559,7 @@
   ]
  },
  "https://starlikemusic.com/product/special-event-1219-이한결lee-han-gyul-1st-mini-album-noise-random-ver/1303/category/69/display/1/": {
-  "_t": 1797102395.90165,
+  "_t": 1797146785.485858,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1600,7 +1570,7 @@
   "last": false
  },
  "https://starlikemusic.com/product/fan-sign-event-1219-이한결lee-han-gyul-1st-mini-album-noise-random-ver/1302/category/69/display/1/": {
-  "_t": 1797102395.90165,
+  "_t": 1797146785.50687,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1622,7 +1592,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1656": {
-  "_t": 1797102395.90165,
+  "_t": 1797146783.461658,
   "_v": "2026-12-09e",
   "event_date": "2026-12-20",
   "seg_formats": [
@@ -1638,6 +1608,61 @@
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996419&num2=00000": {
   "_t": 1797132386.6833723,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11257&cate_no=48&display_group=1": {
+  "_t": 1797146783.461658,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11256&cate_no=48&display_group=1": {
+  "_t": 1797146783.461658,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11237&cate_no=48&display_group=1": {
+  "_t": 1797146784.894162,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11238&cate_no=48&display_group=1": {
+  "_t": 1797146784.3713188,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11253&cate_no=48&display_group=1": {
+  "_t": 1797146784.42072,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
