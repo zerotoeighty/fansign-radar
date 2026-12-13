@@ -65,17 +65,6 @@
   "venue": null,
   "last": false
  },
- "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999763&num2=00000&number=232&lock=N": {
-  "_t": 1796894789.2157996,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996529&num2=00000": {
   "_t": 1797116744.4354663,
   "_v": "2026-12-09e",
@@ -969,7 +958,7 @@
   "last": false
  },
  "https://dearmymuse.com/product/1213-네컷-포토-이벤트-윤서빈-yoon-seobin-special-event/6749/category/65/display/1/": {
-  "_t": 1797107010.0650148,
+  "_t": 1797153990.0652294,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -980,7 +969,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996422&num2=00000": {
-  "_t": 1797107008.9813492,
+  "_t": 1797153989.0416,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -991,7 +980,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996423&num2=00000": {
-  "_t": 1797107010.037922,
+  "_t": 1797153989.9681022,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1002,7 +991,7 @@
   "last": false
  },
  "https://everlineshop.com/events/197f0526-e281-46f4-b436-e16d2919f7ae": {
-  "_t": 1797107008.9398005,
+  "_t": 1797153989.034563,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-10T14:00+09:00",
@@ -1159,7 +1148,7 @@
   "last": false
  },
  "https://everlineshop.com/events/e6b3cb7e-2e46-49fa-af02-7dc91bba0ef7": {
-  "_t": 1797107008.9398005,
+  "_t": 1797153989.034563,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-11T14:00+09:00",
@@ -1174,7 +1163,7 @@
   ]
  },
  "https://beatroad.co.kr/product/팬이벤트-82major-2nd-single-album-heat-발매기념-video-call-event-poca-ver-3차-응/12132/category/150/display/1/": {
-  "_t": 1797107008.9773235,
+  "_t": 1797153989.0386043,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-11T14:00+09:00",
@@ -1185,7 +1174,7 @@
   "last": false
  },
  "https://beatroad.co.kr/product/팬이벤트-82major-2nd-single-album-heat-발매기념-fan-sign-event-photobook-ver-3/12131/category/150/display/1/": {
-  "_t": 1797107008.979335,
+  "_t": 1797153989.0386043,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-11T14:00+09:00",
@@ -1433,7 +1422,7 @@
   "last": false
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999757&num2=00000&number=238&lock=N": {
-  "_t": 1797107008.979335,
+  "_t": 1797153989.0405207,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,

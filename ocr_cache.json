@@ -720,20 +720,6 @@
   "public": false,
   "venue": null
  },
- "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998930&num2=00000&number=686&lock=N": {
-  "_t": 1795945074.76223,
-  "images": 1,
-  "apply_start": "2026-11-26T15:00+09:00",
-  "apply_end": "2026-11-28T23:59+09:00",
-  "winner": "2026-11-30T17:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996444&num2=00000": {
   "_t": 1796279709.328488,
   "images": 1,
@@ -992,16 +978,6 @@
   "public": false,
   "venue": null
  },
- "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bmt%2FW1w%3D": {
-  "_t": 1795941112.5021825,
-  "images": 2,
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1749&mari_mode=view@view": {
   "_t": 1796312089.8694015,
   "images": 1,
@@ -1072,16 +1048,6 @@
   "winner": "2026-12-02T15:00+09:00",
   "formats": [
    "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=ZmV9": {
-  "_t": 1795945074.76223,
-  "images": 2,
-  "formats": [
    "영상통화"
   ],
   "last": false,
@@ -2702,7 +2668,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1774&mari_mode=view@view": {
-  "_t": 1797062350.0082436,
+  "_t": 1797154692.360792,
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
@@ -2711,7 +2677,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1773&mari_mode=view@view": {
-  "_t": 1797062350.0082436,
+  "_t": 1797154692.3628068,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
@@ -2972,7 +2938,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1785&mari_mode=view@view": {
-  "_t": 1797063353.5822737,
+  "_t": 1797154692.3547425,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
@@ -3195,7 +3161,7 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996420&num2=00000": {
-  "_t": 1797062350.0062299,
+  "_t": 1797154692.360792,
   "_v": "2026-12-09e",
   "images": 6,
   "formats": [
