@@ -772,31 +772,14 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1774&mari_mode=view@view": {
-  "_t": 1797155119.001493,
+  "_t": 1797159679.3568275,
   "_v": "2026-12-09e",
-  "event_date": "2026-12-26",
-  "seg_formats": [
-   "대면"
-  ],
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
+  "error": "502 Server Error: Bad Gateway for url: https://m.musicplant.co.kr/board/?db=gallery_1&no=1774&mari_mode=view@view"
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1773&mari_mode=view@view": {
-  "_t": 1797155119.025347,
+  "_t": 1797159679.3779078,
   "_v": "2026-12-09e",
-  "event_date": "2026-12-26",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
+  "error": "502 Server Error: Bad Gateway for url: https://m.musicplant.co.kr/board/?db=gallery_1&no=1773&mari_mode=view@view"
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998923&num2=00000&number=692&lock=N": {
   "_t": 1797160693.4625235,
@@ -940,7 +923,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996422&num2=00000": {
-  "_t": 1797153989.0416,
+  "_t": 1797199272.1845112,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -951,7 +934,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996423&num2=00000": {
-  "_t": 1797153989.9681022,
+  "_t": 1797199272.1937075,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1119,7 +1102,7 @@
   "last": false
  },
  "https://everlineshop.com/events/e6b3cb7e-2e46-49fa-af02-7dc91bba0ef7": {
-  "_t": 1797153989.034563,
+  "_t": 1797199271.360508,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-11T14:00+09:00",
@@ -1156,7 +1139,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996420&num2=00000": {
-  "_t": 1797155119.025347,
+  "_t": 1797199271.3652031,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1189,11 +1172,11 @@
   "last": false
  },
  "https://everlineshop.com/events/e415eede-9f9a-4b48-87d6-72ca13444067": {
-  "_t": 1797155118.9956956,
+  "_t": 1797199271.360508,
   "_v": "2026-12-09e",
   "gone": false,
-  "start": "2026-12-11T15:00+09:00",
-  "end": "2026-12-13T23:59+09:00",
+  "start": null,
+  "end": null,
   "winner": null,
   "public": false,
   "venue": null,
@@ -1204,7 +1187,7 @@
   ]
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12004/": {
-  "_t": 1797155119.917977,
+  "_t": 1797199272.2683067,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1215,7 +1198,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11951/": {
-  "_t": 1797155120.04913,
+  "_t": 1797199272.485741,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1226,7 +1209,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11950/": {
-  "_t": 1797155120.198253,
+  "_t": 1797199272.9248536,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1394,7 +1377,7 @@
   "last": false
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999757&num2=00000&number=238&lock=N": {
-  "_t": 1797153989.0405207,
+  "_t": 1797199271.364527,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
