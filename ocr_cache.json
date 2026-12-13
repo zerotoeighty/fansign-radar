@@ -1000,16 +1000,6 @@
   "public": false,
   "venue": null
  },
- "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm90W1w%3D": {
-  "_t": 1795929570.79955,
-  "images": 2,
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bmt%2FW1w%3D": {
   "_t": 1795941112.5021825,
   "images": 2,
@@ -1060,29 +1050,6 @@
   "winner": "2026-12-02T15:00+09:00",
   "formats": [
    "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320100&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm95W1w%3D": {
-  "_t": 1795925492.5649962,
-  "images": 2,
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11607/": {
-  "_t": 1795925492.5700352,
-  "images": 2,
-  "apply_start": "2026-11-29T15:00+09:00",
-  "apply_end": "2026-12-01T23:59+09:00",
-  "winner": "2026-12-02T15:00+09:00",
-  "formats": [
    "영상통화"
   ],
   "last": false,
@@ -3352,7 +3319,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1797&mari_mode=view@view": {
-  "_t": 1797053748.4911816,
+  "_t": 1797141653.512216,
   "_v": "2026-12-09e",
   "images": 0,
   "formats": [],
