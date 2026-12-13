@@ -474,7 +474,7 @@
   "last": false
  },
  "https://everlineshop.com/events/fb9bb98e-8bd4-4ab8-afa6-98b1d0d5f240": {
-  "_t": 1797087717.1985238,
+  "_t": 1797132386.6557636,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1326,7 +1326,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11245&cate_no=48&display_group=1": {
-  "_t": 1797085673.8836155,
+  "_t": 1797132386.6833723,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1632,6 +1632,17 @@
   "start": "2026-12-12T15:00+09:00",
   "end": "2026-12-14T23:59+09:00",
   "winner": "2026-12-15T15:00+09:00",
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996419&num2=00000": {
+  "_t": 1797132386.6833723,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
   "public": false,
   "venue": null,
   "last": false
