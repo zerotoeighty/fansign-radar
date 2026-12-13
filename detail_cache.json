@@ -772,14 +772,31 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1774&mari_mode=view@view": {
-  "_t": 1797159679.3568275,
+  "_t": 1797202966.3900063,
   "_v": "2026-12-09e",
-  "error": "502 Server Error: Bad Gateway for url: https://m.musicplant.co.kr/board/?db=gallery_1&no=1774&mari_mode=view@view"
+  "event_date": "2026-12-26",
+  "seg_formats": [
+   "대면"
+  ],
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1773&mari_mode=view@view": {
-  "_t": 1797159679.3779078,
+  "_t": 1797202966.3900063,
   "_v": "2026-12-09e",
-  "error": "502 Server Error: Bad Gateway for url: https://m.musicplant.co.kr/board/?db=gallery_1&no=1773&mari_mode=view@view"
+  "event_date": "2026-12-26",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998923&num2=00000&number=692&lock=N": {
   "_t": 1797160693.4625235,
@@ -891,17 +908,6 @@
  },
  "https://starlikemusic.com/product/fan-sign-event-1220-dailydirection-데일리디렉션-the-1st-mini-album-which-way/1294/category/69/display/1/": {
   "_t": 1796981224.5097692,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://kr.ktown4u.com/eventinfo?eve_no=44703105&biz_no=967": {
-  "_t": 1796941601.7726018,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
