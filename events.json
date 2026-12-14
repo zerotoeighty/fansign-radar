@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-14T17:15+09:00",
- "took_seconds": 1398.6,
+ "checked_at": "2026-12-14T18:25+09:00",
+ "took_seconds": 662.6,
  "events": [
   {
    "id": "20576818fea0",
@@ -468,32 +468,6 @@
    "first_seen": "2026-12-03T15:19+09:00"
   },
   {
-   "id": "beed08131cf7",
-   "store": "점프업이엔티",
-   "artist": "TEEN TOP (틴탑)",
-   "title": "TEEN TOP (틴탑) - 11th EP [DON’T STOP] MEET&CALL EVENT",
-   "url": "https://x.com/JumpUp_ent/status/2128731024398156244",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-19",
-   "apply_start": null,
-   "apply_end": "2026-12-08T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2128731024398156244",
-   "status": "closed",
-   "artist_raw": "TEEN TOP (틴탑)",
-   "first_seen": "2026-12-04T14:59+09:00"
-  },
-  {
    "id": "71bde23e11bb",
    "store": "애플뮤직",
    "artist": "LUN8 (루네이트)",
@@ -712,7 +686,7 @@
    "posted": null,
    "winner_posted": false,
    "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2131992516568268918",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2132385112356712711",
    "status": "open",
    "artist_raw": "TRENDZ (트렌드지)",
    "first_seen": "2026-12-13T16:25+09:00"
@@ -737,7 +711,7 @@
    "posted": null,
    "winner_posted": false,
    "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2131992516568268918",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2132385112356712711",
    "status": "open",
    "artist_raw": "TRENDZ (트렌드지)",
    "first_seen": "2026-12-13T16:25+09:00"
@@ -762,7 +736,7 @@
    "posted": null,
    "winner_posted": false,
    "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2131992516568268918",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2132385112356712711",
    "status": "open",
    "artist_raw": "TRENDZ (트렌드지)",
    "first_seen": "2026-12-13T16:25+09:00"
@@ -1450,6 +1424,30 @@
    "first_seen": "2026-12-14T16:25+09:00"
   },
   {
+   "id": "438629837c0f",
+   "store": "애플뮤직",
+   "artist": "NCT WISH (엔시티 위시)",
+   "title": "엔시티 위시 (NCT WISH) 영상통화 이벤트 공지 (12/23) [온라인]",
+   "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996425&num2=00000",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-23",
+   "apply_start": "2026-12-14T18:00+09:00",
+   "apply_end": "2026-12-16T23:59+09:00",
+   "winner": "2026-12-17T11:00+09:00",
+   "posted": "2026-12-09",
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "엔시티 위시 (NCT WISH)",
+   "first_seen": "2026-12-14T18:25+09:00",
+   "schedule_src": "image"
+  },
+  {
    "id": "ca36f27e909b",
    "store": "위드뮤",
    "artist": "JAY B",
@@ -1666,7 +1664,7 @@
    "posted": null,
    "winner_posted": false,
    "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2131615031825453223",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2132387190776942713",
    "status": "open",
    "artist_raw": "루네이트 (LUN8)",
    "first_seen": "2026-12-12T14:21+09:00"
@@ -1691,7 +1689,7 @@
    "posted": null,
    "winner_posted": false,
    "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2131615031825453223",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2132387190776942713",
    "status": "open",
    "artist_raw": "루네이트 (LUN8)",
    "first_seen": "2026-12-12T14:21+09:00"
@@ -2747,7 +2745,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.0,
+   "seconds": 0.9,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -2757,7 +2755,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.4,
+   "seconds": 1.1,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -2767,7 +2765,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.9,
+   "seconds": 1.5,
    "status": "empty",
    "found": 1,
    "fansign": 0,
@@ -2777,7 +2775,7 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 35.3,
+   "seconds": 31.5,
    "status": "ok",
    "found": 36,
    "fansign": 14,
@@ -2787,7 +2785,7 @@
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 1.7,
+   "seconds": 1.4,
    "status": "ok",
    "found": 10,
    "fansign": 9,
@@ -2797,9 +2795,9 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 26.8,
+   "seconds": 23.2,
    "status": "ok",
-   "found": 63,
+   "found": 64,
    "fansign": 43,
    "empty_ok": false,
    "count": 21
@@ -2807,9 +2805,9 @@
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 0.6,
+   "seconds": 0.9,
    "status": "ok",
-   "found": 14,
+   "found": 15,
    "fansign": 3,
    "empty_ok": false,
    "count": 3
@@ -2817,17 +2815,17 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.6,
+   "seconds": 1.1,
    "status": "ok",
    "found": 10,
    "fansign": 7,
    "empty_ok": false,
-   "count": 13
+   "count": 12
   },
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 2.0,
+   "seconds": 1.3,
    "status": "ok",
    "found": 15,
    "fansign": 6,
@@ -2837,7 +2835,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.6,
+   "seconds": 1.2,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -2847,7 +2845,7 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 1.4,
+   "seconds": 1.0,
    "status": "ok",
    "found": 11,
    "fansign": 8,
@@ -2857,17 +2855,17 @@
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 2.2,
+   "seconds": 1.3,
    "status": "ok",
-   "found": 37,
-   "fansign": 17,
+   "found": 39,
+   "fansign": 18,
    "empty_ok": false,
-   "count": 16
+   "count": 17
   },
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.8,
+   "seconds": 1.5,
    "status": "ok",
    "found": 20,
    "fansign": 10,
@@ -2887,7 +2885,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 4.3,
+   "seconds": 1.5,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -2897,7 +2895,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 1.9,
+   "seconds": 1.5,
    "status": "ok",
    "found": 8,
    "fansign": 7,
@@ -2907,7 +2905,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 35.0,
+   "seconds": 31.6,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -2917,7 +2915,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 5.9,
+   "seconds": 3.6,
    "status": "empty",
    "found": 309,
    "fansign": 0,
@@ -2927,7 +2925,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 3.0,
+   "seconds": 1.6,
    "status": "ok",
    "found": 17,
    "fansign": 13,
@@ -2937,7 +2935,7 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 12.1,
+   "seconds": 12.2,
    "status": "ok",
    "found": 8,
    "fansign": 8,
