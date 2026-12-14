@@ -366,7 +366,7 @@
   "last": false
  },
  "https://everlineshop.com/events/fb9bb98e-8bd4-4ab8-afa6-98b1d0d5f240": {
-  "_t": 1797177796.7589095,
+  "_t": 1797225982.4532788,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1408,7 +1408,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996419&num2=00000": {
-  "_t": 1797177796.7614794,
+  "_t": 1797225983.6092124,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1487,6 +1487,83 @@
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996418&num2=00000": {
   "_t": 1797218789.0082593,
   "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1804&mari_mode=view@view": {
+  "_t": 1797225982.457327,
+  "_v": "2026-12-09e",
+  "event_date": "2027-01-02",
+  "seg_formats": [
+   "대면"
+  ],
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://everlineshop.com/events/444f21ad-e0ae-451a-b853-786b0f755a54": {
+  "_t": 1797225982.4494946,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": "2026-12-14T14:00+09:00",
+  "end": "2026-12-16T23:59+09:00",
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "대면",
+   "영상통화"
+  ]
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1800&mari_mode=view@view": {
+  "_t": 1797225982.455306,
+  "_v": "2026-12-09e",
+  "event_date": "2026-12-27",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=263475&board_no=1": {
+  "_t": 1797225982.455306,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1801&mari_mode=view@view": {
+  "_t": 1797225982.457327,
+  "_v": "2026-12-09e",
+  "event_date": "2026-12-27",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1803&mari_mode=view@view": {
+  "_t": 1797225983.5794601,
+  "_v": "2026-12-09e",
+  "event_date": "2027-01-02",
   "gone": false,
   "start": null,
   "end": null,

@@ -1036,22 +1036,6 @@
   "public": false,
   "venue": null
  },
- "https://jumpupent.com/product/detail.html?product_no=11181&cate_no=48&display_group=1": {
-  "_t": 1796017257.1536195,
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11180&cate_no=48&display_group=1": {
-  "_t": 1796017257.1556396,
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://dearmymuse.com/product/1210-대면-팬사인회-jung-dae-hyun정대현-미니-2집-puzzlove-squishy-badge-ver/6738/category/65/display/1/": {
   "_t": 1796754091.5254834,
   "_v": "2026-12-09e",
@@ -3378,6 +3362,72 @@
   "apply_end": "2026-12-20T23:59+09:00",
   "winner": "2026-12-21T12:00+09:00",
   "event_date": "2027-02-20",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1800&mari_mode=view@view": {
+  "_t": 1797226867.924921,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1801&mari_mode=view@view": {
+  "_t": 1797226867.926317,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1804&mari_mode=view@view": {
+  "_t": 1797226867.9269872,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1803&mari_mode=view@view": {
+  "_t": 1797226867.9269872,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/444f21ad-e0ae-451a-b853-786b0f755a54": {
+  "_t": 1797226867.9386635,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2026-12-14T14:00+09:00",
+  "apply_end": "2026-12-16T23:59+09:00",
+  "winner": "2026-12-17T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=263475&board_no=1": {
+  "_t": 1797226867.9485695,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "apply_start": "2026-12-14T14:00+09:00",
+  "apply_end": "2026-12-17T23:59+09:00",
+  "winner": "2026-12-18T11:00+09:00",
   "formats": [
    "대면",
    "영상통화"
