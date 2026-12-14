@@ -561,22 +561,6 @@
   "public": false,
   "venue": null
  },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1736&mari_mode=view@view": {
-  "_t": 1796006534.4208367,
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1735&mari_mode=view@view": {
-  "_t": 1796006534.4208367,
-  "images": 1,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://dearmymuse.com/product/1203-11-영상통화-팬사인회-allhours올아워즈-미니-6집-unbound-버전-랜덤-출고/6631/category/65/display/1/": {
   "_t": 1796204312.8843784,
   "images": 3,
@@ -3353,6 +3337,51 @@
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://withmuu.com/goods/event_sale.php?sno=1729&type=ing": {
+  "_t": 1797219721.7203624,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-14T11:00+09:00",
+  "apply_end": "2026-12-16T23:59+09:00",
+  "winner": "2026-12-17T15:00+09:00",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996418&num2=00000": {
+  "_t": 1797219721.7275302,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-14T12:00+09:00",
+  "apply_end": "2026-12-16T23:59+09:00",
+  "winner": "2026-12-18T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://kr.ktown4u.com/eventinfo?eve_no=44703670&biz_no=967": {
+  "_t": 1797219721.7375941,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "apply_start": "2026-12-14T12:00+09:00",
+  "apply_end": "2026-12-20T23:59+09:00",
+  "winner": "2026-12-21T12:00+09:00",
+  "event_date": "2027-02-20",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
   "last": false,
   "public": false,
   "venue": null
