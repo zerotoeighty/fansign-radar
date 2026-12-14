@@ -1082,80 +1082,6 @@
   "public": false,
   "venue": null
  },
- "https://everlineshop.com/events/603a5030-45d3-4ac9-b560-cc4f0f7e1ceb": {
-  "_t": 1796020236.6459,
-  "images": 2,
-  "apply_start": "2026-11-30T15:00+09:00",
-  "apply_end": "2026-12-02T23:59+09:00",
-  "winner": "2026-12-03T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11194&cate_no=48&display_group=1": {
-  "_t": 1796020236.6474109,
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://everlineshop.com/events/8dacab4d-295d-4245-8200-2677714f6cfb": {
-  "_t": 1796020236.6560104,
-  "images": 2,
-  "apply_start": "2026-11-30T15:00+09:00",
-  "apply_end": "2026-12-02T23:59+09:00",
-  "winner": "2026-12-03T16:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": true,
-  "public": false,
-  "venue": null
- },
- "https://withmuu.com/goods/event_sale.php?sno=1702&type=ing": {
-  "_t": 1796020236.6656663,
-  "images": 4,
-  "apply_start": "2026-11-30T15:00+09:00",
-  "apply_end": "2026-12-02T23:59+09:00",
-  "winner": "2026-12-03T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11191&cate_no=48&display_group=1": {
-  "_t": 1796020236.6656663,
-  "images": 3,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11190&cate_no=48&display_group=1": {
-  "_t": 1796020236.6676993,
-  "images": 3,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11189&cate_no=48&display_group=1": {
-  "_t": 1796020236.6697335,
-  "images": 3,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996438&num2=00000": {
   "_t": 1796754091.6437669,
   "_v": "2026-12-09e",
@@ -1218,22 +1144,6 @@
    "대면",
    "영상통화"
   ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11185&cate_no=48&display_group=1": {
-  "_t": 1796020236.7072003,
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11183&cate_no=48&display_group=1": {
-  "_t": 1796020236.7089787,
-  "images": 2,
-  "formats": [],
   "last": false,
   "public": false,
   "venue": null
@@ -3135,7 +3045,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1797&mari_mode=view@view": {
-  "_t": 1797141653.512216,
+  "_t": 1797234176.9167192,
   "_v": "2026-12-09e",
   "images": 0,
   "formats": [],
@@ -3446,6 +3356,136 @@
   "formats": [
    "대면",
    "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://store.frommyarti.com/goods/73494": {
+  "_t": 1797234176.920748,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "event_date": "2026-12-14",
+  "formats": [
+   "대면"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998922&num2=00000&number=693&lock=N": {
+  "_t": 1797234176.9272318,
+  "_v": "2026-12-09e",
+  "images": 4,
+  "apply_start": "2026-12-14T15:00+09:00",
+  "apply_end": "2026-12-16T23:59+09:00",
+  "winner": "2026-12-17T16:00+09:00",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/fan-sign-event-1223-xikers싸이커스-8th-mini-album-route-zero-the-calling-r/1309/category/69/display/1/": {
+  "_t": 1797234176.9434066,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-14T15:00+09:00",
+  "apply_end": "2026-12-16T11:59+09:00",
+  "winner": "2026-12-17T16:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/11-video-call-event-1223-xikers싸이커스-8th-mini-album-route-zero-the-call/1308/category/69/display/1/": {
+  "_t": 1797234176.9584823,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-14T15:00+09:00",
+  "apply_end": "2026-12-16T11:59+09:00",
+  "winner": "2026-12-17T16:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998921&num2=00000&number=694&lock=N": {
+  "_t": 1797234176.96854,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-14T15:00+09:00",
+  "apply_end": "2026-12-17T23:59+09:00",
+  "winner": "2026-12-18T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/11-video-call-event-1227-artms아르테미스-hyper-ego/1307/category/69/display/1/": {
+  "_t": 1797234176.9808552,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-14T15:00+09:00",
+  "apply_end": "2026-12-16T23:59+09:00",
+  "winner": "2026-12-17T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/relay-video-call-event-1227-artms아르테미스-hyper-ego/1306/category/69/display/1/": {
+  "_t": 1797234176.9941983,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-14T15:00+09:00",
+  "apply_end": "2026-12-16T23:59+09:00",
+  "winner": "2026-12-17T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/fan-sign-event-1227-artms아르테미스-hyper-ego/1305/category/69/display/1/": {
+  "_t": 1797234177.0060642,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-14T15:00+09:00",
+  "apply_end": "2026-12-16T23:59+09:00",
+  "winner": "2026-12-17T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=263476&board_no=1": {
+  "_t": 1797234177.0161245,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "apply_start": "2026-12-14T16:00+09:00",
+  "apply_end": "2026-12-20T23:59+09:00",
+  "winner": "2026-12-21T18:00+09:00",
+  "formats": [
+   "대면"
   ],
   "last": false,
   "public": false,
