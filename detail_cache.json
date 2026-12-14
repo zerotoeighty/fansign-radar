@@ -275,17 +275,6 @@
   "venue": null,
   "last": false
  },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996433&num2=00000": {
-  "_t": 1796981220.5201845,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://sound-wave.co.kr/board/free/read.html?no=262981&board_no=1": {
   "_t": 1797206307.5809221,
   "_v": "2026-12-09e",
@@ -321,17 +310,6 @@
  },
  "https://dearmymuse.com/product/1213-영상통화-팬사인회-윤서빈-yoon-seobin-special-event/6750/category/65/display/1/": {
   "_t": 1797160702.7072773,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996431&num2=00000": {
-  "_t": 1796981220.378068,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -465,21 +443,6 @@
    "대면",
    "영상통화"
   ]
- },
- "https://hellolive.tv/ko/detail/1640": {
-  "_t": 1796981209.9670992,
-  "_v": "2026-12-09e",
-  "event_date": "2026-12-23",
-  "seg_formats": [
-   "영상통화"
-  ],
-  "gone": false,
-  "start": "2026-12-06T15:00+09:00",
-  "end": "2026-12-08T23:59+09:00",
-  "winner": "2026-12-09T15:00+09:00",
-  "public": false,
-  "venue": null,
-  "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996429&num2=00000": {
   "_t": 1797160700.4888978,
@@ -826,83 +789,6 @@
   "venue": null,
   "last": false
  },
- "https://jumpupent.com/product/detail.html?product_no=11233&cate_no=48&display_group=1": {
-  "_t": 1796981215.5572526,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://jumpupent.com/product/detail.html?product_no=11234&cate_no=48&display_group=1": {
-  "_t": 1796981215.0856426,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://jumpupent.com/product/detail.html?product_no=11232&cate_no=48&display_group=1": {
-  "_t": 1796981215.8206613,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://starlikemusic.com/product/11-video-call-event-1218-whib-휘브-the-2nd-mini-album-cherry-pie-random-/1301/category/69/display/1/": {
-  "_t": 1796981223.2951229,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://starlikemusic.com/product/fan-sign-event-1218-whib-휘브-the-2nd-mini-album-cherry-pie-random-ver/1298/category/69/display/1/": {
-  "_t": 1796981223.3241253,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://starlikemusic.com/product/11-video-call-event-1220-dailydirection-데일리디렉션-the-1st-mini-album-whic/1296/category/69/display/1/": {
-  "_t": 1796981223.9141953,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://starlikemusic.com/product/fan-sign-event-1220-dailydirection-데일리디렉션-the-1st-mini-album-which-way/1294/category/69/display/1/": {
-  "_t": 1796981224.5097692,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://dearmymuse.com/product/1213-네컷-포토-이벤트-윤서빈-yoon-seobin-special-event/6749/category/65/display/1/": {
   "_t": 1797153990.0652294,
   "_v": "2026-12-09e",
@@ -915,7 +801,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996422&num2=00000": {
-  "_t": 1797199272.1845112,
+  "_t": 1797244000.6105425,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -926,7 +812,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996423&num2=00000": {
-  "_t": 1797199272.1937075,
+  "_t": 1797244000.6105425,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1094,11 +980,11 @@
   "last": false
  },
  "https://everlineshop.com/events/e6b3cb7e-2e46-49fa-af02-7dc91bba0ef7": {
-  "_t": 1797199271.360508,
+  "_t": 1797244000.604728,
   "_v": "2026-12-09e",
   "gone": false,
-  "start": "2026-12-11T14:00+09:00",
-  "end": "2026-12-14T12:00+09:00",
+  "start": null,
+  "end": null,
   "winner": null,
   "public": false,
   "venue": null,
@@ -1131,7 +1017,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996420&num2=00000": {
-  "_t": 1797199271.3652031,
+  "_t": 1797244000.6105425,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1164,7 +1050,7 @@
   "last": false
  },
  "https://everlineshop.com/events/e415eede-9f9a-4b48-87d6-72ca13444067": {
-  "_t": 1797199271.360508,
+  "_t": 1797244000.604728,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1179,7 +1065,7 @@
   ]
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12004/": {
-  "_t": 1797199272.2683067,
+  "_t": 1797244001.839759,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1190,7 +1076,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11951/": {
-  "_t": 1797199272.485741,
+  "_t": 1797244001.8629935,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1201,7 +1087,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11950/": {
-  "_t": 1797199272.9248536,
+  "_t": 1797244001.8784115,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1368,7 +1254,7 @@
   "last": false
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999757&num2=00000&number=238&lock=N": {
-  "_t": 1797199271.364527,
+  "_t": 1797244000.6087744,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
