@@ -472,7 +472,7 @@
   ]
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999758&num2=00000&number=237&lock=N": {
-  "_t": 1797265587.3024466,
+  "_t": 1797312406.8341706,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -591,7 +591,7 @@
   ]
  },
  "https://everlineshop.com/events/875e3875-66ee-4626-b099-6a278038aca0": {
-  "_t": 1797265587.3004346,
+  "_t": 1797312406.8296058,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1296,7 +1296,7 @@
   "last": false
  },
  "https://kr.ktown4u.com/eventinfo?eve_no=44703670&biz_no=967": {
-  "_t": 1797265587.3024466,
+  "_t": 1797312406.8359325,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1307,7 +1307,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996418&num2=00000": {
-  "_t": 1797265587.3024466,
+  "_t": 1797312406.8359325,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1532,6 +1532,62 @@
   "seg_formats": [
    "대면"
   ],
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998920&num2=00000&number=695&lock=N": {
+  "_t": 1797312406.8324094,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1790&mari_mode=view@view": {
+  "_t": 1797312406.833639,
+  "_v": "2026-12-09e",
+  "event_date": "2026-12-27",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/fan-sign-event-1225-yuhz유어즈-1st-ep-b-b-ver/1313/category/69/display/1/": {
+  "_t": 1797312407.6172383,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/11-video-call-event-1225-yuhz유어즈-1st-ep-b-b-ver/1311/category/69/display/1/": {
+  "_t": 1797312407.7940118,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/relay-video-call-event-1225-yuhz유어즈-1st-ep-b-b-ver/1310/category/69/display/1/": {
+  "_t": 1797312407.8220153,
+  "_v": "2026-12-09e",
   "gone": false,
   "start": null,
   "end": null,

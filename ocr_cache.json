@@ -3528,5 +3528,73 @@
   "last": false,
   "public": false,
   "venue": null
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998920&num2=00000&number=695&lock=N": {
+  "_t": 1797313399.9987688,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2026-12-15T14:00+09:00",
+  "apply_end": "2026-12-17T14:00+09:00",
+  "winner": "2026-12-17T20:00+09:00",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/fan-sign-event-1225-yuhz유어즈-1st-ep-b-b-ver/1313/category/69/display/1/": {
+  "_t": 1797313400.012486,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-15T14:00+09:00",
+  "apply_end": "2026-12-17T23:59+09:00",
+  "winner": "2026-12-18T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/11-video-call-event-1225-yuhz유어즈-1st-ep-b-b-ver/1311/category/69/display/1/": {
+  "_t": 1797313400.026297,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-15T14:00+09:00",
+  "apply_end": "2026-12-17T23:59+09:00",
+  "winner": "2026-12-18T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/relay-video-call-event-1225-yuhz유어즈-1st-ep-b-b-ver/1310/category/69/display/1/": {
+  "_t": 1797313400.038101,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-15T14:00+09:00",
+  "apply_end": "2026-12-17T23:59+09:00",
+  "winner": "2026-12-18T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1790&mari_mode=view@view": {
+  "_t": 1797313400.0401113,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
  }
 }
