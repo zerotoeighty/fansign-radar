@@ -3475,5 +3475,58 @@
   "last": false,
   "public": false,
   "venue": null
+ },
+ "https://withmuu.com/goods/event_sale.php?sno=1736&type=ing": {
+  "_t": 1797306019.176915,
+  "_v": "2026-12-09e",
+  "images": 4,
+  "apply_start": "2026-12-15T11:00+09:00",
+  "apply_end": "2026-12-17T23:59+09:00",
+  "winner": "2026-12-18T15:00+09:00",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://withmuu.com/goods/event_sale.php?sno=1735&type=ing": {
+  "_t": 1797306019.186995,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-15T12:00+09:00",
+  "apply_end": "2026-12-18T23:59+09:00",
+  "winner": "2026-12-19T12:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://withmuu.com/goods/event_sale.php?sno=1734&type=ing": {
+  "_t": 1797306019.1979988,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-15T11:00+09:00",
+  "apply_end": "2026-12-17T23:59+09:00",
+  "winner": "2026-12-18T14:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1791&mari_mode=view@view": {
+  "_t": 1797306019.1979988,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
  }
 }

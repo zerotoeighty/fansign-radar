@@ -209,7 +209,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1644": {
-  "_t": 1797258402.0155654,
+  "_t": 1797305180.23171,
   "_v": "2026-12-09e",
   "event_date": "2026-12-27",
   "gone": false,
@@ -1062,7 +1062,7 @@
   ]
  },
  "https://hellolive.tv/ko/detail/1665": {
-  "_t": 1797258402.0155654,
+  "_t": 1797305180.23171,
   "_v": "2026-12-09e",
   "event_date": "2026-12-20",
   "seg_formats": [
@@ -1077,7 +1077,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1664": {
-  "_t": 1797258402.0155654,
+  "_t": 1797305180.23171,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1088,7 +1088,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1663": {
-  "_t": 1797258402.0155654,
+  "_t": 1797305180.23171,
   "_v": "2026-12-09e",
   "event_date": "2026-12-20",
   "seg_formats": [
@@ -1517,6 +1517,21 @@
  "https://sound-wave.co.kr/board/free/read.html?no=263389&board_no=1": {
   "_t": 1797298067.538392,
   "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1791&mari_mode=view@view": {
+  "_t": 1797305180.23171,
+  "_v": "2026-12-09e",
+  "event_date": "2026-12-27",
+  "seg_formats": [
+   "대면"
+  ],
   "gone": false,
   "start": null,
   "end": null,
