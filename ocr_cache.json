@@ -1110,28 +1110,6 @@
   "public": false,
   "venue": null
  },
- "https://starlikemusic.com/product/11-video-call-event-1212-whib-휘브-the-2nd-mini-album-cherry-pie-random-/1273/category/69/display/1/": {
-  "_t": 1796110605.783372,
-  "images": 3,
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://starlikemusic.com/product/fan-sign-event-1212-whib-휘브-the-2nd-mini-album-cherry-pie-random-ver/1271/category/69/display/1/": {
-  "_t": 1796110605.7890825,
-  "images": 3,
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1753&mari_mode=view@view": {
   "_t": 1796558505.4924731,
   "images": 1,
@@ -1152,61 +1130,6 @@
   "_t": 1796558505.4924731,
   "images": 1,
   "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11187&cate_no=48&display_group=1": {
-  "_t": 1796106420.4769,
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11186&cate_no=48&display_group=1": {
-  "_t": 1796106420.478911,
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11759/": {
-  "_t": 1796106420.4844813,
-  "images": 2,
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://starlikemusic.com/product/11-video-call-event-1210-flare-u-플레어-유-2nd-mini-album-lovehood-photobo/1275/category/69/display/1/": {
-  "_t": 1796106420.4945405,
-  "images": 3,
-  "apply_start": "2026-12-01T15:00+09:00",
-  "apply_end": "2026-12-03T23:59+09:00",
-  "winner": "2026-12-04T17:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://starlikemusic.com/product/fan-sign-event-1210-flare-u-플레어-유-2nd-mini-album-lovehood-photobook-ve/1274/category/69/display/1/": {
-  "_t": 1796106420.5043445,
-  "images": 3,
-  "apply_start": "2026-12-01T15:00+09:00",
-  "apply_end": "2026-12-03T23:59+09:00",
-  "winner": "2026-12-04T17:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
   "last": false,
   "public": false,
   "venue": null
@@ -3593,6 +3516,252 @@
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1807&mari_mode=view@view": {
+  "_t": 1797320419.9193187,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1806&mari_mode=view@view": {
+  "_t": 1797320419.9193187,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://withmuu.com/goods/event_sale.php?sno=1737&type=ing": {
+  "_t": 1797320419.9291246,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-15T15:00+09:00",
+  "apply_end": "2026-12-17T23:59+09:00",
+  "winner": "2026-12-18T13:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11261&cate_no=48&display_group=1": {
+  "_t": 1797320419.9291246,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11259&cate_no=48&display_group=1": {
+  "_t": 1797320419.9311366,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11258&cate_no=48&display_group=1": {
+  "_t": 1797320419.9311366,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11266&cate_no=48&display_group=1": {
+  "_t": 1797320419.933146,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11265&cate_no=48&display_group=1": {
+  "_t": 1797320419.9351554,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11264&cate_no=48&display_group=1": {
+  "_t": 1797320419.9371653,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://whosfanstore.com/products/1220-1-1-%EC%98%81%EC%83%81%ED%86%B5%ED%99%94-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-close-your-eyes-the-4th-mini-album-256th-note-digging-ver": {
+  "_t": 1797320419.9449492,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-15T15:00+09:00",
+  "apply_end": "2026-12-17T23:59+09:00",
+  "winner": "2026-12-18T12:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://whosfanstore.com/products/1220-%EC%9C%A0%EB%8B%9B-%EC%98%81%EC%83%81%ED%86%B5%ED%99%94-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-close-your-eyes-the-4th-mini-album-256th-note-digging-ver": {
+  "_t": 1797320419.9529877,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-15T15:00+09:00",
+  "apply_end": "2026-12-17T23:59+09:00",
+  "winner": "2026-12-18T12:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://whosfanstore.com/products/1220-%EB%8C%80%EB%A9%B4-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-close-your-eyes-the-4th-mini-album-256th-note-digging-ver": {
+  "_t": 1797320419.960769,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-15T15:00+09:00",
+  "apply_end": "2026-12-17T23:59+09:00",
+  "winner": "2026-12-18T12:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=264999&board_no=1": {
+  "_t": 1797320419.9705582,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "apply_start": "2026-12-15T15:00+09:00",
+  "apply_end": "2026-12-18T23:59+09:00",
+  "winner": "2026-12-20T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": true,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/1ff16cee-a18a-4806-877e-040234ccad4f": {
+  "_t": 1797320419.9785943,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2026-12-14T00:00+09:00",
+  "apply_end": "2026-12-17T23:59+09:00",
+  "winner": "2026-12-18T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/42350d1d-4e2e-4a1a-b08f-58efb5103026": {
+  "_t": 1797320419.9846258,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2026-12-15T00:00+09:00",
+  "apply_end": "2026-12-17T23:59+09:00",
+  "winner": "2026-12-18T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/12014/": {
+  "_t": 1797320419.9924054,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2026-12-15T15:00+09:00",
+  "apply_end": "2026-12-17T23:59+09:00",
+  "winner": "2026-12-18T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=264353&board_no=1": {
+  "_t": 1797320420.0021973,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2026-12-15T15:00+09:00",
+  "apply_end": "2026-12-17T23:59+09:00",
+  "winner": "2026-12-18T13:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11269&cate_no=48&display_group=1": {
+  "_t": 1797320420.0042076,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/11-video-call-event-0107-nouera누에라-mini-album-toast-pocaalbum-toast-ve/1316/category/69/display/1/": {
+  "_t": 1797320420.0142543,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-15T15:00+09:00",
+  "apply_end": "2026-12-17T23:59+09:00",
+  "winner": "2026-12-18T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/fan-sign-event-0107-nouera누에라-mini-album-toast-pocaalbum-toast-ver/1314/category/69/display/1/": {
+  "_t": 1797320420.0240436,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-15T15:00+09:00",
+  "apply_end": "2026-12-17T23:59+09:00",
+  "winner": "2026-12-18T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
   "last": false,
   "public": false,
   "venue": null
