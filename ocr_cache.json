@@ -420,20 +420,6 @@
   "public": false,
   "venue": null
  },
- "https://withmuu.com/goods/event_sale.php?sno=1694&type=ing": {
-  "_t": 1796192464.322727,
-  "images": 4,
-  "apply_start": "2026-11-25T15:00+09:00",
-  "apply_end": "2026-11-27T23:59+09:00",
-  "winner": "2026-11-28T17:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://withmuu.com/goods/event_sale.php?sno=1695&type=ing": {
   "_t": 1796754091.5721698,
   "_v": "2026-12-09e",
@@ -1010,34 +996,6 @@
   "apply_start": "2026-12-02T11:00+09:00",
   "apply_end": "2026-12-04T23:59+09:00",
   "winner": "2026-12-05T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://starlikemusic.com/product/fan-sign-event-1209-앰퍼샌드원-ampersone-1st-album-pathfinder-episode-ver-r/1281/category/69/display/1/": {
-  "_t": 1796192464.3365383,
-  "images": 3,
-  "apply_start": "2026-12-02T15:00+09:00",
-  "apply_end": "2026-12-04T23:59+09:00",
-  "winner": "2026-12-05T17:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://starlikemusic.com/product/11-video-call-event-1209-앰퍼샌드원-ampersone-1st-album-pathfinder-episode-/1279/category/69/display/1/": {
-  "_t": 1796192464.3503537,
-  "images": 3,
-  "apply_start": "2026-12-02T15:00+09:00",
-  "apply_end": "2026-12-04T23:59+09:00",
-  "winner": "2026-12-05T17:00+09:00",
   "formats": [
    "대면",
    "영상통화"
@@ -2190,9 +2148,9 @@
   "venue": null
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998923&num2=00000&number=692&lock=N": {
-  "_t": 1796795641.135045,
+  "_t": 1797405012.4360838,
   "_v": "2026-12-09e",
-  "images": 2,
+  "images": 1,
   "apply_start": "2026-12-09T14:00+09:00",
   "apply_end": "2026-12-13T23:59+09:00",
   "winner": "2026-12-14T18:00+09:00",
@@ -2957,7 +2915,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1800&mari_mode=view@view": {
-  "_t": 1797314088.5117385,
+  "_t": 1797405012.4585414,
   "_v": "2026-12-09e",
   "images": 6,
   "formats": [],
@@ -2966,7 +2924,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1801&mari_mode=view@view": {
-  "_t": 1797314088.5138676,
+  "_t": 1797405012.4605558,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
@@ -2975,7 +2933,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1804&mari_mode=view@view": {
-  "_t": 1797314088.5138676,
+  "_t": 1797405012.4684758,
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
@@ -2984,7 +2942,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1803&mari_mode=view@view": {
-  "_t": 1797314088.5138676,
+  "_t": 1797405012.4699845,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
@@ -3309,7 +3267,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1790&mari_mode=view@view": {
-  "_t": 1797313400.0401113,
+  "_t": 1797405012.4605558,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
@@ -3606,6 +3564,105 @@
    "대면",
    "영상통화"
   ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://store.frommyarti.com/bundle/31420": {
+  "_t": 1797405012.4401267,
+  "_v": "2026-12-09e",
+  "images": 4,
+  "apply_start": "2026-12-16T15:00+09:00",
+  "apply_end": "2026-12-19T23:59+09:00",
+  "winner": "2026-12-21T00:00+09:00",
+  "event_date": "2026-12-25",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=265620&board_no=1": {
+  "_t": 1797405012.4481966,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "apply_start": "2026-12-16T15:00+09:00",
+  "apply_end": "2026-12-18T23:59+09:00",
+  "winner": "2026-12-19T12:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/a532e2f4-f2ee-42b0-806e-65a72413f5ce": {
+  "_t": 1797405012.4565265,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2026-12-16T15:00+09:00",
+  "apply_end": "2026-12-18T11:59+09:00",
+  "winner": "2026-12-19T16:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11272&cate_no=48&display_group=1": {
+  "_t": 1797405012.462146,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11271&cate_no=48&display_group=1": {
+  "_t": 1797405012.462569,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11270&cate_no=48&display_group=1": {
+  "_t": 1797405012.4641724,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11276&cate_no=48&display_group=1": {
+  "_t": 1797405012.4645836,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11274&cate_no=48&display_group=1": {
+  "_t": 1797405012.4665978,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11273&cate_no=48&display_group=1": {
+  "_t": 1797405012.4684758,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
   "last": false,
   "public": false,
   "venue": null
