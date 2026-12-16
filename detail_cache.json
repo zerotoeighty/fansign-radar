@@ -154,7 +154,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1644": {
-  "_t": 1797348399.2959964,
+  "_t": 1797392462.0570564,
   "_v": "2026-12-09e",
   "event_date": "2026-12-27",
   "gone": false,
@@ -740,17 +740,6 @@
   "venue": null,
   "last": false
  },
- "https://jumpupent.com/product/detail.html?product_no=11245&cate_no=48&display_group=1": {
-  "_t": 1797132386.6833723,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://everlineshop.com/events/e6b3cb7e-2e46-49fa-af02-7dc91bba0ef7": {
   "_t": 1797379981.801955,
   "_v": "2026-12-09e",
@@ -884,7 +873,7 @@
   ]
  },
  "https://hellolive.tv/ko/detail/1665": {
-  "_t": 1797348399.2959964,
+  "_t": 1797392462.0550451,
   "_v": "2026-12-09e",
   "event_date": "2026-12-20",
   "seg_formats": [
@@ -899,7 +888,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1664": {
-  "_t": 1797348399.2959964,
+  "_t": 1797392462.0570564,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -910,7 +899,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1663": {
-  "_t": 1797348399.2959964,
+  "_t": 1797392462.0570564,
   "_v": "2026-12-09e",
   "event_date": "2026-12-20",
   "seg_formats": [
@@ -1271,7 +1260,7 @@
   "last": false
  },
  "https://starlikemusic.com/product/11-video-call-event-1227-artms아르테미스-hyper-ego/1307/category/69/display/1/": {
-  "_t": 1797276393.3304663,
+  "_t": 1797392463.141369,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1348,7 +1337,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1791&mari_mode=view@view": {
-  "_t": 1797348399.2959964,
+  "_t": 1797392462.0570564,
   "_v": "2026-12-09e",
   "event_date": "2026-12-27",
   "seg_formats": [
@@ -1654,6 +1643,18 @@
  "https://store.frommyarti.com/bundle/31419": {
   "_t": 1797388938.6072965,
   "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1793&mari_mode=view@view": {
+  "_t": 1797392462.0570564,
+  "_v": "2026-12-09e",
+  "event_date": "2026-12-20",
   "gone": false,
   "start": null,
   "end": null,
