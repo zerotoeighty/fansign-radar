@@ -434,20 +434,6 @@
   "public": false,
   "venue": null
  },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996447&num2=00000": {
-  "_t": 1796200853.4822702,
-  "images": 1,
-  "apply_start": "2026-11-25T15:00+09:00",
-  "apply_end": "2026-11-28T23:59+09:00",
-  "winner": "2026-11-30T17:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11560/": {
   "_t": 1796364981.1878145,
   "images": 2,
@@ -2996,7 +2982,7 @@
   "venue": null
  },
  "https://store.frommyarti.com/goods/73494": {
-  "_t": 1797321717.3408074,
+  "_t": 1797412064.8010073,
   "_v": "2026-12-09e",
   "images": 3,
   "event_date": "2026-12-14",
@@ -3663,6 +3649,21 @@
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=265356&board_no=1": {
+  "_t": 1797412064.8090372,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2026-12-16T17:00+09:00",
+  "apply_end": "2026-12-27T23:59+09:00",
+  "winner": "2026-12-28T15:00+09:00",
+  "event_date": "2027-02-12",
+  "formats": [
+   "대면"
+  ],
   "last": false,
   "public": false,
   "venue": null
