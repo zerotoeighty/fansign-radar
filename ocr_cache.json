@@ -1018,34 +1018,6 @@
   "public": false,
   "venue": null
  },
- "https://starlikemusic.com/product/fan-sign-event-1211-정대현jung-dae-hyun-the-2nd-mini-album-puzzlove-photo/1278/category/69/display/1/": {
-  "_t": 1796189963.7623537,
-  "images": 3,
-  "apply_start": "2026-12-02T14:00+09:00",
-  "apply_end": "2026-12-04T11:59+09:00",
-  "winner": "2026-12-04T17:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://starlikemusic.com/product/video-call-event-1211-정대현jung-dae-hyun-the-2nd-mini-album-puzzlove-pho/1276/category/69/display/1/": {
-  "_t": 1796189963.7742739,
-  "images": 3,
-  "apply_start": "2026-12-02T14:00+09:00",
-  "apply_end": "2026-12-04T11:59+09:00",
-  "winner": "2026-12-04T17:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://starlikemusic.com/product/fan-sign-event-1209-앰퍼샌드원-ampersone-1st-album-pathfinder-episode-ver-r/1281/category/69/display/1/": {
   "_t": 1796192464.3365383,
   "images": 3,
@@ -3620,6 +3592,20 @@
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/4cf72954-675f-4c0c-8e40-90103db5b8ae": {
+  "_t": 1797400536.4850712,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2026-12-16T00:00+09:00",
+  "apply_end": "2026-12-18T23:59+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
   "last": false,
   "public": false,
   "venue": null
