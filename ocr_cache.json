@@ -1,153 +1,4 @@
 {
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996491&num2=00000": {
-  "_t": 1796165182.374788,
-  "images": 1,
-  "apply_start": "2026-11-16T17:00+09:00",
-  "apply_end": "2026-11-18T23:59+09:00",
-  "winner": "2026-11-19T15:00+09:00",
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996469&num2=00000": {
-  "_t": 1796165182.3825834,
-  "images": 1,
-  "apply_start": "2026-11-21T14:00+09:00",
-  "apply_end": "2026-11-23T11:59+09:00",
-  "winner": "2026-11-24T19:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996476&num2=00000": {
-  "_t": 1796165182.3886225,
-  "images": 1,
-  "apply_start": "2026-11-19T17:00+09:00",
-  "apply_end": "2026-11-21T23:59+09:00",
-  "winner": "2026-11-22T15:00+09:00",
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998934&num2=00000&number=683&lock=N": {
-  "_t": 1796165182.3964207,
-  "images": 1,
-  "apply_start": "2026-11-24T11:00+09:00",
-  "apply_end": "2026-11-29T21:59+09:00",
-  "winner": "2026-11-30T15:00+09:00",
-  "formats": [
-   "대면"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://withmuu.com/goods/event_sale.php?sno=1689&type=ing": {
-  "_t": 1796165182.408239,
-  "images": 4,
-  "apply_start": "2026-11-24T15:00+09:00",
-  "apply_end": "2026-11-26T23:59+09:00",
-  "winner": "2026-11-27T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996468&num2=00000": {
-  "_t": 1796165182.4142776,
-  "images": 1,
-  "apply_start": "2026-11-22T12:00+09:00",
-  "apply_end": "2026-11-24T23:59+09:00",
-  "winner": "2026-11-25T12:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://dearmymuse.com/product/1205-단체-영상통화-팬사인회-onewe원위-정규-3집-面-unknown-atlas-面-ver/6715/category/65/display/1/": {
-  "_t": 1796165182.4281023,
-  "images": 4,
-  "apply_start": "2026-11-23T15:00+09:00",
-  "apply_end": "2026-11-26T23:59+09:00",
-  "winner": "2026-11-27T18:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://dearmymuse.com/product/1205-대면-팬사인회-onewe원위-정규-3집-面-unknown-atlas-面-ver/6714/category/65/display/1/": {
-  "_t": 1796165182.4405544,
-  "images": 4,
-  "apply_start": "2026-11-23T15:00+09:00",
-  "apply_end": "2026-11-26T23:59+09:00",
-  "winner": "2026-11-27T18:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://withmuu.com/goods/event_sale.php?sno=1675&type=ing": {
-  "_t": 1796165182.4526439,
-  "images": 2,
-  "apply_start": "2026-11-16T18:00+09:00",
-  "apply_end": "2026-11-18T23:59+09:00",
-  "winner": "2026-11-19T00:00+09:00",
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://withmuu.com/goods/event_sale.php?sno=1594&type=ing": {
-  "_t": 1796165182.460809,
-  "images": 4,
-  "apply_start": "2026-09-30T11:00+09:00",
-  "apply_end": "2026-10-02T23:59+09:00",
-  "winner": "2026-10-03T18:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://withmuu.com/goods/event_sale.php?sno=1647&type=ing": {
-  "_t": 1796165182.4680965,
-  "images": 4,
-  "apply_start": "2026-11-04T15:00+09:00",
-  "apply_end": "2026-11-06T23:59+09:00",
-  "winner": "2026-11-09T17:00+09:00",
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://withmuu.com/goods/event_sale.php?sno=1676&type=ing": {
   "_t": 1796754091.513384,
   "_v": "2026-12-09e",
@@ -468,32 +319,6 @@
   "apply_start": "2026-11-04T11:00+09:00",
   "apply_end": "2026-11-06T23:59+09:00",
   "winner": "2026-11-08T16:00+09:00",
-  "formats": [
-   "대면"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996465&num2=00000": {
-  "_t": 1796165182.3675175,
-  "images": 1,
-  "apply_start": "2026-11-23T18:00+09:00",
-  "apply_end": "2026-11-25T17:59+09:00",
-  "winner": "2026-11-25T19:00+09:00",
-  "formats": [
-   "대면"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996511&num2=00000": {
-  "_t": 1796165182.4465969,
-  "images": 1,
-  "apply_start": "2026-11-12T10:30+09:00",
-  "apply_end": "2026-11-15T23:59+09:00",
-  "winner": "2026-11-17T00:00+09:00",
   "formats": [
    "대면"
   ],
@@ -3762,6 +3587,30 @@
    "대면",
    "영상통화"
   ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://store.frommyarti.com/bundle/31419": {
+  "_t": 1797389694.3968046,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-16T11:00+09:00",
+  "apply_end": "2026-12-18T11:59+09:00",
+  "winner": "2026-12-18T18:00+09:00",
+  "event_date": "2026-12-23",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/12064/": {
+  "_t": 1797389694.3968046,
+  "_v": "2026-12-09e",
+  "images": 0,
+  "formats": [],
   "last": false,
   "public": false,
   "venue": null

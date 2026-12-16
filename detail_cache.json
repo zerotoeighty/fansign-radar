@@ -1639,5 +1639,27 @@
   "public": false,
   "venue": null,
   "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/12064/": {
+  "_t": 1797388938.6069207,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://store.frommyarti.com/bundle/31419": {
+  "_t": 1797388938.6072965,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
  }
 }
