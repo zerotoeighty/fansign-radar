@@ -574,7 +574,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1788&mari_mode=view@view": {
-  "_t": 1797411288.8173342,
+  "_t": 1797457060.3252227,
   "_v": "2026-12-09e",
   "event_date": "2026-12-24",
   "gone": false,
@@ -586,7 +586,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1787&mari_mode=view@view": {
-  "_t": 1797411289.1005323,
+  "_t": 1797457060.3450868,
   "_v": "2026-12-09e",
   "event_date": "2026-12-24",
   "gone": false,
@@ -854,7 +854,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996419&num2=00000": {
-  "_t": 1797411289.1437142,
+  "_t": 1797457060.3531318,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -942,7 +942,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1804&mari_mode=view@view": {
-  "_t": 1797411288.7431407,
+  "_t": 1797457060.0883172,
   "_v": "2026-12-09e",
   "event_date": "2027-01-02",
   "seg_formats": [
@@ -957,22 +957,21 @@
   "last": false
  },
  "https://everlineshop.com/events/444f21ad-e0ae-451a-b853-786b0f755a54": {
-  "_t": 1797411285.7225766,
+  "_t": 1797457057.4154081,
   "_v": "2026-12-09e",
   "gone": false,
-  "start": "2026-12-14T14:00+09:00",
-  "end": "2026-12-16T23:59+09:00",
+  "start": null,
+  "end": null,
   "winner": null,
   "public": false,
   "venue": null,
   "last": false,
   "formats": [
-   "대면",
    "영상통화"
   ]
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1800&mari_mode=view@view": {
-  "_t": 1797411288.3457258,
+  "_t": 1797457059.522183,
   "_v": "2026-12-09e",
   "event_date": "2026-12-27",
   "gone": false,
@@ -984,7 +983,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=263475&board_no=1": {
-  "_t": 1797411287.8744547,
+  "_t": 1797457059.3959877,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -995,7 +994,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1801&mari_mode=view@view": {
-  "_t": 1797411288.5308998,
+  "_t": 1797457059.6705904,
   "_v": "2026-12-09e",
   "event_date": "2026-12-27",
   "gone": false,
@@ -1007,7 +1006,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1803&mari_mode=view@view": {
-  "_t": 1797411288.797483,
+  "_t": 1797457060.2742352,
   "_v": "2026-12-09e",
   "event_date": "2027-01-02",
   "gone": false,
@@ -1019,7 +1018,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12011/": {
-  "_t": 1797411289.907995,
+  "_t": 1797457061.1603703,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1030,7 +1029,7 @@
   "last": false
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998921&num2=00000&number=694&lock=N": {
-  "_t": 1797411285.7255871,
+  "_t": 1797457057.449088,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1041,7 +1040,7 @@
   "last": false
  },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998922&num2=00000&number=693&lock=N": {
-  "_t": 1797411285.7255871,
+  "_t": 1797457057.449088,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1052,7 +1051,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=263476&board_no=1": {
-  "_t": 1797411287.8233955,
+  "_t": 1797457059.2469847,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1118,7 +1117,7 @@
   "last": false
  },
  "https://store.frommyarti.com/goods/73494": {
-  "_t": 1797411289.935148,
+  "_t": 1797457061.180009,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1222,7 +1221,7 @@
   "last": false
  },
  "https://everlineshop.com/events/1ff16cee-a18a-4806-877e-040234ccad4f": {
-  "_t": 1797411285.7225766,
+  "_t": 1797457057.4154081,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-15T15:00+09:00",
@@ -1237,7 +1236,7 @@
   ]
  },
  "https://everlineshop.com/events/42350d1d-4e2e-4a1a-b08f-58efb5103026": {
-  "_t": 1797411285.719801,
+  "_t": 1797457057.4154081,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-15T15:00+09:00",
@@ -1263,7 +1262,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11269&cate_no=48&display_group=1": {
-  "_t": 1797411286.5293033,
+  "_t": 1797457058.2277093,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1274,7 +1273,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11266&cate_no=48&display_group=1": {
-  "_t": 1797411285.7255871,
+  "_t": 1797457057.449088,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1296,7 +1295,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11265&cate_no=48&display_group=1": {
-  "_t": 1797411286.613912,
+  "_t": 1797457058.3466163,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1307,7 +1306,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11264&cate_no=48&display_group=1": {
-  "_t": 1797411286.6397924,
+  "_t": 1797457058.3583972,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1329,7 +1328,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=264999&board_no=1": {
-  "_t": 1797411287.3913188,
+  "_t": 1797457058.6098309,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1340,7 +1339,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=264353&board_no=1": {
-  "_t": 1797411287.5755157,
+  "_t": 1797457058.8044388,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1351,7 +1350,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1807&mari_mode=view@view": {
-  "_t": 1797411287.880249,
+  "_t": 1797457059.4174254,
   "_v": "2026-12-09e",
   "event_date": "2026-12-17",
   "seg_formats": [
@@ -1366,7 +1365,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1806&mari_mode=view@view": {
-  "_t": 1797411288.3351986,
+  "_t": 1797457059.5066433,
   "_v": "2026-12-09e",
   "event_date": "2026-12-17",
   "gone": false,
@@ -1378,7 +1377,7 @@
   "last": false
  },
  "https://whosfanstore.com/products/1220-%EC%9C%A0%EB%8B%9B-%EC%98%81%EC%83%81%ED%86%B5%ED%99%94-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-close-your-eyes-the-4th-mini-album-256th-note-digging-ver": {
-  "_t": 1797411289.4915273,
+  "_t": 1797457060.6630657,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1389,7 +1388,7 @@
   "last": false
  },
  "https://whosfanstore.com/products/1220-1-1-%EC%98%81%EC%83%81%ED%86%B5%ED%99%94-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-close-your-eyes-the-4th-mini-album-256th-note-digging-ver": {
-  "_t": 1797411289.4402103,
+  "_t": 1797457060.581141,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1400,7 +1399,7 @@
   "last": false
  },
  "https://whosfanstore.com/products/1220-%EB%8C%80%EB%A9%B4-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-close-your-eyes-the-4th-mini-album-256th-note-digging-ver": {
-  "_t": 1797411289.5788522,
+  "_t": 1797457060.8575158,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1411,7 +1410,7 @@
   "last": false
  },
  "https://starlikemusic.com/product/fan-sign-event-0107-nouera누에라-mini-album-toast-pocaalbum-toast-ver/1314/category/69/display/1/": {
-  "_t": 1797411289.3192005,
+  "_t": 1797457060.5634954,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1422,7 +1421,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12014/": {
-  "_t": 1797411289.853809,
+  "_t": 1797457060.9942927,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1433,7 +1432,7 @@
   "last": false
  },
  "https://starlikemusic.com/product/11-video-call-event-0107-nouera누에라-mini-album-toast-pocaalbum-toast-ve/1316/category/69/display/1/": {
-  "_t": 1797411289.1537633,
+  "_t": 1797457060.5252557,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1596,7 +1595,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=265356&board_no=1": {
-  "_t": 1797411287.3616831,
+  "_t": 1797457058.5463,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
