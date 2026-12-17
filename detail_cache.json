@@ -1359,7 +1359,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12064/": {
-  "_t": 1797432580.9705935,
+  "_t": 1797478765.7600589,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1370,7 +1370,7 @@
   "last": false
  },
  "https://store.frommyarti.com/bundle/31419": {
-  "_t": 1797432580.9705935,
+  "_t": 1797478765.7600589,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1523,6 +1523,17 @@
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999756&num2=00000&number=239&lock=N": {
   "_t": 1797475446.127681,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996411&num2=00000": {
+  "_t": 1797478765.7600589,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,

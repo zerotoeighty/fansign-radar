@@ -1015,16 +1015,6 @@
   "apply_end": "2026-12-05T23:59+09:00",
   "winner": "2026-12-06T15:00+09:00"
  },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996434&num2=00000": {
-  "_t": 1796269076.2544196,
-  "images": 1,
-  "apply_start": "2026-12-04T10:30+09:00",
-  "apply_end": "2026-12-06T22:00+09:00",
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996433&num2=00000": {
   "_t": 1796754091.5959055,
   "_v": "2026-12-09e",
@@ -3455,7 +3445,7 @@
   "venue": null
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12064/": {
-  "_t": 1797389694.3968046,
+  "_t": 1797479775.2809787,
   "_v": "2026-12-09e",
   "images": 0,
   "formats": [],
@@ -3607,6 +3597,21 @@
   "apply_start": "2026-12-17T11:00+09:00",
   "apply_end": "2026-12-19T23:59+09:00",
   "winner": "2026-12-20T00:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996411&num2=00000": {
+  "_t": 1797479775.2870324,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-17T12:00+09:00",
+  "apply_end": "2026-12-19T23:59+09:00",
+  "winner": "2026-12-20T14:00+09:00",
   "formats": [
    "대면",
    "영상통화"
