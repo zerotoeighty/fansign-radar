@@ -1,15 +1,4 @@
 {
- "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998933&num2=00000&number=684&lock=N": {
-  "_t": 1797206307.329401,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996452&num2=00000": {
   "_t": 1797429263.311666,
   "_v": "2026-12-09e",
@@ -176,43 +165,9 @@
   "venue": null,
   "last": false
  },
- "https://sound-wave.co.kr/board/free/read.html?no=262844&board_no=1": {
-  "_t": 1797206307.9905033,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://sound-wave.co.kr/board/free/read.html?no=262981&board_no=1": {
   "_t": 1797294391.907426,
   "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://sound-wave.co.kr/board/free/read.html?no=262980&board_no=1": {
-  "_t": 1797206307.7823322,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1781&mari_mode=view@view": {
-  "_t": 1797206309.0125015,
-  "_v": "2026-12-09e",
-  "event_date": "2026-12-21",
   "gone": false,
   "start": null,
   "end": null,
@@ -235,33 +190,6 @@
    "대면",
    "영상통화"
   ]
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1771&mari_mode=view@view": {
-  "_t": 1797206308.6075456,
-  "_v": "2026-12-09e",
-  "event_date": "2026-12-26",
-  "seg_formats": [
-   "대면"
-  ],
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1770&mari_mode=view@view": {
-  "_t": 1797206308.9231563,
-  "_v": "2026-12-09e",
-  "event_date": "2026-12-26",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11809/": {
   "_t": 1797429263.8601673,
@@ -287,18 +215,6 @@
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1777&mari_mode=view@view": {
   "_t": 1797294392.8892107,
-  "_v": "2026-12-09e",
-  "event_date": "2026-12-22",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1776&mari_mode=view@view": {
-  "_t": 1797206308.4241238,
   "_v": "2026-12-09e",
   "event_date": "2026-12-22",
   "gone": false,
