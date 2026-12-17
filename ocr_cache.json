@@ -1124,34 +1124,6 @@
   "public": false,
   "venue": null
  },
- "https://starlikemusic.com/product/11-video-call-event-1226-keyvitup키빗업-2nd-ep-na-gari-na-gari-ver/1284/category/69/display/1/": {
-  "_t": 1796283498.645994,
-  "images": 3,
-  "apply_start": "2026-12-03T15:00+09:00",
-  "apply_end": "2026-12-05T23:59+09:00",
-  "winner": "2026-12-07T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://starlikemusic.com/product/fan-sign-event-1226-keyvitup키빗업-2nd-ep-na-gari-na-gari-ver/1282/category/69/display/1/": {
-  "_t": 1796283498.6540623,
-  "images": 3,
-  "apply_start": "2026-12-03T15:00+09:00",
-  "apply_end": "2026-12-05T23:59+09:00",
-  "winner": "2026-12-07T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://sound-wave.co.kr/board/free/read.html?no=263017&board_no=1": {
   "_t": 1796754091.6736717,
   "_v": "2026-12-09e",
@@ -2252,7 +2224,7 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1725&type=ing": {
-  "_t": 1796888468.8809004,
+  "_t": 1797494968.3385851,
   "_v": "2026-12-09e",
   "images": 6,
   "apply_start": "2026-12-10T15:00+09:00",
@@ -2755,7 +2727,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1800&mari_mode=view@view": {
-  "_t": 1797405012.4585414,
+  "_t": 1797494968.3405979,
   "_v": "2026-12-09e",
   "images": 6,
   "formats": [],
@@ -2764,7 +2736,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1801&mari_mode=view@view": {
-  "_t": 1797405012.4605558,
+  "_t": 1797494968.3405979,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
@@ -3107,7 +3079,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1790&mari_mode=view@view": {
-  "_t": 1797405012.4605558,
+  "_t": 1797494968.3426075,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
@@ -3655,6 +3627,20 @@
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=265357&board_no=1": {
+  "_t": 1797494968.3466284,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "apply_start": "2026-12-17T16:00+09:00",
+  "apply_end": "2026-12-20T23:59+09:00",
+  "winner": "2026-12-22T18:00+09:00",
+  "formats": [
+   "대면"
+  ],
   "last": false,
   "public": false,
   "venue": null
