@@ -956,7 +956,7 @@
   "venue": null
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11787/": {
-  "_t": 1796754091.8304498,
+  "_t": 1797476333.0682096,
   "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-02T15:00+09:00",
@@ -3595,6 +3595,21 @@
   "event_date": "2027-02-12",
   "formats": [
    "대면"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999756&num2=00000&number=239&lock=N": {
+  "_t": 1797476333.0758018,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "apply_start": "2026-12-17T11:00+09:00",
+  "apply_end": "2026-12-19T23:59+09:00",
+  "winner": "2026-12-20T00:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
   ],
   "last": false,
   "public": false,
