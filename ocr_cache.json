@@ -1062,20 +1062,6 @@
   "public": false,
   "venue": null
  },
- "https://store.frommyarti.com/bundle/31286": {
-  "_t": 1796276492.9917328,
-  "images": 4,
-  "apply_start": "2026-12-03T14:00+09:00",
-  "apply_end": "2026-12-05T23:59+09:00",
-  "winner": "2026-12-07T00:00+09:00",
-  "event_date": "2026-12-19",
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://jumpupent.com/product/detail.html?product_no=11202&cate_no=48&display_group=1": {
   "_t": 1796279709.328488,
   "images": 2,
@@ -2236,9 +2222,9 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996423&num2=00000": {
-  "_t": 1796880962.083571,
+  "_t": 1797487074.2355258,
   "_v": "2026-12-09e",
-  "images": 6,
+  "images": 1,
   "apply_start": "2026-12-10T14:00+09:00",
   "apply_end": "2026-12-12T11:59+09:00",
   "winner": "2026-12-14T19:00+09:00",
@@ -2251,9 +2237,9 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996422&num2=00000": {
-  "_t": 1796880962.089598,
+  "_t": 1797487074.2549636,
   "_v": "2026-12-09e",
-  "images": 6,
+  "images": 1,
   "apply_start": "2026-12-10T14:00+09:00",
   "apply_end": "2026-12-12T23:59+09:00",
   "winner": "2026-12-14T17:00+09:00",
@@ -3616,6 +3602,53 @@
    "대면",
    "영상통화"
   ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998919&num2=00000&number=696&lock=N": {
+  "_t": 1797487074.2436059,
+  "_v": "2026-12-09e",
+  "images": 5,
+  "apply_start": "2026-12-17T14:00+09:00",
+  "apply_end": "2026-12-19T23:59+09:00",
+  "winner": "2026-12-21T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996410&num2=00000": {
+  "_t": 1797487074.259989,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-17T14:00+09:00",
+  "apply_end": "2026-12-19T23:59+09:00",
+  "winner": "2026-12-21T14:00+09:00",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1816&mari_mode=view@view": {
+  "_t": 1797487074.259989,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1815&mari_mode=view@view": {
+  "_t": 1797487074.261021,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
   "last": false,
   "public": false,
   "venue": null
