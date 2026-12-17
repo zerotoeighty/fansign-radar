@@ -899,39 +899,6 @@
   "venue": null,
   "last": false
  },
- "https://starlikemusic.com/product/relay-video-call-event-1227-artms아르테미스-hyper-ego/1306/category/69/display/1/": {
-  "_t": 1797276393.4071655,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://starlikemusic.com/product/fan-sign-event-1227-artms아르테미스-hyper-ego/1305/category/69/display/1/": {
-  "_t": 1797276393.5058637,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://starlikemusic.com/product/11-video-call-event-1223-xikers싸이커스-8th-mini-album-route-zero-the-call/1308/category/69/display/1/": {
-  "_t": 1797276393.3284593,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://store.frommyarti.com/goods/73494": {
   "_t": 1797500789.7847867,
   "_v": "2026-12-09e",
@@ -1293,7 +1260,7 @@
   "last": false
  },
  "https://everlineshop.com/events/4cf72954-675f-4c0c-8e40-90103db5b8ae": {
-  "_t": 1797490413.699036,
+  "_t": 1797536387.237729,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-16T14:00+09:00",
@@ -1493,7 +1460,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1813&mari_mode=view@view": {
-  "_t": 1797490413.7472267,
+  "_t": 1797536387.2426805,
   "_v": "2026-12-09e",
   "event_date": "2026-12-19",
   "gone": false,
@@ -1505,7 +1472,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1812&mari_mode=view@view": {
-  "_t": 1797490413.7492383,
+  "_t": 1797536387.2437935,
   "_v": "2026-12-09e",
   "event_date": "2026-12-19",
   "gone": false,
@@ -1517,7 +1484,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11289&cate_no=48&display_group=1": {
-  "_t": 1797490413.7452073,
+  "_t": 1797536387.2417705,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1528,7 +1495,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11288&cate_no=48&display_group=1": {
-  "_t": 1797490413.7467036,
+  "_t": 1797536387.2417705,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1539,7 +1506,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12057/": {
-  "_t": 1797490413.7510045,
+  "_t": 1797536387.244702,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1550,7 +1517,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12054/": {
-  "_t": 1797490414.72591,
+  "_t": 1797536388.3873394,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
