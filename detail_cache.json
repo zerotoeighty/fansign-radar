@@ -1393,7 +1393,7 @@
   "last": false
  },
  "https://everlineshop.com/events/4cf72954-675f-4c0c-8e40-90103db5b8ae": {
-  "_t": 1797446491.4765801,
+  "_t": 1797490413.699036,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-16T14:00+09:00",
@@ -1584,6 +1584,74 @@
   "_t": 1797486109.1024554,
   "_v": "2026-12-09e",
   "event_date": "2027-01-02",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1813&mari_mode=view@view": {
+  "_t": 1797490413.7472267,
+  "_v": "2026-12-09e",
+  "event_date": "2026-12-19",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1812&mari_mode=view@view": {
+  "_t": 1797490413.7492383,
+  "_v": "2026-12-09e",
+  "event_date": "2026-12-19",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11289&cate_no=48&display_group=1": {
+  "_t": 1797490413.7452073,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11288&cate_no=48&display_group=1": {
+  "_t": 1797490413.7467036,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/12057/": {
+  "_t": 1797490413.7510045,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/12054/": {
+  "_t": 1797490414.72591,
+  "_v": "2026-12-09e",
   "gone": false,
   "start": null,
   "end": null,
