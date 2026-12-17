@@ -527,19 +527,6 @@
   "public": false,
   "venue": null
  },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996448&num2=00000": {
-  "_t": 1796290901.2752013,
-  "images": 1,
-  "apply_start": "2026-11-26T18:00+09:00",
-  "apply_end": "2026-11-28T23:59+09:00",
-  "winner": "2026-11-29T11:00+09:00",
-  "formats": [
-   "대면"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://sound-wave.co.kr/board/free/read.html?no=262182&board_no=1": {
   "_t": 1796355670.480662,
   "images": 3,
@@ -2808,7 +2795,7 @@
   "venue": null
  },
  "https://store.frommyarti.com/goods/73494": {
-  "_t": 1797412064.8010073,
+  "_t": 1797501659.7866433,
   "_v": "2026-12-09e",
   "images": 3,
   "event_date": "2026-12-14",
@@ -3652,6 +3639,78 @@
   "apply_start": "2026-03-11T15:00+09:00",
   "apply_end": "2026-03-13T23:59+09:00",
   "winner": "2026-03-16T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998920&num2=00000&number=685&lock=N": {
+  "_t": 1797501659.7763255,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "apply_start": "2026-12-15T14:00+09:00",
+  "apply_end": "2026-12-17T14:00+09:00",
+  "winner": "2026-12-17T20:00+09:00",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998923&num2=00000&number=682&lock=N": {
+  "_t": 1797501659.7846346,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "apply_start": "2026-12-09T14:00+09:00",
+  "apply_end": "2026-12-13T23:59+09:00",
+  "winner": "2026-12-14T18:00+09:00",
+  "formats": [
+   "대면"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998922&num2=00000&number=683&lock=N": {
+  "_t": 1797501659.7924154,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "apply_start": "2026-12-14T15:00+09:00",
+  "apply_end": "2026-12-16T23:59+09:00",
+  "winner": "2026-12-17T16:00+09:00",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998919&num2=00000&number=686&lock=N": {
+  "_t": 1797501659.8018384,
+  "_v": "2026-12-09e",
+  "images": 5,
+  "apply_start": "2026-12-17T14:00+09:00",
+  "apply_end": "2026-12-19T23:59+09:00",
+  "winner": "2026-12-21T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998921&num2=00000&number=684&lock=N": {
+  "_t": 1797501659.8132176,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-14T15:00+09:00",
+  "apply_end": "2026-12-17T23:59+09:00",
+  "winner": "2026-12-18T15:00+09:00",
   "formats": [
    "대면",
    "영상통화"

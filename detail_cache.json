@@ -654,28 +654,6 @@
   "venue": null,
   "last": false
  },
- "https://jumpupent.com/product/detail.html?product_no=11247&cate_no=48&display_group=1": {
-  "_t": 1797240381.7014875,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://jumpupent.com/product/detail.html?product_no=11248&cate_no=48&display_group=1": {
-  "_t": 1797240381.6829073,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://everlineshop.com/events/aff132df-2124-4a7c-8606-124c1e1f15c2": {
   "_t": 1797463841.3799975,
   "_v": "2026-12-09e",
@@ -770,29 +748,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996419&num2=00000": {
-  "_t": 1797457060.3531318,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://jumpupent.com/product/detail.html?product_no=11257&cate_no=48&display_group=1": {
-  "_t": 1797240380.367191,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://jumpupent.com/product/detail.html?product_no=11256&cate_no=48&display_group=1": {
-  "_t": 1797240380.367191,
+  "_t": 1797500788.788594,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -815,17 +771,6 @@
  },
  "https://jumpupent.com/product/detail.html?product_no=11238&cate_no=48&display_group=1": {
   "_t": 1797418096.0532916,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://jumpupent.com/product/detail.html?product_no=11253&cate_no=48&display_group=1": {
-  "_t": 1797240381.3240283,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -873,7 +818,7 @@
   "last": false
  },
  "https://everlineshop.com/events/444f21ad-e0ae-451a-b853-786b0f755a54": {
-  "_t": 1797457057.4154081,
+  "_t": 1797500784.8040445,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -883,11 +828,12 @@
   "venue": null,
   "last": false,
   "formats": [
+   "대면",
    "영상통화"
   ]
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1800&mari_mode=view@view": {
-  "_t": 1797457059.522183,
+  "_t": 1797500787.7680843,
   "_v": "2026-12-09e",
   "event_date": "2026-12-27",
   "gone": false,
@@ -899,7 +845,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=263475&board_no=1": {
-  "_t": 1797457059.3959877,
+  "_t": 1797500787.7124443,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -910,7 +856,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1801&mari_mode=view@view": {
-  "_t": 1797457059.6705904,
+  "_t": 1797500787.828488,
   "_v": "2026-12-09e",
   "event_date": "2026-12-27",
   "gone": false,
@@ -934,7 +880,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12011/": {
-  "_t": 1797457061.1603703,
+  "_t": 1797500789.75513,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -967,7 +913,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=263476&board_no=1": {
-  "_t": 1797457059.2469847,
+  "_t": 1797500787.6350033,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1033,7 +979,7 @@
   "last": false
  },
  "https://store.frommyarti.com/goods/73494": {
-  "_t": 1797457061.180009,
+  "_t": 1797500789.7847867,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1137,7 +1083,7 @@
   "last": false
  },
  "https://everlineshop.com/events/1ff16cee-a18a-4806-877e-040234ccad4f": {
-  "_t": 1797457057.4154081,
+  "_t": 1797500784.8032491,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-15T15:00+09:00",
@@ -1152,7 +1098,7 @@
   ]
  },
  "https://everlineshop.com/events/42350d1d-4e2e-4a1a-b08f-58efb5103026": {
-  "_t": 1797457057.4154081,
+  "_t": 1797500784.8012326,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-15T15:00+09:00",
@@ -1178,7 +1124,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11269&cate_no=48&display_group=1": {
-  "_t": 1797457058.2277093,
+  "_t": 1797500786.0249846,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1189,7 +1135,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11266&cate_no=48&display_group=1": {
-  "_t": 1797457057.449088,
+  "_t": 1797500785.943691,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1211,7 +1157,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11265&cate_no=48&display_group=1": {
-  "_t": 1797457058.3466163,
+  "_t": 1797500786.0388052,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1222,7 +1168,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11264&cate_no=48&display_group=1": {
-  "_t": 1797457058.3583972,
+  "_t": 1797500786.0438597,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1244,7 +1190,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=264999&board_no=1": {
-  "_t": 1797457058.6098309,
+  "_t": 1797500786.8422782,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1255,7 +1201,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=264353&board_no=1": {
-  "_t": 1797457058.8044388,
+  "_t": 1797500787.3616495,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1266,7 +1212,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1807&mari_mode=view@view": {
-  "_t": 1797457059.4174254,
+  "_t": 1797500787.7282984,
   "_v": "2026-12-09e",
   "event_date": "2026-12-17",
   "seg_formats": [
@@ -1281,7 +1227,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1806&mari_mode=view@view": {
-  "_t": 1797457059.5066433,
+  "_t": 1797500787.7363412,
   "_v": "2026-12-09e",
   "event_date": "2026-12-17",
   "gone": false,
@@ -1293,7 +1239,7 @@
   "last": false
  },
  "https://whosfanstore.com/products/1220-%EC%9C%A0%EB%8B%9B-%EC%98%81%EC%83%81%ED%86%B5%ED%99%94-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-close-your-eyes-the-4th-mini-album-256th-note-digging-ver": {
-  "_t": 1797457060.6630657,
+  "_t": 1797500788.9997835,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1304,7 +1250,7 @@
   "last": false
  },
  "https://whosfanstore.com/products/1220-1-1-%EC%98%81%EC%83%81%ED%86%B5%ED%99%94-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-close-your-eyes-the-4th-mini-album-256th-note-digging-ver": {
-  "_t": 1797457060.581141,
+  "_t": 1797500788.9263196,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1315,7 +1261,7 @@
   "last": false
  },
  "https://whosfanstore.com/products/1220-%EB%8C%80%EB%A9%B4-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-close-your-eyes-the-4th-mini-album-256th-note-digging-ver": {
-  "_t": 1797457060.8575158,
+  "_t": 1797500789.107158,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1326,7 +1272,7 @@
   "last": false
  },
  "https://starlikemusic.com/product/fan-sign-event-0107-nouera누에라-mini-album-toast-pocaalbum-toast-ver/1314/category/69/display/1/": {
-  "_t": 1797457060.5634954,
+  "_t": 1797500788.9168537,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1337,7 +1283,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12014/": {
-  "_t": 1797457060.9942927,
+  "_t": 1797500789.711375,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1348,7 +1294,7 @@
   "last": false
  },
  "https://starlikemusic.com/product/11-video-call-event-0107-nouera누에라-mini-album-toast-pocaalbum-toast-ve/1316/category/69/display/1/": {
-  "_t": 1797457060.5252557,
+  "_t": 1797500788.8967528,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1511,7 +1457,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=265356&board_no=1": {
-  "_t": 1797457058.5463,
+  "_t": 1797500786.27682,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1673,6 +1619,61 @@
  },
  "https://whosfanstore.com/products/0320-1-1-%EC%98%81%EC%83%81%ED%86%B5%ED%99%94-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-triples-msnz-beyond-beauty-objekt-music-album-ver": {
   "_t": 1797497472.3152637,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998919&num2=00000&number=686&lock=N": {
+  "_t": 1797500784.8349388,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998920&num2=00000&number=685&lock=N": {
+  "_t": 1797500784.8349388,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998921&num2=00000&number=684&lock=N": {
+  "_t": 1797500784.8349388,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998923&num2=00000&number=682&lock=N": {
+  "_t": 1797500785.9238038,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998922&num2=00000&number=683&lock=N": {
+  "_t": 1797500785.890294,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
