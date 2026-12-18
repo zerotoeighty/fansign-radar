@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-18T13:44+09:00",
- "took_seconds": 68.7,
+ "checked_at": "2026-12-18T14:40+09:00",
+ "took_seconds": 888.5,
  "events": [
   {
    "id": "807b4f62cdd5",
@@ -1346,79 +1346,6 @@
    "first_seen": "2026-12-15T16:25+09:00"
   },
   {
-   "id": "e770eb15bf62",
-   "store": "스타라이크뮤직",
-   "artist": "YUHZ (유어즈)",
-   "title": "[FAN SIGN EVENT] 12/25 YUHZ(유어즈) 1st EP [B] (B Ver.)",
-   "url": "https://starlikemusic.com/product/fan-sign-event-1225-yuhz유어즈-1st-ep-b-b-ver/1313/category/69/display/1/",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-25",
-   "apply_start": "2026-12-15T14:00+09:00",
-   "apply_end": "2026-12-17T23:59+09:00",
-   "winner": "2026-12-18T15:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "image",
-   "status": "closed",
-   "artist_raw": "YUHZ(유어즈)",
-   "first_seen": "2026-12-15T14:25+09:00"
-  },
-  {
-   "id": "5820284c28f1",
-   "store": "스타라이크뮤직",
-   "artist": "YUHZ (유어즈)",
-   "title": "[1:1 VIDEO CALL EVENT] 12/25 YUHZ(유어즈) 1st EP [B] (B Ver.)",
-   "url": "https://starlikemusic.com/product/11-video-call-event-1225-yuhz유어즈-1st-ep-b-b-ver/1311/category/69/display/1/",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-25",
-   "apply_start": "2026-12-15T14:00+09:00",
-   "apply_end": "2026-12-17T23:59+09:00",
-   "winner": "2026-12-18T15:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "image",
-   "status": "closed",
-   "artist_raw": "YUHZ(유어즈)",
-   "first_seen": "2026-12-15T14:25+09:00"
-  },
-  {
-   "id": "2f14f82d31d6",
-   "store": "스타라이크뮤직",
-   "artist": "YUHZ (유어즈)",
-   "title": "[RELAY VIDEO CALL EVENT] 12/25 YUHZ(유어즈) 1st EP [B] (B Ver.)",
-   "url": "https://starlikemusic.com/product/relay-video-call-event-1225-yuhz유어즈-1st-ep-b-b-ver/1310/category/69/display/1/",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-25",
-   "apply_start": "2026-12-15T14:00+09:00",
-   "apply_end": "2026-12-17T23:59+09:00",
-   "winner": "2026-12-18T15:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "image",
-   "status": "closed",
-   "artist_raw": "YUHZ(유어즈)",
-   "first_seen": "2026-12-15T14:25+09:00"
-  },
-  {
    "id": "51f9734cf105",
    "store": "퍼스트뮤직",
    "artist": "HITGS (힛지스)",
@@ -1716,6 +1643,31 @@
    "first_seen": "2026-12-17T14:41+09:00"
   },
   {
+   "id": "2716720d364e",
+   "store": "프롬스토어",
+   "artist": "YUHZ (유어즈)",
+   "title": "유어즈 YUHZ 1st EP [B] 2:1 PHOTO & MEET & CALL FANSIGN EVENT",
+   "url": "https://store.frommyarti.com/bundle/31456",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-26",
+   "apply_start": null,
+   "apply_end": "2026-12-20T23:59+09:00",
+   "winner": "2026-12-21T00:00+09:00",
+   "posted": "2026-12-18",
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "유어즈",
+   "first_seen": "2026-12-18T14:40+09:00",
+   "event_date_src": "image"
+  },
+  {
    "id": "f1d59989e978",
    "store": "애플뮤직",
    "artist": "ARTMS (아르테미스)",
@@ -1961,52 +1913,6 @@
    "first_seen": "2026-12-01T18:40+09:00"
   },
   {
-   "id": "121c4704c84e",
-   "store": "뮤직플랜트",
-   "artist": "ALPHA DRIVE ONE (알파드라이브원)",
-   "title": "[12/27 ONLINE] ALPHA DRIVE ONE 2ND MINI ALBUM [UNBREAKABLE : 少年BEAST] 발매 기념 팬 사인회 이벤트 당첨자 발표",
-   "url": "https://m.musicplant.co.kr/board/?db=gallery_1&no=1800&mari_mode=view@view",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-27",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": null,
-   "winner_posted": true,
-   "status": "closed",
-   "artist_raw": "ALPHA DRIVE ONE",
-   "first_seen": "base@2026-12-14T14:25+09:00"
-  },
-  {
-   "id": "9f8d0a2e198e",
-   "store": "뮤직플랜트",
-   "artist": "ALPHA DRIVE ONE (알파드라이브원)",
-   "title": "[12/27 OFFLINE] ALPHA DRIVE ONE 2ND MINI ALBUM 'UNBREAKABLE : 少年BEAST' 발매기념 팬사인회 이벤트 당첨자 발표",
-   "url": "https://m.musicplant.co.kr/board/?db=gallery_1&no=1801&mari_mode=view@view",
-   "formats": [
-    "대면"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-27",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": null,
-   "winner_posted": true,
-   "status": "closed",
-   "artist_raw": "ALPHA DRIVE ONE",
-   "first_seen": "base@2026-12-14T14:25+09:00"
-  },
-  {
    "id": "05ef19294a33",
    "store": "퍼스트뮤직",
    "artist": "CONCERTSpecial Event",
@@ -2028,6 +1934,52 @@
    "status": "unknown",
    "artist_raw": "CONCERTSpecial Event",
    "first_seen": "2026-12-16T11:41+09:00"
+  },
+  {
+   "id": "0e4a6c39e00c",
+   "store": "뮤직플랜트",
+   "artist": "SUNGHANBIN (성한빈)",
+   "title": "[12/27 ONLINE/17시] 성한빈 - 미니1집 DEAD:ALIVE (Photobook Ver.) 발매기념 팬 사인회 이벤트 당첨자 발표",
+   "url": "https://m.musicplant.co.kr/board/?db=gallery_1&no=1819&mari_mode=view@view",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-27",
+   "apply_start": null,
+   "apply_end": null,
+   "winner": null,
+   "posted": null,
+   "winner_posted": true,
+   "status": "closed",
+   "artist_raw": "성한빈",
+   "first_seen": "base@2026-12-18T14:40+09:00"
+  },
+  {
+   "id": "1f53892970e8",
+   "store": "뮤직플랜트",
+   "artist": "SUNGHANBIN (성한빈)",
+   "title": "[12/27 OFFLINE/17시] 성한빈 - 미니1집 DEAD:ALIVE (Photobook Ver.) 이벤트 당첨자 발표",
+   "url": "https://m.musicplant.co.kr/board/?db=gallery_1&no=1818&mari_mode=view@view",
+   "formats": [
+    "대면"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-27",
+   "apply_start": null,
+   "apply_end": null,
+   "winner": null,
+   "posted": null,
+   "winner_posted": true,
+   "status": "closed",
+   "artist_raw": "성한빈",
+   "first_seen": "base@2026-12-18T14:40+09:00"
   },
   {
    "id": "af92d6fd941a",
@@ -2074,6 +2026,55 @@
    "status": "closed",
    "artist_raw": "성한빈",
    "first_seen": "base@2026-12-15T14:25+09:00"
+  },
+  {
+   "id": "26857221cd40",
+   "store": "스타라이크뮤직",
+   "artist": "JUNG DAE HYUN (정대현)",
+   "title": "[FAN SIGN EVENT] 12/28 정대현(JUNG DAE HYUN) The 2nd Mini Album ‘PUZZL(OV)E' SQUISHY BADGE VER.",
+   "url": "https://starlikemusic.com/product/fan-sign-event-1228-정대현jung-dae-hyun-the-2nd-mini-album-puzzlove-squis/1319/category/69/display/1/",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-28",
+   "apply_start": "2026-12-18T14:00+09:00",
+   "apply_end": "2026-12-21T11:59+09:00",
+   "winner": "2026-12-21T17:00+09:00",
+   "posted": null,
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "정대현(JUNG DAE HYUN)",
+   "first_seen": "2026-12-18T14:40+09:00",
+   "schedule_src": "image"
+  },
+  {
+   "id": "d2eb2d320285",
+   "store": "스타라이크뮤직",
+   "artist": "JUNG DAE HYUN (정대현)",
+   "title": "[1:1 VIDEO CALL EVENT] 12/28 정대현(JUNG DAE HYUN) The 2nd Mini Album ‘PUZZL(OV)E' SQUISHY BADGE VER.",
+   "url": "https://starlikemusic.com/product/11-video-call-event-1228-정대현jung-dae-hyun-the-2nd-mini-album-puzzlove-/1317/category/69/display/1/",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-28",
+   "apply_start": "2026-12-18T14:00+09:00",
+   "apply_end": "2026-12-21T11:59+09:00",
+   "winner": "2026-12-21T17:00+09:00",
+   "posted": null,
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "정대현(JUNG DAE HYUN)",
+   "first_seen": "2026-12-18T14:40+09:00",
+   "schedule_src": "image"
   },
   {
    "id": "5ce104cc0937",
@@ -2391,55 +2392,6 @@
    "status": "open",
    "artist_raw": "웬디 (WENDY)",
    "first_seen": "2026-12-17T12:38+09:00"
-  },
-  {
-   "id": "19ecbeaca9ce",
-   "store": "스타라이크뮤직",
-   "artist": "NouerA (누에라)",
-   "title": "[1:1 VIDEO CALL EVENT] 01/07 NouerA(누에라) Mini Album [TOAST] POCAALBUM (TOAST ver.)",
-   "url": "https://starlikemusic.com/product/11-video-call-event-0107-nouera누에라-mini-album-toast-pocaalbum-toast-ve/1316/category/69/display/1/",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-07",
-   "apply_start": "2026-12-15T15:00+09:00",
-   "apply_end": "2026-12-17T23:59+09:00",
-   "winner": "2026-12-18T15:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "image",
-   "status": "closed",
-   "artist_raw": "NouerA(누에라)",
-   "first_seen": "2026-12-15T16:25+09:00"
-  },
-  {
-   "id": "1bc85fc8909e",
-   "store": "스타라이크뮤직",
-   "artist": "NouerA (누에라)",
-   "title": "[FAN SIGN EVENT] 01/07 NouerA(누에라) Mini Album [TOAST] POCAALBUM (TOAST ver.)",
-   "url": "https://starlikemusic.com/product/fan-sign-event-0107-nouera누에라-mini-album-toast-pocaalbum-toast-ver/1314/category/69/display/1/",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-07",
-   "apply_start": "2026-12-15T15:00+09:00",
-   "apply_end": "2026-12-17T23:59+09:00",
-   "winner": "2026-12-18T15:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "image",
-   "status": "closed",
-   "artist_raw": "NouerA(누에라)",
-   "first_seen": "2026-12-15T16:25+09:00"
   },
   {
    "id": "f8015f6ca2b7",
@@ -3028,13 +2980,36 @@
    "status": "open",
    "artist_raw": "M.O.N.T",
    "first_seen": "2026-12-11T18:25+09:00"
+  },
+  {
+   "id": "137cd359eef4",
+   "store": "케타포",
+   "artist": "Stellar Blade (스텔라 블레이드)",
+   "title": "스텔라 블레이드 (Stellar Blade) 케타포 코엑스 오프라인 이벤트",
+   "url": "https://kr.ktown4u.com/eventinfo?eve_no=44705319&biz_no=967",
+   "formats": [
+    "대면"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": null,
+   "apply_start": null,
+   "apply_end": null,
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "status": "unknown",
+   "artist_raw": "스텔라 블레이드 (Stellar Blade)",
+   "first_seen": "2026-12-18T14:40+09:00"
   }
  ],
  "sources": [
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.7,
+   "seconds": 1.2,
    "status": "ok",
    "found": 12,
    "fansign": 11,
@@ -3044,7 +3019,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.4,
+   "seconds": 1.1,
    "status": "empty",
    "found": 11,
    "fansign": 5,
@@ -3054,7 +3029,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.5,
+   "seconds": 1.2,
    "status": "empty",
    "found": 1,
    "fansign": 0,
@@ -3064,7 +3039,7 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 32.9,
+   "seconds": 27.0,
    "status": "ok",
    "found": 34,
    "fansign": 12,
@@ -3074,7 +3049,7 @@
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 1.5,
+   "seconds": 1.1,
    "status": "ok",
    "found": 10,
    "fansign": 9,
@@ -3084,9 +3059,9 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 27.4,
+   "seconds": 19.6,
    "status": "ok",
-   "found": 66,
+   "found": 67,
    "fansign": 43,
    "empty_ok": false,
    "count": 23
@@ -3094,7 +3069,7 @@
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 0.5,
+   "seconds": 0.4,
    "status": "ok",
    "found": 18,
    "fansign": 8,
@@ -3104,7 +3079,7 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.9,
+   "seconds": 1.0,
    "status": "ok",
    "found": 11,
    "fansign": 8,
@@ -3114,7 +3089,7 @@
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.8,
+   "seconds": 1.1,
    "status": "ok",
    "found": 15,
    "fansign": 7,
@@ -3124,7 +3099,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.4,
+   "seconds": 1.2,
    "status": "ok",
    "found": 12,
    "fansign": 11,
@@ -3134,7 +3109,7 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 1.3,
+   "seconds": 0.7,
    "status": "ok",
    "found": 11,
    "fansign": 9,
@@ -3144,9 +3119,9 @@
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.4,
+   "seconds": 1.0,
    "status": "ok",
-   "found": 43,
+   "found": 44,
    "fansign": 18,
    "empty_ok": false,
    "count": 16
@@ -3154,7 +3129,7 @@
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.6,
+   "seconds": 1.2,
    "status": "ok",
    "found": 20,
    "fansign": 10,
@@ -3164,17 +3139,17 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 0.7,
+   "seconds": 0.6,
    "status": "ok",
    "found": 19,
-   "fansign": 1,
+   "fansign": 2,
    "empty_ok": false,
-   "count": 1
+   "count": 2
   },
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 1.8,
+   "seconds": 1.3,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -3184,19 +3159,17 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 1.7,
-   "status": "parse_error",
-   "found": 0,
-   "fansign": 0,
+   "seconds": 1.3,
+   "status": "ok",
+   "found": 3,
+   "fansign": 2,
    "empty_ok": false,
-   "carried": 5,
-   "count": 5,
-   "message": "목록 구조를 못 찾았어요 (사이트가 바뀌었을 수 있어요)"
+   "count": 2
   },
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 21.0,
+   "seconds": 23.3,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -3206,9 +3179,9 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 3.9,
+   "seconds": 3.0,
    "status": "empty",
-   "found": 310,
+   "found": 311,
    "fansign": 0,
    "empty_ok": true,
    "count": 0
@@ -3216,7 +3189,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 2.5,
+   "seconds": 2.7,
    "status": "ok",
    "found": 17,
    "fansign": 14,
@@ -3226,12 +3199,12 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 17.2,
+   "seconds": 15.1,
    "status": "ok",
-   "found": 4,
-   "fansign": 4,
+   "found": 11,
+   "fansign": 11,
    "empty_ok": true,
-   "count": 2
+   "count": 3
   }
  ]
 }

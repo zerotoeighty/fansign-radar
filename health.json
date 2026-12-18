@@ -56,9 +56,8 @@
   "alerted": false
  },
  "스타라이크뮤직": {
-  "fails": 15,
-  "alerted": true,
-  "last": "목록 구조를 못 찾았어요 (사이트가 바뀌었을 수 있어요)"
+  "fails": 0,
+  "alerted": false
  },
  "후즈팬": {
   "fails": 0,
