@@ -568,20 +568,6 @@
   "public": false,
   "venue": null
  },
- "https://sound-wave.co.kr/board/free/read.html?no=261755&board_no=1": {
-  "_t": 1796373563.6457746,
-  "images": 2,
-  "apply_start": "2026-11-27T16:00+09:00",
-  "apply_end": "2026-11-30T23:59+09:00",
-  "winner": "2026-12-02T14:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998929&num2=00000&number=687&lock=N": {
   "_t": 1796754091.4981394,
   "_v": "2026-12-09e",
@@ -3025,7 +3011,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1790&mari_mode=view@view": {
-  "_t": 1797494968.3426075,
+  "_t": 1797584636.2705476,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
@@ -3904,6 +3890,21 @@
   "event_date": "2026-12-26",
   "formats": [
    "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://withmuu.com/goods/event_sale.php?sno=1741&type=ing": {
+  "_t": 1797584636.2803671,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-18T17:00+09:00",
+  "apply_end": "2026-12-20T23:59+09:00",
+  "winner": "2026-12-21T15:00+09:00",
+  "event_date": "2026-12-29",
+  "formats": [
    "영상통화"
   ],
   "last": false,

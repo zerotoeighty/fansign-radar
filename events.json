@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-18T16:58+09:00",
- "took_seconds": 1031.2,
+ "checked_at": "2026-12-18T17:47+09:00",
+ "took_seconds": 965.1,
  "events": [
   {
    "id": "a49259102df0",
@@ -23,7 +23,7 @@
    "posted": null,
    "winner_posted": false,
    "status": "closed",
-   "artist_raw": "정대현(JUNG DAE HYUN)",
+   "artist_raw": "JUNG DAE HYUN (정대현)",
    "first_seen": "2026-12-11T14:25+09:00"
   },
   {
@@ -48,7 +48,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "WhOLLiN(홀린)",
+   "artist_raw": "WhOLLiN (홀린)",
    "first_seen": "2026-12-12T14:21+09:00"
   },
   {
@@ -73,7 +73,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "웬디 (WENDY)",
+   "artist_raw": "WENDY (웬디)",
    "first_seen": "base@2026-11-25T06:07+09:00"
   },
   {
@@ -98,7 +98,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "비원에이포 (B1A4)",
+   "artist_raw": "B1A4 (비원에이포)",
    "first_seen": "base@2026-11-25T06:07+09:00"
   },
   {
@@ -173,7 +173,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "루네이트 (LUN8)",
+   "artist_raw": "LUN8 (루네이트)",
    "first_seen": "2026-12-08T14:04+09:00"
   },
   {
@@ -196,10 +196,10 @@
    "winner": "2026-12-14T15:00+09:00",
    "posted": null,
    "winner_posted": false,
+   "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "AHOF(아홉)",
-   "first_seen": "2026-12-11T16:25+09:00",
-   "schedule_src": "image"
+   "artist_raw": "AHOF (아홉)",
+   "first_seen": "2026-12-11T16:25+09:00"
   },
   {
    "id": "f08dc0df96c3",
@@ -247,7 +247,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "CLOSE YOUR EYES",
+   "artist_raw": "CLOSE YOUR EYES (클로즈 유어 아이즈)",
    "first_seen": "2026-12-12T15:25+09:00"
   },
   {
@@ -296,7 +296,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "에이티즈 (ATEEZ)",
+   "artist_raw": "ATEEZ (에이티즈)",
    "first_seen": "2026-12-13T12:25+09:00"
   },
   {
@@ -345,7 +345,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "KiiiKiii",
+   "artist_raw": "KiiiKiii (키키)",
    "first_seen": "2026-12-15T16:25+09:00"
   },
   {
@@ -371,7 +371,7 @@
    "schedule_src": "x",
    "schedule_url": "https://x.com/1stmusicx/status/2133804460938002613",
    "status": "open",
-   "artist_raw": "HITGS(힛지스)",
+   "artist_raw": "HITGS (힛지스)",
    "first_seen": "2026-12-11T16:25+09:00"
   },
   {
@@ -397,7 +397,7 @@
    "schedule_src": "x",
    "schedule_url": "https://x.com/1stmusicx/status/2133804460938002613",
    "status": "open",
-   "artist_raw": "WOOAH(우아)",
+   "artist_raw": "WOOAH (우아)",
    "first_seen": "2026-12-11T16:25+09:00"
   },
   {
@@ -420,7 +420,7 @@
    "posted": null,
    "winner_posted": true,
    "status": "closed",
-   "artist_raw": "이브(Yves)",
+   "artist_raw": "Yves (이브)",
    "first_seen": "base@2026-12-17T15:52+09:00"
   },
   {
@@ -443,7 +443,7 @@
    "posted": null,
    "winner_posted": true,
    "status": "closed",
-   "artist_raw": "이브(Yves)",
+   "artist_raw": "Yves (이브)",
    "first_seen": "base@2026-12-17T15:52+09:00"
   },
   {
@@ -493,7 +493,7 @@
    "schedule_src": "x",
    "schedule_url": "https://x.com/dearmymuse_foru/status/2126194308848177266",
    "status": "closed",
-   "artist_raw": "루시(LUCY)",
+   "artist_raw": "LUCY (루시)",
    "first_seen": "2026-11-26T16:12+09:00"
   },
   {
@@ -518,7 +518,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "비원에이포 (B1A4)",
+   "artist_raw": "B1A4 (비원에이포)",
    "first_seen": "2026-11-26T11:22+09:00"
   },
   {
@@ -544,7 +544,7 @@
    "schedule_src": "x",
    "schedule_url": "https://x.com/1stmusicx/status/2129440700693459265",
    "status": "closed",
-   "artist_raw": "YUHZ(유어즈)",
+   "artist_raw": "YUHZ (유어즈)",
    "first_seen": "2026-12-06T14:00+09:00"
   },
   {
@@ -569,7 +569,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "tripleS",
+   "artist_raw": "tripleS (트리플에스)",
    "first_seen": "2026-12-10T16:25+09:00"
   },
   {
@@ -594,7 +594,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "앰퍼샌드원 (AMPERS&ONE)",
+   "artist_raw": "AMPERS&ONE (앰퍼샌드원)",
    "first_seen": "2026-12-12T15:25+09:00"
   },
   {
@@ -620,7 +620,7 @@
    "schedule_src": "x",
    "schedule_url": "https://x.com/JumpUp_ent/status/2133124976979124658",
    "status": "closed",
-   "artist_raw": "TRENDZ",
+   "artist_raw": "TRENDZ (트렌드지)",
    "first_seen": "base@2026-12-17T00:39+09:00"
   },
   {
@@ -647,52 +647,6 @@
    "status": "open",
    "artist_raw": "KiiiKiii (키키)",
    "first_seen": "2026-12-16T15:52+09:00"
-  },
-  {
-   "id": "5e191512c501",
-   "store": "헬로라이브",
-   "artist": "JAY CHANG",
-   "title": "[VIDEO CALL EVENT] JAY CHANG 2027 SEASON'S GREETINGS JC After Hours",
-   "url": "https://hellolive.tv/ko/detail/1663",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-20",
-   "apply_start": "2026-12-12T20:00+09:00",
-   "apply_end": "2026-12-20T00:00+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "open",
-   "artist_raw": "JAY CHANG",
-   "first_seen": "2026-12-11T18:25+09:00"
-  },
-  {
-   "id": "4fc2bd5a6c7a",
-   "store": "헬로라이브",
-   "artist": "M.O.N.T (몬트)",
-   "title": "[VIDEO CALL EVENT] 몬트 (M.O.N.T) 2027 SEASON'S GREETINGS LAB NOTES PROJECT 27",
-   "url": "https://hellolive.tv/ko/detail/1665",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-20",
-   "apply_start": "2026-12-12T18:00+09:00",
-   "apply_end": "2026-12-20T00:00+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "open",
-   "artist_raw": "M.O.N.T",
-   "first_seen": "2026-12-11T18:25+09:00"
   },
   {
    "id": "4153dd372159",
@@ -765,7 +719,7 @@
    "schedule_src": "x",
    "schedule_url": "https://x.com/1stmusicx/status/2125831925697028270",
    "status": "closed",
-   "artist_raw": "LNGSHOT(롱샷)",
+   "artist_raw": "LNGSHOT (롱샷)",
    "first_seen": "base@2026-12-16T11:41+09:00"
   },
   {
@@ -790,7 +744,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "CRAVITY",
+   "artist_raw": "CRAVITY (크래비티)",
    "first_seen": "2026-12-14T12:25+09:00"
   },
   {
@@ -863,7 +817,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "엔시티 위시 (NCT WISH)",
+   "artist_raw": "NCT WISH (엔시티 위시)",
    "first_seen": "2026-12-14T18:25+09:00"
   },
   {
@@ -912,7 +866,7 @@
    "winner_posted": false,
    "event_date_src": "image",
    "status": "closed",
-   "artist_raw": "에이티즈",
+   "artist_raw": "ATEEZ (에이티즈)",
    "first_seen": "2026-12-16T11:41+09:00"
   },
   {
@@ -985,7 +939,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "루네이트 (LUN8)",
+   "artist_raw": "LUN8 (루네이트)",
    "first_seen": "2026-12-10T14:25+09:00"
   },
   {
@@ -1036,7 +990,7 @@
    "schedule_src": "x",
    "schedule_url": "https://x.com/1stmusicx/status/2133804460938002613",
    "status": "open",
-   "artist_raw": "WOOAH(우아)",
+   "artist_raw": "WOOAH (우아)",
    "first_seen": "2026-12-17T15:52+09:00"
   },
   {
@@ -1107,7 +1061,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "CLOSE YOUR EYES",
+   "artist_raw": "CLOSE YOUR EYES (클로즈 유어 아이즈)",
    "first_seen": "2026-12-09T15:25+09:00"
   },
   {
@@ -1157,7 +1111,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "HEART OF WOMAN(하트오브우먼)",
+   "artist_raw": "HEART OF WOMAN (하트오브우먼)",
    "first_seen": "2026-12-15T16:25+09:00"
   },
   {
@@ -1182,7 +1136,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "open",
-   "artist_raw": "ODD YOUTH (오드유스)",
+   "artist_raw": "ODD YOUTH (오드 유스)",
    "first_seen": "2026-12-17T18:45+09:00"
   },
   {
@@ -1232,7 +1186,7 @@
    "schedule_src": "x",
    "schedule_url": "https://x.com/1stmusicx/status/2133804460938002613",
    "status": "open",
-   "artist_raw": "HITGS(힛지스)",
+   "artist_raw": "HITGS (힛지스)",
    "first_seen": "2026-12-17T15:52+09:00"
   },
   {
@@ -1257,7 +1211,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "이창섭",
+   "artist_raw": "LEECHANGSUB (이창섭)",
    "first_seen": "2026-12-07T14:25+09:00"
   },
   {
@@ -1282,7 +1236,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "아워벌스데이 (OURBIRTHDAY)",
+   "artist_raw": "OURBIRTHDAY (아워벌스데이)",
    "first_seen": "2026-12-10T14:25+09:00"
   },
   {
@@ -1306,7 +1260,7 @@
    "posted": null,
    "winner_posted": false,
    "status": "closed",
-   "artist_raw": "피프티 피프티 (FIFTY FIFTY)",
+   "artist_raw": "FIFTY FIFTY (피프티 피프티)",
    "first_seen": "2026-12-12T15:25+09:00"
   },
   {
@@ -1355,7 +1309,7 @@
    "posted": null,
    "winner_posted": false,
    "status": "closed",
-   "artist_raw": "xikers(싸이커스)",
+   "artist_raw": "xikers (싸이커스)",
    "first_seen": "2026-12-16T15:52+09:00"
   },
   {
@@ -1380,7 +1334,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "open",
-   "artist_raw": "IVE",
+   "artist_raw": "IVE (아이브)",
    "first_seen": "2026-12-15T12:25+09:00"
   },
   {
@@ -1454,7 +1408,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "open",
-   "artist_raw": "홀린 (WhOLLiN)",
+   "artist_raw": "WhOLLiN (홀린)",
    "first_seen": "2026-12-17T14:41+09:00"
   },
   {
@@ -1480,7 +1434,7 @@
    "event_date_src": "image",
    "schedule_src": "image",
    "status": "open",
-   "artist_raw": "CLOSE YOUR EYES(클로즈 유어 아이즈)",
+   "artist_raw": "CLOSE YOUR EYES (클로즈 유어 아이즈)",
    "first_seen": "2026-12-18T15:52+09:00"
   },
   {
@@ -1529,31 +1483,8 @@
    "winner_posted": false,
    "event_date_src": "image",
    "status": "open",
-   "artist_raw": "유어즈",
+   "artist_raw": "YUHZ (유어즈)",
    "first_seen": "2026-12-18T14:40+09:00"
-  },
-  {
-   "id": "12401c1c01f7",
-   "store": "헬로라이브",
-   "artist": "AEN (에이엔)",
-   "title": "[MEET&CALL EVENT 4] AEN THE 1ST EP [A NEW ERA OF NOW]",
-   "url": "https://hellolive.tv/ko/detail/1679",
-   "formats": [
-    "대면"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-26",
-   "apply_start": "2026-12-18T15:00+09:00",
-   "apply_end": "2026-12-22T00:00+09:00",
-   "winner": "2026-12-22T15:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "status": "open",
-   "artist_raw": "AEN",
-   "first_seen": "2026-12-18T15:52+09:00"
   },
   {
    "id": "f1d59989e978",
@@ -1576,7 +1507,7 @@
    "posted": "2026-12-11",
    "winner_posted": false,
    "status": "unknown",
-   "artist_raw": "아르테미스 (ARTMS)",
+   "artist_raw": "ARTMS (아르테미스)",
    "first_seen": "2026-12-11T16:25+09:00"
   },
   {
@@ -1626,7 +1557,7 @@
    "schedule_src": "x",
    "schedule_url": "https://x.com/dearmymuse_foru/status/2125831927236092308",
    "status": "closed",
-   "artist_raw": "원어스(ONEUS)",
+   "artist_raw": "ONEUS (원어스)",
    "first_seen": "2026-11-26T16:12+09:00"
   },
   {
@@ -1651,7 +1582,7 @@
    "schedule_src": "x",
    "schedule_url": "https://x.com/dearmymuse_foru/status/2125831927236092308",
    "status": "closed",
-   "artist_raw": "원어스(ONEUS)",
+   "artist_raw": "ONEUS (원어스)",
    "first_seen": "2026-11-26T16:12+09:00"
   },
   {
@@ -1674,10 +1605,10 @@
    "winner": "2026-12-14T15:00+09:00",
    "posted": null,
    "winner_posted": false,
+   "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "EUNHA SINB UMJI",
-   "first_seen": "2026-12-11T16:25+09:00",
-   "schedule_src": "image"
+   "artist_raw": "EUNHA SINB UMJI (은하 신비 엄지)",
+   "first_seen": "2026-12-11T16:25+09:00"
   },
   {
    "id": "39f7960da29a",
@@ -1700,7 +1631,7 @@
    "posted": null,
    "winner_posted": false,
    "status": "closed",
-   "artist_raw": "ONEWE(원위)",
+   "artist_raw": "ONEWE (원위)",
    "first_seen": "2026-12-11T16:25+09:00"
   },
   {
@@ -1725,7 +1656,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "ALL(H)OURS(올아워즈)",
+   "artist_raw": "ALL(H)OURS (올아워즈)",
    "first_seen": "2026-12-14T14:47+09:00"
   },
   {
@@ -1774,7 +1705,7 @@
    "posted": null,
    "winner_posted": false,
    "status": "closed",
-   "artist_raw": "정대현(JUNG DAE HYUN)",
+   "artist_raw": "JUNG DAE HYUN (정대현)",
    "first_seen": "2026-12-16T14:39+09:00"
   },
   {
@@ -1799,7 +1730,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "open",
-   "artist_raw": "xikers(싸이커스)",
+   "artist_raw": "xikers (싸이커스)",
    "first_seen": "2026-12-18T15:52+09:00"
   },
   {
@@ -1878,29 +1809,6 @@
    "first_seen": "2026-12-18T15:52+09:00"
   },
   {
-   "id": "41dece620f3f",
-   "store": "헬로라이브",
-   "artist": "EPTS",
-   "title": "[VIDEO CALL EVENT] EPTS VIDEO CALL In December",
-   "url": "https://hellolive.tv/ko/detail/1644",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-27",
-   "apply_start": "2026-12-02T18:00+09:00",
-   "apply_end": "2026-12-27T10:00+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "open",
-   "artist_raw": "EPTS",
-   "first_seen": "2026-12-01T18:40+09:00"
-  },
-  {
    "id": "0e4a6c39e00c",
    "store": "뮤직플랜트",
    "artist": "SUNGHANBIN (성한빈)",
@@ -1920,7 +1828,7 @@
    "posted": null,
    "winner_posted": true,
    "status": "closed",
-   "artist_raw": "성한빈",
+   "artist_raw": "SUNGHANBIN (성한빈)",
    "first_seen": "base@2026-12-18T14:40+09:00"
   },
   {
@@ -1943,7 +1851,7 @@
    "posted": null,
    "winner_posted": true,
    "status": "closed",
-   "artist_raw": "성한빈",
+   "artist_raw": "SUNGHANBIN (성한빈)",
    "first_seen": "base@2026-12-18T14:40+09:00"
   },
   {
@@ -1966,7 +1874,7 @@
    "posted": null,
    "winner_posted": true,
    "status": "closed",
-   "artist_raw": "성한빈",
+   "artist_raw": "SUNGHANBIN (성한빈)",
    "first_seen": "base@2026-12-15T12:25+09:00"
   },
   {
@@ -1989,7 +1897,7 @@
    "posted": null,
    "winner_posted": true,
    "status": "closed",
-   "artist_raw": "성한빈",
+   "artist_raw": "SUNGHANBIN (성한빈)",
    "first_seen": "base@2026-12-15T14:25+09:00"
   },
   {
@@ -2014,7 +1922,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "open",
-   "artist_raw": "정대현(JUNG DAE HYUN)",
+   "artist_raw": "JUNG DAE HYUN (정대현)",
    "first_seen": "2026-12-18T14:40+09:00"
   },
   {
@@ -2038,8 +1946,33 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "open",
-   "artist_raw": "정대현(JUNG DAE HYUN)",
+   "artist_raw": "JUNG DAE HYUN (정대현)",
    "first_seen": "2026-12-18T14:40+09:00"
+  },
+  {
+   "id": "ff7315d1f20b",
+   "store": "위드뮤",
+   "artist": "WE GO-6 1004(Goguma Remix)",
+   "title": "(26126-29) WE GO-6 1004(Goguma Remix) 발매기념 팬사인회 이벤트 안내",
+   "url": "https://withmuu.com/goods/event_sale.php?sno=1741&type=ing",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-29",
+   "apply_start": "2026-12-18T17:00+09:00",
+   "apply_end": "2026-12-20T23:59+09:00",
+   "winner": "2026-12-21T15:00+09:00",
+   "posted": null,
+   "winner_posted": false,
+   "event_date_src": "image",
+   "schedule_src": "image",
+   "status": "open",
+   "artist_raw": "WE GO-6 1004(Goguma Remix)"
   },
   {
    "id": "5ce104cc0937",
@@ -2138,7 +2071,7 @@
    "schedule_src": "x",
    "schedule_url": "https://x.com/JumpUp_ent/status/2133079680551203127",
    "status": "open",
-   "artist_raw": "엑스러브 (XLOV)",
+   "artist_raw": "XLOV (엑스러브)",
    "first_seen": "2026-12-16T15:52+09:00"
   },
   {
@@ -2163,7 +2096,7 @@
    "schedule_src": "x",
    "schedule_url": "https://x.com/JumpUp_ent/status/2133079680551203127",
    "status": "open",
-   "artist_raw": "엑스러브 (XLOV)",
+   "artist_raw": "XLOV (엑스러브)",
    "first_seen": "2026-12-16T15:52+09:00"
   },
   {
@@ -2188,7 +2121,7 @@
    "schedule_src": "x",
    "schedule_url": "https://x.com/JumpUp_ent/status/2133079680551203127",
    "status": "open",
-   "artist_raw": "엑스러브 (XLOV)",
+   "artist_raw": "XLOV (엑스러브)",
    "first_seen": "2026-12-16T15:52+09:00"
   },
   {
@@ -2212,7 +2145,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "open",
-   "artist_raw": "XLOV(엑스러브)",
+   "artist_raw": "XLOV (엑스러브)",
    "first_seen": "2026-12-18T15:52+09:00"
   },
   {
@@ -2236,7 +2169,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "open",
-   "artist_raw": "XLOV(엑스러브)",
+   "artist_raw": "XLOV (엑스러브)",
    "first_seen": "2026-12-18T15:52+09:00"
   },
   {
@@ -2260,7 +2193,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "open",
-   "artist_raw": "XLOV(엑스러브)",
+   "artist_raw": "XLOV (엑스러브)",
    "first_seen": "2026-12-18T15:52+09:00"
   },
   {
@@ -2284,7 +2217,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "open",
-   "artist_raw": "XLOV(엑스러브)",
+   "artist_raw": "XLOV (엑스러브)",
    "first_seen": "2026-12-18T15:52+09:00"
   },
   {
@@ -2309,7 +2242,7 @@
    "schedule_src": "x",
    "schedule_url": "https://x.com/JumpUp_ent/status/2133517576806318121",
    "status": "closed",
-   "artist_raw": "KEYVITUP(키빗업)",
+   "artist_raw": "KEYVITUP (키빗업)",
    "first_seen": "base@2026-12-18T00:38+09:00"
   },
   {
@@ -2332,7 +2265,7 @@
    "posted": null,
    "winner_posted": false,
    "status": "open",
-   "artist_raw": "NCT 127",
+   "artist_raw": "NCT 127 (엔시티127)",
    "first_seen": "2026-12-16T15:52+09:00"
   },
   {
@@ -2356,7 +2289,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "오마이걸 (OH MY GIRL)",
+   "artist_raw": "OH MY GIRL (오마이걸)",
    "first_seen": "2026-12-01T17:25+09:00"
   },
   {
@@ -2381,7 +2314,7 @@
    "schedule_src": "x",
    "schedule_url": "https://x.com/JumpUp_ent/status/2133805090033295730",
    "status": "open",
-   "artist_raw": "틴탑 (TEEN TOP)",
+   "artist_raw": "TEEN TOP (틴탑)",
    "first_seen": "2026-12-18T15:52+09:00"
   },
   {
@@ -2406,7 +2339,7 @@
    "schedule_src": "x",
    "schedule_url": "https://x.com/JumpUp_ent/status/2133805090033295730",
    "status": "open",
-   "artist_raw": "틴탑 (TEEN TOP)",
+   "artist_raw": "TEEN TOP (틴탑)",
    "first_seen": "2026-12-18T15:52+09:00"
   },
   {
@@ -2431,7 +2364,7 @@
    "schedule_src": "x",
    "schedule_url": "https://x.com/JumpUp_ent/status/2133805090033295730",
    "status": "open",
-   "artist_raw": "틴탑 (TEEN TOP)",
+   "artist_raw": "TEEN TOP (틴탑)",
    "first_seen": "2026-12-18T15:52+09:00"
   },
   {
@@ -2478,7 +2411,7 @@
    "posted": null,
    "winner_posted": true,
    "status": "closed",
-   "artist_raw": "WENDY",
+   "artist_raw": "WENDY (웬디)",
    "first_seen": "base@2026-12-17T14:41+09:00"
   },
   {
@@ -2501,7 +2434,7 @@
    "posted": null,
    "winner_posted": true,
    "status": "closed",
-   "artist_raw": "WENDY",
+   "artist_raw": "WENDY (웬디)",
    "first_seen": "base@2026-12-17T14:41+09:00"
   },
   {
@@ -2526,7 +2459,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "open",
-   "artist_raw": "웬디 (WENDY)",
+   "artist_raw": "WENDY (웬디)",
    "first_seen": "2026-12-17T12:38+09:00"
   },
   {
@@ -2550,29 +2483,6 @@
    "winner_posted": false,
    "status": "open",
    "artist_raw": "KickFlip (킥플립)",
-   "first_seen": "2026-12-18T15:52+09:00"
-  },
-  {
-   "id": "b1eb23c29379",
-   "store": "헬로라이브",
-   "artist": "ARTMS (아르테미스)",
-   "title": "[VIDEO CALL EVENT 7] ARTMS <Hyper-Ego>",
-   "url": "https://hellolive.tv/ko/detail/1674",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-06",
-   "apply_start": "2026-12-18T15:00+09:00",
-   "apply_end": "2026-12-21T00:00+09:00",
-   "winner": "2026-12-21T15:00+09:00",
-   "posted": null,
-   "winner_posted": false,
-   "status": "open",
-   "artist_raw": "ARTMS",
    "first_seen": "2026-12-18T15:52+09:00"
   },
   {
@@ -2646,7 +2556,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "STAYC",
+   "artist_raw": "STAYC (스테이씨)",
    "first_seen": "base@2026-11-25T06:07+09:00"
   },
   {
@@ -2671,7 +2581,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "soon",
-   "artist_raw": "모디세이 (MODYSSEY)",
+   "artist_raw": "MODYSSEY (모디세이)",
    "first_seen": "2026-12-18T15:52+09:00"
   },
   {
@@ -2718,7 +2628,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "open",
-   "artist_raw": "NiziU(니쥬)",
+   "artist_raw": "NiziU (니쥬)",
    "first_seen": "2026-12-14T16:25+09:00"
   },
   {
@@ -2742,7 +2652,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "open",
-   "artist_raw": "NEXZ(넥스지)",
+   "artist_raw": "NEXZ (넥스지)",
    "first_seen": "2026-12-17T16:56+09:00"
   },
   {
@@ -2767,7 +2677,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "오브더블루 (oftheblue)",
+   "artist_raw": "oftheblue (오브더블루)",
    "first_seen": "2026-12-14T12:25+09:00"
   },
   {
@@ -2791,7 +2701,7 @@
    "posted": null,
    "winner_posted": false,
    "status": "open",
-   "artist_raw": "oftheblue",
+   "artist_raw": "oftheblue (오브더블루)",
    "first_seen": "2026-12-17T12:38+09:00"
   },
   {
@@ -2814,7 +2724,7 @@
    "posted": null,
    "winner_posted": false,
    "status": "open",
-   "artist_raw": "EXO-KASE",
+   "artist_raw": "EXO-KASE (엑소 카이세훈)",
    "first_seen": "2026-12-16T18:50+09:00"
   },
   {
@@ -2863,7 +2773,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "나우즈 (NOWZ)",
+   "artist_raw": "NOWZ (나우즈)",
    "first_seen": "base@2026-11-25T06:07+09:00"
   },
   {
@@ -2888,7 +2798,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "하이라이트 (HIGHLIGHT)",
+   "artist_raw": "HIGHLIGHT (하이라이트)",
    "first_seen": "base@2026-11-25T06:07+09:00"
   },
   {
@@ -2913,7 +2823,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "NEWBEAT",
+   "artist_raw": "NEWBEAT (뉴비트)",
    "first_seen": "base@2026-11-25T06:07+09:00"
   },
   {
@@ -2962,7 +2872,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "나우즈 (NOWZ)",
+   "artist_raw": "NOWZ (나우즈)",
    "first_seen": "base@2026-11-25T06:07+09:00"
   },
   {
@@ -2989,6 +2899,30 @@
    "status": "closed",
    "artist_raw": "PARK SEO HAM",
    "first_seen": "base@2026-11-25T06:07+09:00"
+  },
+  {
+   "id": "787f50b3f5bf",
+   "store": "메이크스타",
+   "artist": "D.O. (도경수)",
+   "title": "도경수(D.O.) DOPAMINE - The 4th Mini Album MEET&CALL EVENT IN HONG KONG",
+   "url": "https://www.makestar.com/product/22824",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": true,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-17",
+   "apply_start": "2026-12-18T17:00+09:00",
+   "apply_end": "2026-12-22T23:59+09:00",
+   "winner": "2026-12-23T17:00+09:00",
+   "posted": null,
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "D.O. (도경수)",
+   "first_seen": "2026-12-18T17:47+09:00"
   },
   {
    "id": "7b04828b2d19",
@@ -3062,7 +2996,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "BAE IN HYUK",
+   "artist_raw": "BAE IN HYUK (백인혁)",
    "first_seen": "2026-12-07T15:11+09:00"
   },
   {
@@ -3134,7 +3068,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "open",
-   "artist_raw": "홍지윤 (HONG JIYUN)",
+   "artist_raw": "HONG JIYUN (홍지윤)",
    "first_seen": "2026-12-16T18:50+09:00"
   },
   {
@@ -3159,7 +3093,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "KISS OF LIFE",
+   "artist_raw": "KISS OF LIFE (키스오브라이프)",
    "first_seen": "base@2026-11-25T06:07+09:00"
   },
   {
@@ -3185,31 +3119,8 @@
    "event_date_src": "image",
    "schedule_src": "image",
    "status": "open",
-   "artist_raw": "원위",
+   "artist_raw": "ONEWE (원위)",
    "first_seen": "2026-12-14T12:25+09:00"
-  },
-  {
-   "id": "3ef4a0fc0a3c",
-   "store": "헬로라이브",
-   "artist": "M.O.N.T (몬트)",
-   "title": "[FANSIGN & LAB] 몬트 (M.O.N.T) 2027 SEASON'S GREETINGS LAB NOTES PROJECT 27",
-   "url": "https://hellolive.tv/ko/detail/1664",
-   "formats": [
-    "대면"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": null,
-   "apply_start": "2026-12-12T18:00+09:00",
-   "apply_end": "2026-12-20T00:00+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "open",
-   "artist_raw": "M.O.N.T",
-   "first_seen": "2026-12-11T18:25+09:00"
   },
   {
    "id": "137cd359eef4",
@@ -3231,7 +3142,7 @@
    "posted": null,
    "winner_posted": false,
    "status": "unknown",
-   "artist_raw": "스텔라 블레이드 (Stellar Blade)",
+   "artist_raw": "Stellar Blade (스텔라 블레이드)",
    "first_seen": "2026-12-18T14:40+09:00"
   }
  ],
@@ -3239,7 +3150,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.4,
+   "seconds": 1.2,
    "status": "ok",
    "found": 12,
    "fansign": 11,
@@ -3259,7 +3170,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 2.1,
+   "seconds": 1.8,
    "status": "empty",
    "found": 2,
    "fansign": 0,
@@ -3269,17 +3180,17 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 24.5,
-   "status": "ok",
-   "found": 36,
-   "fansign": 14,
+   "seconds": 43.3,
+   "status": "empty",
+   "found": 20,
+   "fansign": 0,
    "empty_ok": false,
-   "count": 6
+   "count": 0
   },
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 1.7,
+   "seconds": 1.6,
    "status": "ok",
    "found": 10,
    "fansign": 9,
@@ -3289,27 +3200,27 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 28.2,
+   "seconds": 31.0,
    "status": "ok",
-   "found": 68,
-   "fansign": 43,
+   "found": 69,
+   "fansign": 44,
    "empty_ok": false,
-   "count": 23
+   "count": 24
   },
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
    "seconds": 0.5,
    "status": "ok",
-   "found": 23,
-   "fansign": 12,
+   "found": 24,
+   "fansign": 13,
    "empty_ok": false,
-   "count": 12
+   "count": 13
   },
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.5,
+   "seconds": 1.6,
    "status": "ok",
    "found": 19,
    "fansign": 13,
@@ -3329,7 +3240,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.3,
+   "seconds": 1.4,
    "status": "ok",
    "found": 12,
    "fansign": 11,
@@ -3339,7 +3250,7 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 1.3,
+   "seconds": 1.2,
    "status": "ok",
    "found": 11,
    "fansign": 9,
@@ -3349,7 +3260,7 @@
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 2.0,
+   "seconds": 1.6,
    "status": "ok",
    "found": 45,
    "fansign": 19,
@@ -3359,7 +3270,7 @@
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.8,
+   "seconds": 1.9,
    "status": "ok",
    "found": 20,
    "fansign": 10,
@@ -3369,7 +3280,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 1.4,
+   "seconds": 0.6,
    "status": "ok",
    "found": 19,
    "fansign": 2,
@@ -3379,7 +3290,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 4.5,
+   "seconds": 1.9,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -3389,7 +3300,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 3.9,
+   "seconds": 1.7,
    "status": "ok",
    "found": 7,
    "fansign": 6,
@@ -3399,7 +3310,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 29.6,
+   "seconds": 30.1,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -3409,7 +3320,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 3.6,
+   "seconds": 4.0,
    "status": "empty",
    "found": 311,
    "fansign": 0,
@@ -3419,7 +3330,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 2.1,
+   "seconds": 2.9,
    "status": "ok",
    "found": 17,
    "fansign": 14,
@@ -3429,7 +3340,7 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 21.3,
+   "seconds": 10.9,
    "status": "ok",
    "found": 11,
    "fansign": 11,
