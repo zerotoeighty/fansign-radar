@@ -1312,7 +1312,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996410&num2=00000": {
-  "_t": 1797532840.9856498,
+  "_t": 1797576799.6706004,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1334,7 +1334,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1816&mari_mode=view@view": {
-  "_t": 1797532840.9836361,
+  "_t": 1797576798.9768565,
   "_v": "2026-12-09e",
   "event_date": "2027-01-02",
   "seg_formats": [
@@ -1349,7 +1349,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1815&mari_mode=view@view": {
-  "_t": 1797532840.9856498,
+  "_t": 1797576798.9858534,
   "_v": "2026-12-09e",
   "event_date": "2027-01-02",
   "gone": false,
@@ -1572,6 +1572,183 @@
   "start": null,
   "end": null,
   "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m2urecord.com/article/m2u-event/1/11194/": {
+  "_t": 1797576797.0738084,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11302&cate_no=48&display_group=1": {
+  "_t": 1797576797.076912,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11301&cate_no=48&display_group=1": {
+  "_t": 1797576797.0777605,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://everlineshop.com/events/ecc9db55-88b4-47b2-9a53-ce73428c102a": {
+  "_t": 1797576797.0479393,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "대면",
+   "영상통화"
+  ]
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11298&cate_no=48&display_group=1": {
+  "_t": 1797576798.414939,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11290&cate_no=48&display_group=1": {
+  "_t": 1797576798.4206374,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11291&cate_no=48&display_group=1": {
+  "_t": 1797576798.1464016,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=266437&board_no=1": {
+  "_t": 1797576798.7021732,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996407&num2=00000": {
+  "_t": 1797576799.2398543,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/11-one-day-video-call-event-1230-xlov엑스러브-3rd-mini-album-i-랜덤-ver/1322/category/69/display/1/": {
+  "_t": 1797576799.971569,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/custom-unit-video-call-event-1230-xlov엑스러브-3rd-mini-album-i-랜덤-ver/1321/category/69/display/1/": {
+  "_t": 1797576800.0086844,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/relay-video-call-event-1230-xlov엑스러브-3rd-mini-album-i-랜덤-ver/1320/category/69/display/1/": {
+  "_t": 1797576800.4013186,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/11-video-call-event-1230-xlov엑스러브-3rd-mini-album-i-랜덤-ver/1323/category/69/display/1/": {
+  "_t": 1797576799.8430917,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://hellolive.tv/ko/detail/1674": {
+  "_t": 1797576797.076912,
+  "_v": "2026-12-09e",
+  "event_date": "2027-01-06",
+  "seg_formats": [
+   "영상통화"
+  ],
+  "gone": false,
+  "start": "2026-12-18T15:00+09:00",
+  "end": "2026-12-20T23:59+09:00",
+  "winner": "2026-12-21T15:00+09:00",
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://hellolive.tv/ko/detail/1679": {
+  "_t": 1797576797.0758169,
+  "_v": "2026-12-09e",
+  "event_date": "2026-12-26",
+  "seg_formats": [
+   "대면"
+  ],
+  "gone": false,
+  "start": "2026-12-18T15:00+09:00",
+  "end": "2026-12-21T23:59+09:00",
+  "winner": "2026-12-22T15:00+09:00",
   "public": false,
   "venue": null,
   "last": false
