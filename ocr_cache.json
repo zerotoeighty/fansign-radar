@@ -470,7 +470,7 @@
   "venue": null
  },
  "https://dearmymuse.com/product/1220-13-스페셜-대면-이벤트-루시lucy-2027-seasons-greetings-our/6717/category/65/display/1/": {
-  "_t": 1796754091.8639388,
+  "_t": 1797594766.8925633,
   "_v": "2026-12-09e",
   "images": 4,
   "apply_start": "2026-11-26T15:00+09:00",
@@ -484,7 +484,7 @@
   "venue": null
  },
  "https://dearmymuse.com/product/1227-11-영상통화-팬사인회-원어스oneus-2027-seasons-greetings-sunlit-pharmacy/6719/category/65/display/1/": {
-  "_t": 1796757404.602596,
+  "_t": 1797594766.898978,
   "_v": "2026-12-09e",
   "images": 3,
   "apply_start": "2026-11-26T15:00+09:00",
@@ -499,7 +499,7 @@
   "venue": null
  },
  "https://dearmymuse.com/product/1227-대면-팬사인회-원어스oneus-2027-seasons-greetings-sunlit-pharmacy/6718/category/65/display/1/": {
-  "_t": 1796757404.612426,
+  "_t": 1797594766.90519,
   "_v": "2026-12-09e",
   "images": 3,
   "apply_start": "2026-11-26T15:00+09:00",
@@ -582,32 +582,6 @@
   "winner": "2026-11-30T11:00+09:00",
   "formats": [
    "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://withmuu.com/goods/event_sale.php?sno=1699&type=ing": {
-  "_t": 1796384546.2394803,
-  "images": 4,
-  "apply_start": "2026-11-27T18:00+09:00",
-  "apply_end": "2026-11-29T02:59+09:00",
-  "winner": "2026-11-30T11:00+09:00",
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://withmuu.com/goods/event_sale.php?sno=1700&type=ing": {
-  "_t": 1796384546.2444575,
-  "images": 3,
-  "apply_start": "2026-11-27T18:00+09:00",
-  "apply_end": "2026-11-29T23:59+09:00",
-  "winner": "2026-11-30T00:00+09:00",
-  "formats": [
-   "대면"
   ],
   "last": false,
   "public": false,
