@@ -188,7 +188,7 @@
   "last": false
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999758&num2=00000&number=237&lock=N": {
-  "_t": 1797543420.4384632,
+  "_t": 1797587105.6168466,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -648,7 +648,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996418&num2=00000": {
-  "_t": 1797543420.4384632,
+  "_t": 1797587105.6173441,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1749,6 +1749,17 @@
   "start": "2026-12-18T15:00+09:00",
   "end": "2026-12-21T23:59+09:00",
   "winner": "2026-12-22T15:00+09:00",
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996414&num2=00000": {
+  "_t": 1797587105.6173441,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
   "public": false,
   "venue": null,
   "last": false

@@ -1150,14 +1150,6 @@
   "public": false,
   "venue": null
  },
- "https://jumpupent.com/product/detail.html?product_no=11212&cate_no=48&display_group=1": {
-  "_t": 1796375969.5156138,
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1781&mari_mode=view@view": {
   "_t": 1797199895.7300968,
   "_v": "2026-12-09e",
@@ -3904,6 +3896,20 @@
   "apply_end": "2026-12-20T23:59+09:00",
   "winner": "2026-12-21T15:00+09:00",
   "event_date": "2026-12-29",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996414&num2=00000": {
+  "_t": 1797587974.3224626,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "apply_start": "2026-12-18T18:00+09:00",
+  "apply_end": "2026-12-20T17:59+09:00",
+  "winner": "2026-12-21T11:00+09:00",
   "formats": [
    "영상통화"
   ],
