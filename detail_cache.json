@@ -356,17 +356,6 @@
   "venue": null,
   "last": false
  },
- "https://store.frommyarti.com/bundle/31384": {
-  "_t": 1797341187.354717,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1788&mari_mode=view@view": {
   "_t": 1797457060.3252227,
   "_v": "2026-12-09e",
@@ -812,7 +801,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996425&num2=00000": {
-  "_t": 1797555154.9847634,
+  "_t": 1797601856.6718194,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
