@@ -513,16 +513,6 @@
   "public": false,
   "venue": null
  },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996443&num2=00000": {
-  "_t": 1796379797.0630262,
-  "images": 1,
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996442&num2=00000": {
   "_t": 1797360184.4726136,
   "_v": "2026-12-09e",
@@ -2732,7 +2722,7 @@
   "venue": null
  },
  "https://store.frommyarti.com/goods/73494": {
-  "_t": 1797501659.7866433,
+  "_t": 1797591344.8787942,
   "_v": "2026-12-09e",
   "images": 3,
   "event_date": "2026-12-14",
