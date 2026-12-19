@@ -2412,7 +2412,7 @@
   "venue": null
  },
  "https://everlineshop.com/events/aff132df-2124-4a7c-8606-124c1e1f15c2": {
-  "_t": 1797057763.1063936,
+  "_t": 1797663777.4157653,
   "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-12T15:00+09:00",
@@ -2427,7 +2427,7 @@
   "venue": null
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999757&num2=00000&number=238&lock=N": {
-  "_t": 1797057763.1144273,
+  "_t": 1797663777.4238086,
   "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-12-12T15:00+09:00",
@@ -2472,7 +2472,7 @@
   "venue": null
  },
  "https://everlineshop.com/events/2f002fa6-7e20-4e7b-83cd-74ab845b799b": {
-  "_t": 1797057763.1457367,
+  "_t": 1797663777.4336076,
   "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-12T00:00+09:00",
@@ -2487,10 +2487,10 @@
   "venue": null
  },
  "https://everlineshop.com/events/02db6a09-6516-4d8d-acc3-244e6c1c41ec": {
-  "_t": 1797057763.165633,
+  "_t": 1797663777.4733417,
   "_v": "2026-12-09e",
   "images": 2,
-  "apply_start": "2026-12-12T15:00+09:00",
+  "apply_start": "2026-12-12T00:00+09:00",
   "apply_end": "2026-12-14T23:59+09:00",
   "winner": "2026-12-15T17:00+09:00",
   "formats": [
@@ -2891,7 +2891,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1791&mari_mode=view@view": {
-  "_t": 1797573295.5810363,
+  "_t": 1797663777.4791305,
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
@@ -3238,7 +3238,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1793&mari_mode=view@view": {
-  "_t": 1797573295.5770113,
+  "_t": 1797663777.4336076,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
@@ -3626,7 +3626,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1819&mari_mode=view@view": {
-  "_t": 1797573295.5810363,
+  "_t": 1797663777.4771175,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
@@ -3635,7 +3635,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1818&mari_mode=view@view": {
-  "_t": 1797573295.5810363,
+  "_t": 1797663777.4771175,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
@@ -3674,7 +3674,7 @@
   "venue": null
  },
  "https://kr.ktown4u.com/eventinfo?eve_no=44705319&biz_no=967": {
-  "_t": 1797573295.604627,
+  "_t": 1797663777.5088,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
@@ -3899,6 +3899,116 @@
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11297&cate_no=48&display_group=1": {
+  "_t": 1797663777.4424393,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11296&cate_no=48&display_group=1": {
+  "_t": 1797663777.44945,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11295&cate_no=48&display_group=1": {
+  "_t": 1797663777.4554884,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11294&cate_no=48&display_group=1": {
+  "_t": 1797663777.4632826,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11304&cate_no=48&display_group=1": {
+  "_t": 1797663777.4753554,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11303&cate_no=48&display_group=1": {
+  "_t": 1797663777.4753554,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11309&cate_no=48&display_group=1": {
+  "_t": 1797663777.4753554,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11308&cate_no=48&display_group=1": {
+  "_t": 1797663777.4771175,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/fan-sign-event-0102-whib-휘브-the-2nd-mini-album-cherry-pie-random-ver/1325/category/69/display/1/": {
+  "_t": 1797663777.492959,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-19T15:00+09:00",
+  "apply_end": "2026-12-21T23:59+09:00",
+  "winner": "2026-12-22T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/11-video-call-event-0102-whib-휘브-the-2nd-mini-album-cherry-pie-random-/1324/category/69/display/1/": {
+  "_t": 1797663777.5070384,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-19T15:00+09:00",
+  "apply_end": "2026-12-21T23:59+09:00",
+  "winner": "2026-12-22T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
   "last": false,
   "public": false,
   "venue": null
