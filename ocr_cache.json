@@ -3872,5 +3872,17 @@
   "last": false,
   "public": false,
   "venue": null
+ },
+ "https://beatroad.co.kr/product/팬이벤트-에이댑-adap-1st-mini-album-all-dreams-are-possible-발매기념-group-video-/12145/category/150/display/1/": {
+  "_t": 1797652515.0569215,
+  "_v": "2026-12-09e",
+  "images": 4,
+  "event_date": "2026-12-29",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
  }
 }
