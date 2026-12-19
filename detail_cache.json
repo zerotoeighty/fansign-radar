@@ -65,17 +65,6 @@
   "venue": null,
   "last": false
  },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11630/": {
-  "_t": 1797384401.9524913,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://dearmymuse.com/product/1220-13-스페셜-대면-이벤트-루시lucy-2027-seasons-greetings-our/6717/category/65/display/1/": {
   "_t": 1797611749.853827,
   "_v": "2026-12-09e",
@@ -189,17 +178,6 @@
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999758&num2=00000&number=237&lock=N": {
   "_t": 1797633082.7480595,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://sound-wave.co.kr/board/free/read.html?no=263140&board_no=1": {
-  "_t": 1797384399.235474,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -336,18 +314,6 @@
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996423&num2=00000": {
   "_t": 1797615303.8829012,
   "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1785&mari_mode=view@view": {
-  "_t": 1797384399.251297,
-  "_v": "2026-12-09e",
-  "event_date": "2026-12-19",
   "gone": false,
   "start": null,
   "end": null,
@@ -778,7 +744,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996425&num2=00000": {
-  "_t": 1797601856.6718194,
+  "_t": 1797645098.7457807,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
