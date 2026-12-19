@@ -558,7 +558,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1804&mari_mode=view@view": {
-  "_t": 1797457060.0883172,
+  "_t": 1797693983.4414375,
   "_v": "2026-12-09e",
   "event_date": "2027-01-02",
   "seg_formats": [
@@ -587,7 +587,7 @@
   ]
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1800&mari_mode=view@view": {
-  "_t": 1797546832.5542922,
+  "_t": 1797693983.4414375,
   "_v": "2026-12-09e",
   "event_date": "2026-12-27",
   "gone": false,
@@ -610,7 +610,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1801&mari_mode=view@view": {
-  "_t": 1797546833.2826538,
+  "_t": 1797693983.4414375,
   "_v": "2026-12-09e",
   "event_date": "2026-12-27",
   "gone": false,
@@ -689,18 +689,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996425&num2=00000": {
-  "_t": 1797645098.7457807,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://sound-wave.co.kr/board/free/read.html?no=263389&board_no=1": {
-  "_t": 1797432580.9696326,
+  "_t": 1797693983.4434574,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
