@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-19T13:37+09:00",
- "took_seconds": 67.9,
+ "checked_at": "2026-12-19T14:33+09:00",
+ "took_seconds": 873.6,
  "events": [
   {
    "id": "d9fc4651968e",
@@ -1017,32 +1017,6 @@
    "first_seen": "base@2026-11-25T06:07+09:00"
   },
   {
-   "id": "f7ac8839b071",
-   "store": "점프업이엔티",
-   "artist": "ARTMS (아르테미스)",
-   "title": "ARTMS <Hyper-Ego> MEET&CALL EVENT",
-   "url": "https://x.com/JumpUp_ent/status/2130542972022505732",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-24",
-   "apply_start": null,
-   "apply_end": "2026-12-11T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2130542972022505732",
-   "status": "closed",
-   "artist_raw": "ARTMS",
-   "first_seen": "base@2026-12-12T00:25+09:00"
-  },
-  {
    "id": "2e181832efb7",
    "store": "애플뮤직",
    "artist": "LUN8 (루네이트)",
@@ -2005,6 +1979,56 @@
    "status": "open",
    "artist_raw": "idntt (아이덴티티)",
    "first_seen": "2026-12-18T15:52+09:00"
+  },
+  {
+   "id": "510b7e4356f6",
+   "store": "점프업이엔티",
+   "artist": "LUN8 (루네이트)",
+   "title": "[12/27 1:1 영상통화 EVENT] 루네이트 (LUN8) - 4TH MINI ALBUM [Off the Grid] (ON Ver. / OFF Ver.)",
+   "url": "https://jumpupent.com/product/detail.html?product_no=11279&cate_no=48&display_group=1",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-27",
+   "apply_start": null,
+   "apply_end": "2026-12-21T11:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2134151746242969994",
+   "status": "open",
+   "artist_raw": "루네이트 (LUN8)",
+   "first_seen": "2026-12-19T14:33+09:00"
+  },
+  {
+   "id": "17f3d5d53b26",
+   "store": "점프업이엔티",
+   "artist": "LUN8 (루네이트)",
+   "title": "[12/27 대면 EVENT] 루네이트 (LUN8) - 4TH MINI ALBUM [Off the Grid] (ON Ver. / OFF Ver.)",
+   "url": "https://jumpupent.com/product/detail.html?product_no=11278&cate_no=48&display_group=1",
+   "formats": [
+    "대면"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-27",
+   "apply_start": null,
+   "apply_end": "2026-12-21T11:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2134151746242969994",
+   "status": "open",
+   "artist_raw": "루네이트 (LUN8)",
+   "first_seen": "2026-12-19T14:33+09:00"
   },
   {
    "id": "41dece620f3f",
@@ -3401,7 +3425,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.4,
+   "seconds": 1.7,
    "status": "ok",
    "found": 11,
    "fansign": 5,
@@ -3411,7 +3435,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.5,
+   "seconds": 1.7,
    "status": "ok",
    "found": 4,
    "fansign": 1,
@@ -3421,7 +3445,7 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 36.2,
+   "seconds": 35.4,
    "status": "ok",
    "found": 35,
    "fansign": 13,
@@ -3431,7 +3455,7 @@
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 1.5,
+   "seconds": 1.6,
    "status": "ok",
    "found": 10,
    "fansign": 9,
@@ -3441,7 +3465,7 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 27.1,
+   "seconds": 28.2,
    "status": "ok",
    "found": 68,
    "fansign": 43,
@@ -3463,10 +3487,10 @@
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
    "seconds": 1.4,
    "status": "ok",
-   "found": 12,
-   "fansign": 7,
+   "found": 15,
+   "fansign": 9,
    "empty_ok": false,
-   "count": 18
+   "count": 19
   },
   {
    "store": "사운드웨이브",
@@ -3491,7 +3515,7 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 1.2,
+   "seconds": 1.1,
    "status": "ok",
    "found": 11,
    "fansign": 9,
@@ -3501,7 +3525,7 @@
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 2.0,
+   "seconds": 1.9,
    "status": "ok",
    "found": 46,
    "fansign": 20,
@@ -3521,7 +3545,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 0.5,
+   "seconds": 1.0,
    "status": "ok",
    "found": 19,
    "fansign": 2,
@@ -3531,7 +3555,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 2.3,
+   "seconds": 2.1,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -3541,7 +3565,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 1.9,
+   "seconds": 2.8,
    "status": "ok",
    "found": 7,
    "fansign": 6,
@@ -3551,7 +3575,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 37.0,
+   "seconds": 27.4,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -3561,7 +3585,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 2.3,
+   "seconds": 3.7,
    "status": "empty",
    "found": 311,
    "fansign": 0,
@@ -3571,7 +3595,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 1.9,
+   "seconds": 2.9,
    "status": "ok",
    "found": 17,
    "fansign": 14,
@@ -3581,7 +3605,7 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 17.7,
+   "seconds": 20.0,
    "status": "ok",
    "found": 11,
    "fansign": 11,
