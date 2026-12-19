@@ -311,30 +311,6 @@
   "venue": null,
   "last": false
  },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1788&mari_mode=view@view": {
-  "_t": 1797457060.3252227,
-  "_v": "2026-12-09e",
-  "event_date": "2026-12-24",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1787&mari_mode=view@view": {
-  "_t": 1797457060.3450868,
-  "_v": "2026-12-09e",
-  "event_date": "2026-12-24",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://everlineshop.com/events/e6b3cb7e-2e46-49fa-af02-7dc91bba0ef7": {
   "_t": 1797561969.453642,
   "_v": "2026-12-09e",
@@ -536,7 +512,7 @@
   "last": false
  },
  "https://kr.ktown4u.com/eventinfo?eve_no=44703670&biz_no=967": {
-  "_t": 1797672931.3849998,
+  "_t": 1797719177.3714387,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -621,42 +597,8 @@
   "venue": null,
   "last": false
  },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1803&mari_mode=view@view": {
-  "_t": 1797457060.2742352,
-  "_v": "2026-12-09e",
-  "event_date": "2027-01-02",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12011/": {
   "_t": 1797680479.404482,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998921&num2=00000&number=694&lock=N": {
-  "_t": 1797457057.449088,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998922&num2=00000&number=693&lock=N": {
-  "_t": 1797457057.449088,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -726,7 +668,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1790&mari_mode=view@view": {
-  "_t": 1797672931.3849998,
+  "_t": 1797719177.3714387,
   "_v": "2026-12-09e",
   "event_date": "2026-12-27",
   "gone": false,
@@ -1009,7 +951,7 @@
   ]
  },
  "https://everlineshop.com/events/a532e2f4-f2ee-42b0-806e-65a72413f5ce": {
-  "_t": 1797672931.3809814,
+  "_t": 1797719177.367783,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1090,7 +1032,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=265620&board_no=1": {
-  "_t": 1797672931.3849998,
+  "_t": 1797719177.369299,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1101,7 +1043,7 @@
   "last": false
  },
  "https://store.frommyarti.com/bundle/31420": {
-  "_t": 1797672931.3870063,
+  "_t": 1797719177.3714387,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1262,7 +1204,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=265357&board_no=1": {
-  "_t": 1797672931.3849998,
+  "_t": 1797719177.3710394,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
