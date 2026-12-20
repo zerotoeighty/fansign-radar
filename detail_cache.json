@@ -278,17 +278,6 @@
   "venue": null,
   "last": false
  },
- "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998923&num2=00000&number=692&lock=N": {
-  "_t": 1797475445.6205633,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996422&num2=00000": {
   "_t": 1797708744.4297535,
   "_v": "2026-12-09e",
@@ -534,7 +523,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1804&mari_mode=view@view": {
-  "_t": 1797693983.4414375,
+  "_t": 1797737937.078442,
   "_v": "2026-12-09e",
   "event_date": "2027-01-02",
   "seg_formats": [
@@ -563,7 +552,7 @@
   ]
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1800&mari_mode=view@view": {
-  "_t": 1797693983.4414375,
+  "_t": 1797737937.078442,
   "_v": "2026-12-09e",
   "event_date": "2026-12-27",
   "gone": false,
@@ -586,7 +575,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1801&mari_mode=view@view": {
-  "_t": 1797693983.4414375,
+  "_t": 1797737937.078442,
   "_v": "2026-12-09e",
   "event_date": "2026-12-27",
   "gone": false,
@@ -631,7 +620,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996425&num2=00000": {
-  "_t": 1797693983.4434574,
+  "_t": 1797737938.3134758,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1689,6 +1678,39 @@
  },
  "https://starlikemusic.com/product/11-video-call-event-0102-whib-휘브-the-2nd-mini-album-cherry-pie-random-/1324/category/69/display/1/": {
   "_t": 1797708746.8488297,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996405&num2=00000": {
+  "_t": 1797737937.0804558,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996406&num2=00000": {
+  "_t": 1797737937.0804558,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=266974&board_no=1": {
+  "_t": 1797737937.0764294,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
