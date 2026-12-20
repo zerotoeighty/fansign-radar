@@ -1168,22 +1168,6 @@
   "public": false,
   "venue": null
  },
- "https://jumpupent.com/product/detail.html?product_no=11200&cate_no=48&display_group=1": {
-  "_t": 1796534070.4922729,
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11199&cate_no=48&display_group=1": {
-  "_t": 1796534070.4942994,
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/11809/": {
   "_t": 1797608891.7992723,
   "_v": "2026-12-09e",
@@ -4005,6 +3989,18 @@
    "영상통화"
   ],
   "last": true,
+  "public": false,
+  "venue": null
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/12102/": {
+  "_t": 1797745658.003402,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
   "public": false,
   "venue": null
  }
