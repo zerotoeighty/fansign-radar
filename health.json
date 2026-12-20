@@ -20,8 +20,8 @@
   "alerted": false
  },
  "메이크스타": {
-  "fails": 2,
-  "alerted": false,
+  "fails": 3,
+  "alerted": true,
   "last": "HTTPError: 403 Client Error: Forbidden for url: https://new-commerce-api.makestar.com/v2/commerce/product_event/events/?saleStatus=ON_SALE&size=100"
  },
  "점프업이엔티": {
@@ -116,7 +116,7 @@
   "alerted": false
  },
  "_empty:헬로라이브": {
-  "since": null,
+  "since": "2026-12-20T18:33+09:00",
   "alerted": false
  },
  "_odd:뮤직아트": {
