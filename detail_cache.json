@@ -474,21 +474,6 @@
   "venue": null,
   "last": false
  },
- "https://hellolive.tv/ko/detail/1656": {
-  "_t": 1797507450.9063628,
-  "_v": "2026-12-09e",
-  "event_date": "2026-12-20",
-  "seg_formats": [
-   "대면"
-  ],
-  "gone": false,
-  "start": "2026-12-12T15:00+09:00",
-  "end": "2026-12-14T23:59+09:00",
-  "winner": "2026-12-15T15:00+09:00",
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996419&num2=00000": {
   "_t": 1797683199.4387455,
   "_v": "2026-12-09e",
@@ -538,7 +523,7 @@
   "last": false
  },
  "https://everlineshop.com/events/444f21ad-e0ae-451a-b853-786b0f755a54": {
-  "_t": 1797726384.0320706,
+  "_t": 1797769584.382852,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -598,7 +583,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=263476&board_no=1": {
-  "_t": 1797726384.0388837,
+  "_t": 1797769584.3878736,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -658,7 +643,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=264999&board_no=1": {
-  "_t": 1797726384.0368686,
+  "_t": 1797769584.386881,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -669,7 +654,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=264353&board_no=1": {
-  "_t": 1797726384.0373132,
+  "_t": 1797769584.386881,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -843,7 +828,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=265356&board_no=1": {
-  "_t": 1797726384.0352914,
+  "_t": 1797769584.386881,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
