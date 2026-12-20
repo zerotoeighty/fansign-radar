@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-21T03:44+09:00",
- "took_seconds": 93.5,
+ "checked_at": "2026-12-21T04:37+09:00",
+ "took_seconds": 71.0,
  "events": [
   {
    "id": "80d3a002042a",
@@ -77,6 +77,31 @@
    "status": "closed",
    "artist_raw": "CRAVITY",
    "first_seen": "2026-12-14T12:25+09:00"
+  },
+  {
+   "id": "6e18f9a0470c",
+   "store": "점프업이엔티",
+   "artist": "idntt (아이덴티티)",
+   "title": "idntt <itsnotover> VIDEO CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2131992516862095533",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-22",
+   "apply_start": null,
+   "apply_end": "2026-12-16T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2131992516862095533",
+   "status": "closed",
+   "artist_raw": "idntt",
+   "first_seen": "base@2026-12-17T00:39+09:00"
   },
   {
    "id": "8dbfbf9ab903",
@@ -546,6 +571,32 @@
    "status": "closed",
    "artist_raw": "CLOSE YOUR EYES",
    "first_seen": "2026-12-09T15:25+09:00"
+  },
+  {
+   "id": "079b4d71fd63",
+   "store": "점프업이엔티",
+   "artist": "LUN8 (루네이트)",
+   "title": "LUN8(루네이트) - 4TH MINI ALBUM [Off the Grid] MEET&CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2132387190776942713",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2026-12-25",
+   "apply_start": null,
+   "apply_end": "2026-12-14T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2132387190776942713",
+   "status": "closed",
+   "artist_raw": "LUN8(루네이트)",
+   "first_seen": "base@2026-12-15T01:25+09:00"
   },
   {
    "id": "c83c306cc8e5",
@@ -2871,7 +2922,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.1,
+   "seconds": 1.4,
    "status": "ok",
    "found": 12,
    "fansign": 11,
@@ -2881,7 +2932,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.1,
+   "seconds": 1.3,
    "status": "ok",
    "found": 11,
    "fansign": 5,
@@ -2891,7 +2942,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.3,
+   "seconds": 1.4,
    "status": "ok",
    "found": 4,
    "fansign": 1,
@@ -2901,7 +2952,7 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 26.0,
+   "seconds": 33.9,
    "status": "ok",
    "found": 33,
    "fansign": 9,
@@ -2921,7 +2972,7 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 15.8,
+   "seconds": 26.4,
    "status": "ok",
    "found": 66,
    "fansign": 42,
@@ -2940,17 +2991,17 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.3,
+   "seconds": 1.4,
    "status": "ok",
    "found": 17,
    "fansign": 11,
    "empty_ok": false,
-   "count": 17
+   "count": 19
   },
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.2,
+   "seconds": 1.5,
    "status": "ok",
    "found": 15,
    "fansign": 8,
@@ -2960,7 +3011,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.2,
+   "seconds": 1.4,
    "status": "ok",
    "found": 12,
    "fansign": 12,
@@ -2970,7 +3021,7 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 1.0,
+   "seconds": 1.1,
    "status": "ok",
    "found": 11,
    "fansign": 9,
@@ -2980,7 +3031,7 @@
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.4,
+   "seconds": 1.5,
    "status": "ok",
    "found": 49,
    "fansign": 23,
@@ -2990,7 +3041,7 @@
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.5,
+   "seconds": 1.4,
    "status": "ok",
    "found": 20,
    "fansign": 10,
@@ -3010,7 +3061,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 1.5,
+   "seconds": 2.2,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -3020,7 +3071,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 1.3,
+   "seconds": 2.2,
    "status": "ok",
    "found": 6,
    "fansign": 4,
@@ -3030,7 +3081,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 20.5,
+   "seconds": 26.2,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -3050,7 +3101,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 1.4,
+   "seconds": 2.9,
    "status": "ok",
    "found": 17,
    "fansign": 14,
@@ -3060,7 +3111,7 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 39.5,
+   "seconds": 24.5,
    "status": "ok",
    "found": 7,
    "fansign": 7,
