@@ -98,28 +98,6 @@
   "venue": null,
   "last": false
  },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996442&num2=00000": {
-  "_t": 1797518785.1572022,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996441&num2=00000": {
-  "_t": 1797518785.1453645,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996437&num2=00000": {
   "_t": 1797756035.696507,
   "_v": "2026-12-09e",
@@ -187,17 +165,6 @@
   "venue": null,
   "last": false
  },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11896/": {
-  "_t": 1797518786.2122424,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://everlineshop.com/events/7303e64e-ffcc-4ab9-9b4b-77d357f5809a": {
   "_t": 1797565533.0048943,
   "_v": "2026-12-09e",
@@ -247,17 +214,6 @@
  },
  "https://m2urecord.com/article/m2u-event/1/11119/": {
   "_t": 1797655101.8170295,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://m2urecord.com/article/m2u-event/1/11114/": {
-  "_t": 1797518783.876218,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -362,20 +318,6 @@
   "public": false,
   "venue": null,
   "last": false
- },
- "https://everlineshop.com/events/340305b2-ac91-4981-8c1c-2f612674a423": {
-  "_t": 1797518783.8425293,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false,
-  "formats": [
-   "영상통화"
-  ]
  },
  "https://hellolive.tv/ko/detail/1665": {
   "_t": 1797753004.965296,
@@ -1071,7 +1013,7 @@
   "last": false
  },
  "https://starlikemusic.com/product/11-video-call-event-1228-정대현jung-dae-hyun-the-2nd-mini-album-puzzlove-/1317/category/69/display/1/": {
-  "_t": 1797619388.8179212,
+  "_t": 1797780916.616687,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1508,6 +1450,42 @@
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996404&num2=00000": {
   "_t": 1797756034.2307985,
   "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1788&mari_mode=view@view": {
+  "_t": 1797780916.616687,
+  "_v": "2026-12-09e",
+  "event_date": "2026-12-24",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1787&mari_mode=view@view": {
+  "_t": 1797780916.616687,
+  "_v": "2026-12-09e",
+  "event_date": "2026-12-24",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1803&mari_mode=view@view": {
+  "_t": 1797780916.6146739,
+  "_v": "2026-12-09e",
+  "event_date": "2027-01-02",
   "gone": false,
   "start": null,
   "end": null,
