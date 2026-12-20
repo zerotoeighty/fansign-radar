@@ -8,9 +8,8 @@
   "alerted": false
  },
  "헬로라이브": {
-  "fails": 1,
-  "alerted": false,
-  "last": "목록 구조를 못 찾았어요 (사이트가 바뀌었을 수 있어요)"
+  "fails": 0,
+  "alerted": false
  },
  "뮤직아트": {
   "fails": 0,
@@ -21,7 +20,7 @@
   "alerted": false
  },
  "메이크스타": {
-  "fails": 18,
+  "fails": 19,
   "alerted": true,
   "last": "HTTPError: 403 Client Error: Forbidden for url: https://new-commerce-api.makestar.com/v2/commerce/product_event/events/?saleStatus=ON_SALE&size=100"
  },
