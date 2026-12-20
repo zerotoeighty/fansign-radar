@@ -1086,17 +1086,6 @@
   "venue": null,
   "last": false
  },
- "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998919&num2=00000&number=696&lock=N": {
-  "_t": 1797486109.1024554,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1816&mari_mode=view@view": {
   "_t": 1797712238.919107,
   "_v": "2026-12-09e",
@@ -1540,7 +1529,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11278&cate_no=48&display_group=1": {
-  "_t": 1797704781.6221135,
+  "_t": 1797749299.960601,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1551,7 +1540,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11279&cate_no=48&display_group=1": {
-  "_t": 1797704781.6221135,
+  "_t": 1797749299.960601,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1722,6 +1711,17 @@
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12102/": {
   "_t": 1797744883.3918803,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://store.frommyarti.com/bundle/31453": {
+  "_t": 1797749299.961775,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,

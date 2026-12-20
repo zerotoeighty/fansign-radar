@@ -3164,7 +3164,7 @@
   "venue": null
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12064/": {
-  "_t": 1797659272.7332242,
+  "_t": 1797750109.9873114,
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
@@ -4000,6 +4000,19 @@
    "대면",
    "영상통화"
   ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://store.frommyarti.com/bundle/31453": {
+  "_t": 1797750109.9853003,
+  "_v": "2026-12-09e",
+  "images": 4,
+  "apply_start": "2026-12-20T15:00+09:00",
+  "apply_end": "2026-12-22T11:59+09:00",
+  "winner": "2026-12-23T16:00+09:00",
+  "event_date": "2027-01-03",
+  "formats": [],
   "last": false,
   "public": false,
   "venue": null
