@@ -2281,3 +2281,17 @@
 [12-20 16:01:44]   한국어 OCR: installed (767초)
 [12-20 16:01:49]   이미지 일정: 새로 2건 읽어 0건 찾음 (이미지 6장, 781초), 저장된 결과 104건
 [12-20 16:01:50] 수집 끝: 팬싸 135건, 새 공지 1건, 846.2초
+[12-20 16:48:06] 서버 수집 시작 (에버라인은 워커 경유)
+[12-20 16:48:07]   알림 설정: TELEGRAM_TOKEN 있음, SUBS_KEY 있음, 봇 구독자 1명, 봇 @fansign_radar_bot
+[12-20 16:50:04]   뮤직아트: error ConnectTimeout: HTTPSConnectionPool(host='musicart.kr', port=443): Max retries exceeded with url: /m/board.html?code=musicart_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='musicart.kr',
+[12-20 16:50:04]   메이크스타: error HTTPError: 403 Client Error: Forbidden for url: https://new-commerce-api.makestar.com/v2/commerce/product_event/events/?saleStatus=ON_SALE&size=100
+[12-20 16:50:04]   케이팝투게더: error ConnectTimeout: HTTPSConnectionPool(host='www.kpop2gether.com', port=443): Max retries exceeded with url: /board/board.html?code=912enter_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='w
+[12-20 16:50:04]   애플뮤직: error ConnectTimeout: HTTPSConnectionPool(host='applemusic.co.kr', port=443): Max retries exceeded with url: /board/board.html?code=applemusic_board2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ap
+[12-20 16:50:04]   블루드림미디어: error ConnectTimeout: HTTPSConnectionPool(host='thebdm.co.kr', port=443): Max retries exceeded with url: /shop/shopbrand.html?xcode=003&type=N&mcode=001 (Caused by ConnectTimeoutError(<HTTPSConnection(host=
+[12-20 16:50:04]   접속 실패 판매처 메이크스타, 뮤직아트, 블루드림미디어, 애플뮤직, 케이팝투게더: 직전 결과 33건 유지
+[12-20 16:50:40]   이미지 일정: 저장된 결과 84건 사용, 새로 읽을 공지 26건은 알림 뒤에
+[12-20 16:50:40]   X 예비 경로(공식 API) 키: 있음
+[12-20 16:51:01]   X 공지: 응모 기간 31건 채움, X에만 있는 팬싸 29건 추가
+[12-20 17:02:32]   한국어 OCR: installed (685초)
+[12-20 17:02:35]   이미지 일정: 새로 5건 읽어 0건 찾음 (이미지 5장, 694초), 저장된 결과 101건
+[12-20 17:02:35] 수집 끝: 팬싸 135건, 새 공지 0건, 868.7초
