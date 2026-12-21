@@ -412,12 +412,13 @@ export default {
     }
     // 수집 서버 → 구독 목록
     // 에버라인 대신 받기: 에버라인이 GitHub 서버(미국 MS 클라우드) IP를 막아서, 수집 서버가 이 워커를 거쳐 받는다.
-    // 비밀 키 필수, 에버라인 주소만 허용.
+    // 메이크스타 API도 2026-12-20부터 GitHub 서버 IP에 403 → 같은 길로 받는다.
+    // 비밀 키 필수, 에버라인·메이크스타 주소만 허용.
     if (url.pathname === "/fetch") {
       if (!keyOk(req, env)) return new Response("forbidden", { status: 403 });
       let target;
       try { target = new URL(url.searchParams.get("url") || ""); } catch { return new Response("bad url", { status: 400 }); }
-      if (target.protocol !== "https:" || !/(^|\.)everlineshop\.com$/.test(target.hostname)) return new Response("host not allowed", { status: 403 });
+      if (target.protocol !== "https:" || !/(^|\.)(everlineshop|makestar)\.com$/.test(target.hostname)) return new Response("host not allowed", { status: 403 });
       // 에버라인이 응답을 안 주면 무한정 기다리지 않게 25초에서 끊음 (2026-12-01 ReadTimeout 연속)
       const colo = (req.cf && req.cf.colo) || "";
       const t0 = Date.now();
