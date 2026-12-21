@@ -2167,3 +2167,15 @@
 [12-22 05:38:42]   X 공지: 응모 기간 22건 채움, X에만 있는 팬싸 36건 추가
 [12-22 05:38:42]   이미지 일정: 저장된 결과 98건 사용
 [12-22 05:38:42] 수집 끝: 팬싸 119건, 새 공지 0건, 51.9초
+[12-22 06:37:42] 서버 수집 시작 (에버라인은 워커 경유)
+[12-22 06:37:44]   알림 설정: TELEGRAM_TOKEN 있음, SUBS_KEY 있음, 봇 구독자 1명, 봇 @fansign_radar_bot
+[12-22 06:39:40]   뮤직아트: error ConnectTimeout: HTTPSConnectionPool(host='musicart.kr', port=443): Max retries exceeded with url: /m/board.html?code=musicart_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='musicart.kr',
+[12-22 06:39:40]   케이팝투게더: error ConnectTimeout: HTTPSConnectionPool(host='www.kpop2gether.com', port=443): Max retries exceeded with url: /board/board.html?code=912enter_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='w
+[12-22 06:39:40]   애플뮤직: error ConnectTimeout: HTTPSConnectionPool(host='applemusic.co.kr', port=443): Max retries exceeded with url: /board/board.html?code=applemusic_board2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ap
+[12-22 06:39:40]   블루드림미디어: error ConnectTimeout: HTTPSConnectionPool(host='thebdm.co.kr', port=443): Max retries exceeded with url: /shop/shopbrand.html?xcode=003&type=N&mcode=001 (Caused by ConnectTimeoutError(<HTTPSConnection(host=
+[12-22 06:39:40]   접속 실패 판매처 뮤직아트, 블루드림미디어, 스타라이크뮤직, 애플뮤직, 케이팝투게더: 직전 결과 26건 유지
+[12-22 06:39:47]   이미지 일정: 저장된 결과 93건 사용, 새로 읽을 공지 9건은 알림 뒤에
+[12-22 06:39:47]   X 예비 경로(공식 API) 키: 있음
+[12-22 06:40:02]   X 공지: 응모 기간 22건 채움, X에만 있는 팬싸 36건 추가
+[12-22 06:40:02]   이미지 일정: 저장된 결과 98건 사용
+[12-22 06:40:02] 수집 끝: 팬싸 119건, 새 공지 0건, 139.6초
