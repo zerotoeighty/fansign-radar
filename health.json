@@ -20,9 +20,8 @@
   "alerted": false
  },
  "메이크스타": {
-  "fails": 25,
-  "alerted": true,
-  "last": "HTTPError: 403 Client Error: Forbidden for url: https://new-commerce-api.makestar.com/v2/commerce/product_event/events/?saleStatus=ON_SALE&size=100"
+  "fails": 0,
+  "alerted": false
  },
  "점프업이엔티": {
   "fails": 0,
