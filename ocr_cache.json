@@ -4025,5 +4025,20 @@
   "last": false,
   "public": false,
   "venue": null
+ },
+ "https://whosfanstore.com/products/0314-%EB%8B%A8%EC%B2%B4-%EC%98%81%EC%83%81%ED%86%B5%ED%99%94-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-dragon-pony-%EB%93%9C%EB%9E%98%EA%B3%A4%ED%8F%AC%EB%8B%88-ep-run-run-run-red-ver-black-ver": {
+  "_t": 1797829959.014154,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-03-04T15:00+09:00",
+  "apply_end": "2026-03-07T23:59+09:00",
+  "winner": "2026-03-09T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
  }
 }
