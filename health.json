@@ -20,7 +20,7 @@
   "alerted": false
  },
  "메이크스타": {
-  "fails": 22,
+  "fails": 23,
   "alerted": true,
   "last": "HTTPError: 403 Client Error: Forbidden for url: https://new-commerce-api.makestar.com/v2/commerce/product_event/events/?saleStatus=ON_SALE&size=100"
  },
@@ -65,9 +65,8 @@
   "alerted": false
  },
  "알라딘": {
-  "fails": 2,
-  "alerted": false,
-  "last": "HTTPError: 403 Client Error: Forbidden for url: https://www.aladin.co.kr/events/wevent_main_music.aspx"
+  "fails": 0,
+  "alerted": false
  },
  "에버라인": {
   "fails": 0,

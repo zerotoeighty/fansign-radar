@@ -165,20 +165,6 @@
   "venue": null,
   "last": false
  },
- "https://everlineshop.com/events/7303e64e-ffcc-4ab9-9b4b-77d357f5809a": {
-  "_t": 1797565533.0048943,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false,
-  "formats": [
-   "영상통화"
-  ]
- },
  "https://m2urecord.com/article/m2u-event/1/11151/": {
   "_t": 1797788938.6871698,
   "_v": "2026-12-09e",
@@ -192,17 +178,6 @@
  },
  "https://m2urecord.com/article/m2u-event/1/11148/": {
   "_t": 1797788938.6871698,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://m2urecord.com/article/m2u-event/1/11145/": {
-  "_t": 1797565533.009187,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1285,7 +1260,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11304&cate_no=48&display_group=1": {
-  "_t": 1797753007.3981917,
+  "_t": 1797825275.1495543,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1318,7 +1293,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11303&cate_no=48&display_group=1": {
-  "_t": 1797753008.917791,
+  "_t": 1797825275.1495543,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1444,7 +1419,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1788&mari_mode=view@view": {
-  "_t": 1797780916.616687,
+  "_t": 1797825275.1495543,
   "_v": "2026-12-09e",
   "event_date": "2026-12-24",
   "gone": false,
@@ -1456,7 +1431,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1787&mari_mode=view@view": {
-  "_t": 1797780916.616687,
+  "_t": 1797825275.1748974,
   "_v": "2026-12-09e",
   "event_date": "2026-12-24",
   "gone": false,
@@ -1468,9 +1443,31 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1803&mari_mode=view@view": {
-  "_t": 1797780916.6146739,
+  "_t": 1797825275.1495543,
   "_v": "2026-12-09e",
   "event_date": "2027-01-02",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996402&num2=00000": {
+  "_t": 1797825276.2948785,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999755&num2=00000&number=240&lock=N": {
+  "_t": 1797825275.1769066,
+  "_v": "2026-12-09e",
   "gone": false,
   "start": null,
   "end": null,
