@@ -999,30 +999,6 @@
   "public": false,
   "venue": null
  },
- "https://jumpupent.com/product/detail.html?product_no=11211&cate_no=48&display_group=1": {
-  "_t": 1796643726.5925086,
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11210&cate_no=48&display_group=1": {
-  "_t": 1796643726.594528,
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11207&cate_no=48&display_group=1": {
-  "_t": 1796643726.594528,
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996431&num2=00000": {
   "_t": 1796754091.603968,
   "_v": "2026-12-09e",
@@ -2540,7 +2516,7 @@
   "venue": null
  },
  "https://store.frommyarti.com/goods/73494": {
-  "_t": 1797770395.0544794,
+  "_t": 1797858540.4920192,
   "_v": "2026-12-09e",
   "images": 3,
   "event_date": "2026-12-14",
