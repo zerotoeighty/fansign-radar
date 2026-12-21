@@ -2527,7 +2527,7 @@
   "venue": null
  },
  "https://everlineshop.com/events/444f21ad-e0ae-451a-b853-786b0f755a54": {
-  "_t": 1797226867.9386635,
+  "_t": 1797833266.9699676,
   "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-14T14:00+09:00",
@@ -4033,6 +4033,119 @@
   "apply_start": "2026-03-04T15:00+09:00",
   "apply_end": "2026-03-07T23:59+09:00",
   "winner": "2026-03-09T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://beatroad.co.kr/product/팬이벤트-yuhz-유어즈-1st-ep-b-발매기념-group-video-call-event-3차-응모-b-ver/12165/category/150/display/1/": {
+  "_t": 1797833266.940591,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "event_date": "2026-12-27",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://beatroad.co.kr/product/팬이벤트-yuhz-유어즈-1st-ep-b-발매기념-fan-sign-event-3차-응모-b-ver/12163/category/150/display/1/": {
+  "_t": 1797833266.946314,
+  "_v": "2026-12-09e",
+  "images": 5,
+  "event_date": "2026-12-27",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=266861&board_no=1": {
+  "_t": 1797833266.9523404,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "apply_start": "2026-12-21T14:00+09:00",
+  "apply_end": "2026-12-23T23:59+09:00",
+  "winner": "2026-12-24T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996401&num2=00000": {
+  "_t": 1797833266.9579246,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-21T14:00+09:00",
+  "apply_end": "2026-12-23T23:59+09:00",
+  "winner": "2026-12-24T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/4d633f79-f304-4bfa-8b5d-d53d917e9918": {
+  "_t": 1797833266.961938,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2026-12-21T00:00+09:00",
+  "apply_end": "2026-12-23T23:59+09:00",
+  "winner": "2026-12-24T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1810&mari_mode=view@view": {
+  "_t": 1797833266.9639473,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1809&mari_mode=view@view": {
+  "_t": 1797833266.9639473,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/12137/": {
+  "_t": 1797833266.973727,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://1stmusic.co.kr/article/팬사인회-공지/1002/12149/": {
+  "_t": 1797833266.9797473,
+  "_v": "2026-12-09e",
+  "images": 2,
   "formats": [
    "대면",
    "영상통화"
