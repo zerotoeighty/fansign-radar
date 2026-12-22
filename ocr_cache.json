@@ -4242,5 +4242,66 @@
   "last": false,
   "public": false,
   "venue": null
+ },
+ "https://m2urecord.com/article/m2u-event/1/11151/": {
+  "_t": 1797962253.4689238,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2026-11-05T12:00+09:00",
+  "apply_end": "2026-11-08T23:59+09:00",
+  "winner": "2026-11-11T15:00+09:00",
+  "event_date": "2026-11-15",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m2urecord.com/article/m2u-event/1/11148/": {
+  "_t": 1797962253.4749582,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2026-11-04T11:00+09:00",
+  "apply_end": "2026-11-06T23:59+09:00",
+  "winner": "2026-11-08T16:00+09:00",
+  "event_date": "2026-12-17",
+  "formats": [
+   "대면"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://withmuu.com/goods/event_sale.php?sno=1682&type=ing": {
+  "_t": 1797962253.4827437,
+  "_v": "2026-12-09e",
+  "images": 5,
+  "apply_start": "2026-11-19T17:00+09:00",
+  "apply_end": "2026-11-22T23:59+09:00",
+  "event_date": "2026-11-23",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996541&num2=00000": {
+  "_t": 1797962253.4887764,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "apply_start": "2026-11-03T15:00+09:00",
+  "apply_end": "2026-11-05T23:59+09:00",
+  "event_date": "2026-11-06",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
  }
 }
