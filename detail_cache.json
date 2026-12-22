@@ -288,17 +288,6 @@
    "영상통화"
   ]
  },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996419&num2=00000": {
-  "_t": 1797683199.4387455,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://kr.ktown4u.com/eventinfo?eve_no=44703670&biz_no=967": {
   "_t": 1797762635.1308837,
   "_v": "2026-12-09e",
@@ -690,30 +679,8 @@
   "venue": null,
   "last": false
  },
- "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998920&num2=00000&number=685&lock=N": {
-  "_t": 1797683199.4326854,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998921&num2=00000&number=684&lock=N": {
   "_t": 1797864645.9275022,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998923&num2=00000&number=682&lock=N": {
-  "_t": 1797683199.4367232,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
