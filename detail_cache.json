@@ -243,21 +243,6 @@
   "venue": null,
   "last": false
  },
- "https://everlineshop.com/events/aff132df-2124-4a7c-8606-124c1e1f15c2": {
-  "_t": 1797687585.861606,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false,
-  "formats": [
-   "대면",
-   "영상통화"
-  ]
- },
  "https://everlineshop.com/events/02db6a09-6516-4d8d-acc3-244e6c1c41ec": {
   "_t": 1797911301.1345394,
   "_v": "2026-12-09e",
