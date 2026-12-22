@@ -3991,7 +3991,7 @@
   "venue": null
  },
  "https://beatroad.co.kr/product/팬이벤트-yuhz-유어즈-1st-ep-b-발매기념-fan-sign-event-3차-응모-b-ver/12163/category/150/display/1/": {
-  "_t": 1797833266.946314,
+  "_t": 1797923748.6353908,
   "_v": "2026-12-09e",
   "images": 5,
   "event_date": "2026-12-27",
@@ -4049,7 +4049,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1810&mari_mode=view@view": {
-  "_t": 1797833266.9639473,
+  "_t": 1797923748.6532435,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
@@ -4058,7 +4058,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1809&mari_mode=view@view": {
-  "_t": 1797833266.9639473,
+  "_t": 1797923748.6552532,
   "_v": "2026-12-09e",
   "images": 6,
   "formats": [],
@@ -4225,6 +4225,128 @@
    "대면",
    "영상통화"
   ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://withmuu.com/goods/event_sale.php?sno=1746&type=ing": {
+  "_t": 1797923748.6532435,
+  "_v": "2026-12-09e",
+  "images": 5,
+  "apply_start": "2026-12-22T15:00+09:00",
+  "apply_end": "2026-12-23T23:59+09:00",
+  "winner": "2026-12-24T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996396&num2=00000": {
+  "_t": 1797923748.6650689,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-22T15:00+09:00",
+  "apply_end": "2026-12-24T23:59+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11314&cate_no=48&display_group=1": {
+  "_t": 1797923748.6670809,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11313&cate_no=48&display_group=1": {
+  "_t": 1797923748.6670809,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11307&cate_no=48&display_group=1": {
+  "_t": 1797923748.6690924,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11306&cate_no=48&display_group=1": {
+  "_t": 1797923748.6690924,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11305&cate_no=48&display_group=1": {
+  "_t": 1797923748.6711032,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/11-video-call-event-0109-dailydirection-데일리디렉션-the-1st-mini-album-whic/1329/category/69/display/1/": {
+  "_t": 1797923748.6849265,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-22T15:00+09:00",
+  "apply_end": "2026-12-24T23:59+09:00",
+  "winner": "2026-12-28T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/fan-sign-event-0109-dailydirection-데일리디렉션-the-1st-mini-album-which-way/1327/category/69/display/1/": {
+  "_t": 1797923748.6987634,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-22T15:00+09:00",
+  "apply_end": "2026-12-24T23:59+09:00",
+  "winner": "2026-12-28T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11316&cate_no=48&display_group=1": {
+  "_t": 1797923748.6987634,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11315&cate_no=48&display_group=1": {
+  "_t": 1797923748.7007754,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
   "last": false,
   "public": false,
   "venue": null
