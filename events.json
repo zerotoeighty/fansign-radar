@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-22T22:57+09:00",
- "took_seconds": 981.2,
+ "checked_at": "2026-12-22T23:47+09:00",
+ "took_seconds": 42.3,
  "events": [
   {
    "id": "5edee99c9bb0",
@@ -2996,7 +2996,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.5,
+   "seconds": 1.4,
    "status": "ok",
    "found": 12,
    "fansign": 8,
@@ -3006,7 +3006,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.7,
+   "seconds": 1.2,
    "status": "ok",
    "found": 11,
    "fansign": 5,
@@ -3016,7 +3016,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.8,
+   "seconds": 1.3,
    "status": "ok",
    "found": 9,
    "fansign": 3,
@@ -3026,7 +3026,7 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 33.0,
+   "seconds": 26.2,
    "status": "ok",
    "found": 38,
    "fansign": 13,
@@ -3036,7 +3036,7 @@
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 3.1,
+   "seconds": 2.3,
    "status": "parse_error",
    "found": 0,
    "fansign": 0,
@@ -3048,7 +3048,7 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 26.5,
+   "seconds": 23.5,
    "status": "ok",
    "found": 70,
    "fansign": 45,
@@ -3058,7 +3058,7 @@
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 0.9,
+   "seconds": 1.0,
    "status": "ok",
    "found": 20,
    "fansign": 5,
@@ -3068,7 +3068,7 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.7,
+   "seconds": 1.1,
    "status": "ok",
    "found": 23,
    "fansign": 13,
@@ -3078,7 +3078,7 @@
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 2.4,
+   "seconds": 1.2,
    "status": "ok",
    "found": 15,
    "fansign": 8,
@@ -3088,7 +3088,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 2.9,
+   "seconds": 1.1,
    "status": "ok",
    "found": 12,
    "fansign": 11,
@@ -3098,7 +3098,7 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 1.1,
+   "seconds": 0.8,
    "status": "ok",
    "found": 11,
    "fansign": 9,
@@ -3108,7 +3108,7 @@
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.9,
+   "seconds": 1.3,
    "status": "ok",
    "found": 51,
    "fansign": 22,
@@ -3118,7 +3118,7 @@
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.8,
+   "seconds": 1.4,
    "status": "ok",
    "found": 20,
    "fansign": 10,
@@ -3128,7 +3128,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 0.7,
+   "seconds": 0.8,
    "status": "ok",
    "found": 19,
    "fansign": 1,
@@ -3138,7 +3138,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 2.8,
+   "seconds": 1.4,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -3148,7 +3148,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 1.6,
+   "seconds": 3.6,
    "status": "ok",
    "found": 3,
    "fansign": 2,
@@ -3158,7 +3158,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 16.1,
+   "seconds": 29.6,
    "status": "ok",
    "found": 32,
    "fansign": 21,
@@ -3168,7 +3168,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 4.2,
+   "seconds": 3.4,
    "status": "empty",
    "found": 314,
    "fansign": 0,
@@ -3178,7 +3178,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 3.2,
+   "seconds": 2.7,
    "status": "ok",
    "found": 17,
    "fansign": 13,
@@ -3188,7 +3188,7 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 17.9,
+   "seconds": 8.9,
    "status": "ok",
    "found": 9,
    "fansign": 9,
