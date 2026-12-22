@@ -646,52 +646,6 @@
   "venue": null,
   "last": false
  },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1813&mari_mode=view@view": {
-  "_t": 1797669487.3592556,
-  "_v": "2026-12-09e",
-  "event_date": "2026-12-19",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1812&mari_mode=view@view": {
-  "_t": 1797669487.3592556,
-  "_v": "2026-12-09e",
-  "event_date": "2026-12-19",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://jumpupent.com/product/detail.html?product_no=11289&cate_no=48&display_group=1": {
-  "_t": 1797669487.3592556,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://jumpupent.com/product/detail.html?product_no=11288&cate_no=48&display_group=1": {
-  "_t": 1797669487.3592556,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12057/": {
   "_t": 1797892721.8487115,
   "_v": "2026-12-09e",
@@ -1243,7 +1197,7 @@
   "last": false
  },
  "https://store.frommyarti.com/bundle/31453": {
-  "_t": 1797885500.5534897,
+  "_t": 1797929545.9207091,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
