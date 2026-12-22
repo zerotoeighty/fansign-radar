@@ -1461,20 +1461,6 @@
   "public": false,
   "venue": null
  },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1786&mari_mode=view@view": {
-  "_t": 1796725560.5528517,
-  "images": 3,
-  "apply_start": "2026-12-08T18:00+09:00",
-  "apply_end": "2026-12-10T17:59+09:00",
-  "winner": "2026-12-10T19:59+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://everlineshop.com/events/8e9bfa94-b37e-424e-9c1b-82feaf5f18d3": {
   "_t": 1796754091.5409615,
   "_v": "2026-12-09e",
@@ -2779,7 +2765,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1790&mari_mode=view@view": {
-  "_t": 1797851221.0861354,
+  "_t": 1797940515.4982595,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
