@@ -2920,7 +2920,7 @@
   "venue": null
  },
  "https://sound-wave.co.kr/board/free/read.html?no=264999&board_no=1": {
-  "_t": 1797320419.9705582,
+  "_t": 1797927590.8681412,
   "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-12-15T15:00+09:00",
@@ -3049,7 +3049,7 @@
   "venue": null
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12064/": {
-  "_t": 1797838287.00789,
+  "_t": 1797927590.8721628,
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
@@ -4347,6 +4347,20 @@
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996395&num2=00000": {
+  "_t": 1797927590.8799467,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-22T17:00+09:00",
+  "apply_end": "2026-12-24T23:59+09:00",
+  "winner": "2026-12-25T15:00+09:00",
+  "formats": [
+   "영상통화"
+  ],
   "last": false,
   "public": false,
   "venue": null
