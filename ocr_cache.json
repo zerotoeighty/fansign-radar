@@ -587,14 +587,6 @@
   "public": false,
   "venue": null
  },
- "https://kr.ktown4u.com/eventinfo?eve_no=44553791&biz_no=967": {
-  "_t": 1796681695.3362365,
-  "images": 1,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://dearmymuse.com/product/1210-대면-팬사인회-jung-dae-hyun정대현-미니-2집-puzzlove-squishy-badge-ver/6738/category/65/display/1/": {
   "_t": 1796754091.5254834,
   "_v": "2026-12-09e",
@@ -2675,7 +2667,7 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1736&type=ing": {
-  "_t": 1797306019.176915,
+  "_t": 1797912135.0098484,
   "_v": "2026-12-09e",
   "images": 4,
   "apply_start": "2026-12-15T11:00+09:00",
@@ -2689,7 +2681,7 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1735&type=ing": {
-  "_t": 1797306019.186995,
+  "_t": 1797912135.016867,
   "_v": "2026-12-09e",
   "images": 6,
   "apply_start": "2026-12-15T12:00+09:00",
@@ -2704,7 +2696,7 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1734&type=ing": {
-  "_t": 1797306019.1979988,
+  "_t": 1797912135.0269258,
   "_v": "2026-12-09e",
   "images": 6,
   "apply_start": "2026-12-15T11:00+09:00",

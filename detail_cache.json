@@ -257,28 +257,6 @@
    "영상통화"
   ]
  },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11951/": {
-  "_t": 1797651546.7315323,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11950/": {
-  "_t": 1797651546.7335522,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://hellolive.tv/ko/detail/1665": {
   "_t": 1797892707.4386961,
   "_v": "2026-12-09e",
@@ -336,7 +314,7 @@
   ]
  },
  "https://everlineshop.com/events/02db6a09-6516-4d8d-acc3-244e6c1c41ec": {
-  "_t": 1797864645.9247384,
+  "_t": 1797911301.1345394,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1683,6 +1661,22 @@
   "start": "2026-12-22T11:00+09:00",
   "end": "2026-12-24T23:59+09:00",
   "winner": "2026-12-25T15:00+09:00",
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://hellolive.tv/ko/detail/1686": {
+  "_t": 1797911301.1365492,
+  "_v": "2026-12-09e",
+  "event_date": "2026-12-27",
+  "seg_formats": [
+   "대면",
+   "영상통화"
+  ],
+  "gone": false,
+  "start": "2026-12-22T12:00+09:00",
+  "end": "2026-12-25T23:59+09:00",
+  "winner": "2026-12-26T12:00+09:00",
   "public": false,
   "venue": null,
   "last": false
