@@ -296,36 +296,6 @@
   "public": false,
   "venue": null
  },
- "https://m2urecord.com/article/m2u-event/1/11151/": {
-  "_t": 1796745823.3893068,
-  "_v": "2026-12-09",
-  "images": 2,
-  "apply_start": "2026-11-05T12:00+09:00",
-  "apply_end": "2026-11-08T23:59+09:00",
-  "winner": "2026-11-11T15:00+09:00",
-  "event_date": "2026-11-15",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://m2urecord.com/article/m2u-event/1/11148/": {
-  "_t": 1796749222.7081661,
-  "_v": "2026-12-09b",
-  "images": 2,
-  "apply_start": "2026-11-04T11:00+09:00",
-  "apply_end": "2026-11-06T23:59+09:00",
-  "winner": "2026-11-08T16:00+09:00",
-  "formats": [
-   "대면"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999763&num2=00000&number=232&lock=N": {
   "_t": 1796754091.513384,
   "_v": "2026-12-09e",
@@ -1537,84 +1507,6 @@
   "venue": null,
   "event_date": "2026-12-24"
  },
- "https://m2urecord.com/article/m2u-event/1/11145/": {
-  "_t": 1796745823.398804,
-  "_v": "2026-12-09",
-  "images": 2,
-  "apply_start": "2026-11-03T15:00+09:00",
-  "apply_end": "2026-11-05T23:59+09:00",
-  "winner": "2026-11-06T15:00+09:00",
-  "event_date": "2026-11-13",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://m2urecord.com/article/m2u-event/1/11119/": {
-  "_t": 1796745823.4030669,
-  "_v": "2026-12-09",
-  "images": 2,
-  "apply_start": "2026-10-20T15:00+09:00",
-  "apply_end": "2026-10-22T23:59+09:00",
-  "winner": "2026-10-23T16:00+09:00",
-  "event_date": "2026-10-25",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://m2urecord.com/article/m2u-event/1/11114/": {
-  "_t": 1796745823.4073927,
-  "_v": "2026-12-09",
-  "images": 2,
-  "apply_start": "2026-10-18T12:00+09:00",
-  "apply_end": "2026-10-20T17:00+09:00",
-  "winner": "2026-10-21T15:00+09:00",
-  "event_date": "2026-10-24",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://withmuu.com/goods/event_sale.php?sno=1682&type=ing": {
-  "_t": 1796745823.4125884,
-  "_v": "2026-12-09",
-  "images": 4,
-  "apply_start": "2026-11-19T17:00+09:00",
-  "apply_end": "2026-11-22T23:59+09:00",
-  "event_date": "2026-11-23",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996541&num2=00000": {
-  "_t": 1796745823.416089,
-  "_v": "2026-12-09",
-  "images": 1,
-  "apply_start": "2026-11-03T15:00+09:00",
-  "apply_end": "2026-11-05T23:59+09:00",
-  "event_date": "2026-11-06",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://sound-wave.co.kr/board/free/read.html?no=262343&board_no=1": {
   "_t": 1796754091.6612787,
   "_v": "2026-12-09e",
@@ -2121,7 +2013,7 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996420&num2=00000": {
-  "_t": 1797868976.1285892,
+  "_t": 1797959106.8043199,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [
