@@ -12,7 +12,7 @@
   "alerted": false
  },
  "뮤직아트": {
-  "fails": 5,
+  "fails": 6,
   "alerted": true,
   "last": "목록 구조를 못 찾았어요 (사이트가 바뀌었을 수 있어요)"
  },
@@ -57,7 +57,7 @@
   "alerted": false
  },
  "스타라이크뮤직": {
-  "fails": 14,
+  "fails": 15,
   "alerted": true,
   "last": "목록 구조를 못 찾았어요 (사이트가 바뀌었을 수 있어요)"
  },
