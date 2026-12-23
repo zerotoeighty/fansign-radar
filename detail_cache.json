@@ -226,7 +226,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1804&mari_mode=view@view": {
-  "_t": 1798009061.002651,
+  "_t": 1798055120.134058,
   "_v": "2026-12-09e",
   "event_date": "2027-01-02",
   "seg_formats": [
@@ -255,7 +255,7 @@
   ]
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1800&mari_mode=view@view": {
-  "_t": 1798009060.4988058,
+  "_t": 1798055120.0615823,
   "_v": "2026-12-09e",
   "event_date": "2026-12-27",
   "gone": false,
@@ -267,7 +267,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1801&mari_mode=view@view": {
-  "_t": 1798009060.5119314,
+  "_t": 1798055120.1092088,
   "_v": "2026-12-09e",
   "event_date": "2026-12-27",
   "gone": false,
@@ -775,28 +775,6 @@
   "venue": null,
   "last": false
  },
- "https://jumpupent.com/product/detail.html?product_no=11278&cate_no=48&display_group=1": {
-  "_t": 1797795513.7964401,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://jumpupent.com/product/detail.html?product_no=11279&cate_no=48&display_group=1": {
-  "_t": 1797795513.7964401,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://jumpupent.com/product/detail.html?product_no=11297&cate_no=48&display_group=1": {
   "_t": 1797843419.6703436,
   "_v": "2026-12-09e",
@@ -924,7 +902,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996405&num2=00000": {
-  "_t": 1798009061.444395,
+  "_t": 1798055120.3460817,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -935,7 +913,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996406&num2=00000": {
-  "_t": 1798009061.5264394,
+  "_t": 1798055121.1524603,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1341,7 +1319,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1688": {
-  "_t": 1798009059.0407436,
+  "_t": 1798055118.0114825,
   "_v": "2026-12-09e",
   "event_date": "2026-12-29",
   "seg_formats": [
@@ -1511,7 +1489,7 @@
   "last": false
  },
  "https://everlineshop.com/events/bb61813e-14f8-47de-856e-48b315fa41d2": {
-  "_t": 1798009059.0372326,
+  "_t": 1798055118.0074492,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-23T15:00+09:00",
@@ -1526,7 +1504,7 @@
   ]
  },
  "https://jumpupent.com/product/detail.html?product_no=11330&cate_no=48&display_group=1": {
-  "_t": 1798009059.0412564,
+  "_t": 1798055118.0482612,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1537,7 +1515,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11331&cate_no=48&display_group=1": {
-  "_t": 1798009059.0412564,
+  "_t": 1798055118.0462346,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1548,7 +1526,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11328&cate_no=48&display_group=1": {
-  "_t": 1798009060.4640102,
+  "_t": 1798055118.0502827,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1559,7 +1537,7 @@
   "last": false
  },
  "https://dearmymuse.com/product/0108-11-영상통화-팬사인회-heart-of-woman-하트오브우먼-미니-1집-eternal-fade-버전-랜덤-출고/6769/category/65/display/1/": {
-  "_t": 1798009061.9059165,
+  "_t": 1798055121.2148926,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1570,7 +1548,7 @@
   "last": false
  },
  "https://dearmymuse.com/product/0108-대면-팬사인회-heart-of-woman-하트오브우먼-미니-1집-eternal-fade-버전-랜덤-출고/6767/category/65/display/1/": {
-  "_t": 1798009062.2966156,
+  "_t": 1798055121.3058739,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1581,7 +1559,7 @@
   "last": false
  },
  "https://dearmymuse.com/product/0108-단체-영상통화-팬사인회-heart-of-woman-하트오브우먼-미니-1집-eternal-fade-버전-랜덤-출고/6768/category/65/display/1/": {
-  "_t": 1798009062.2132094,
+  "_t": 1798055121.237887,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1592,7 +1570,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1676": {
-  "_t": 1798009059.0412564,
+  "_t": 1798055118.0462346,
   "_v": "2026-12-09e",
   "event_date": "2026-12-30",
   "seg_formats": [
