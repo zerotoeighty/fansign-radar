@@ -594,24 +594,6 @@
   "public": false,
   "venue": null
  },
- "https://jumpupent.com/product/detail.html?product_no=11227&cate_no=48&display_group=1": {
-  "_t": 1796802013.5711434,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11223&cate_no=48&display_group=1": {
-  "_t": 1796802013.5711434,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://withmuu.com/goods/event_sale.php?sno=1720&type=ing": {
   "_t": 1797408785.6328607,
   "_v": "2026-12-09e",
@@ -622,93 +604,6 @@
   "formats": [
    "영상통화"
   ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://starlikemusic.com/product/11-video-call-event-1218-whib-휘브-the-2nd-mini-album-cherry-pie-random-/1301/category/69/display/1/": {
-  "_t": 1796802013.591005,
-  "_v": "2026-12-09e",
-  "images": 3,
-  "apply_start": "2026-12-09T15:00+09:00",
-  "apply_end": "2026-12-11T23:59+09:00",
-  "winner": "2026-12-14T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://starlikemusic.com/product/fan-sign-event-1218-whib-휘브-the-2nd-mini-album-cherry-pie-random-ver/1298/category/69/display/1/": {
-  "_t": 1796802013.6028216,
-  "_v": "2026-12-09e",
-  "images": 3,
-  "apply_start": "2026-12-09T15:00+09:00",
-  "apply_end": "2026-12-11T23:59+09:00",
-  "winner": "2026-12-14T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://starlikemusic.com/product/11-video-call-event-1220-dailydirection-데일리디렉션-the-1st-mini-album-whic/1296/category/69/display/1/": {
-  "_t": 1796802013.6126277,
-  "_v": "2026-12-09e",
-  "images": 3,
-  "apply_start": "2026-12-09T15:00+09:00",
-  "apply_end": "2026-12-11T23:59+09:00",
-  "winner": "2026-12-14T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://starlikemusic.com/product/fan-sign-event-1220-dailydirection-데일리디렉션-the-1st-mini-album-which-way/1294/category/69/display/1/": {
-  "_t": 1796802013.6246915,
-  "_v": "2026-12-09e",
-  "images": 3,
-  "apply_start": "2026-12-09T15:00+09:00",
-  "apply_end": "2026-12-11T23:59+09:00",
-  "winner": "2026-12-14T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11234&cate_no=48&display_group=1": {
-  "_t": 1796802013.6246915,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11233&cate_no=48&display_group=1": {
-  "_t": 1796802013.6246915,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11232&cate_no=48&display_group=1": {
-  "_t": 1796802013.6267028,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "formats": [],
   "last": false,
   "public": false,
   "venue": null
@@ -2032,7 +1927,7 @@
   "venue": null
  },
  "https://everlineshop.com/events/a532e2f4-f2ee-42b0-806e-65a72413f5ce": {
-  "_t": 1797405012.4565265,
+  "_t": 1798013700.3788745,
   "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-16T15:00+09:00",
@@ -2912,7 +2807,7 @@
   "venue": null
  },
  "https://beatroad.co.kr/product/팬이벤트-yuhz-유어즈-1st-ep-b-발매기념-fan-sign-event-3차-응모-b-ver/12163/category/150/display/1/": {
-  "_t": 1797923748.6353908,
+  "_t": 1798013700.3731081,
   "_v": "2026-12-09e",
   "images": 5,
   "event_date": "2026-12-27",
@@ -2970,7 +2865,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1810&mari_mode=view@view": {
-  "_t": 1797923748.6532435,
+  "_t": 1798013700.3788745,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
@@ -2979,7 +2874,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1809&mari_mode=view@view": {
-  "_t": 1797923748.6552532,
+  "_t": 1798013700.3808815,
   "_v": "2026-12-09e",
   "images": 6,
   "formats": [],
