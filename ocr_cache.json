@@ -3357,5 +3357,35 @@
   "last": false,
   "public": false,
   "venue": null
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996392&num2=00000": {
+  "_t": 1798005527.7610304,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-23T14:00+09:00",
+  "apply_end": "2026-12-25T23:59+09:00",
+  "winner": "2026-12-26T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": true,
+  "public": false,
+  "venue": null
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996391&num2=00000": {
+  "_t": 1798005527.7670572,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-23T14:00+09:00",
+  "apply_end": "2026-12-25T23:59+09:00",
+  "winner": "2026-12-26T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
  }
 }

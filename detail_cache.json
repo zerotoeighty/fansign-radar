@@ -43,17 +43,6 @@
   "venue": null,
   "last": false
  },
- "https://dearmymuse.com/product/1220-13-스페셜-대면-이벤트-루시lucy-2027-seasons-greetings-our/6717/category/65/display/1/": {
-  "_t": 1797744883.3918803,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://dearmymuse.com/product/1227-11-영상통화-팬사인회-원어스oneus-2027-seasons-greetings-sunlit-pharmacy/6719/category/65/display/1/": {
   "_t": 1797968910.224459,
   "_v": "2026-12-09e",
@@ -91,17 +80,6 @@
   "_t": 1797987358.110133,
   "_v": "2026-12-09e",
   "event_date": "2026-12-27",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11809/": {
-  "_t": 1797744884.4469998,
-  "_v": "2026-12-09e",
   "gone": false,
   "start": null,
   "end": null,
@@ -1197,7 +1175,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996402&num2=00000": {
-  "_t": 1797961371.422322,
+  "_t": 1798004863.8961806,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1208,7 +1186,7 @@
   "last": false
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999755&num2=00000&number=240&lock=N": {
-  "_t": 1797961371.422322,
+  "_t": 1798004863.894721,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1650,6 +1628,28 @@
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996393&num2=00000": {
   "_t": 1797997722.516222,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996392&num2=00000": {
+  "_t": 1798004863.894721,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996391&num2=00000": {
+  "_t": 1798004863.894721,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
