@@ -393,17 +393,6 @@
   "venue": null,
   "last": false
  },
- "https://store.frommyarti.com/bundle/31419": {
-  "_t": 1797799819.118196,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://everlineshop.com/events/4cf72954-675f-4c0c-8e40-90103db5b8ae": {
   "_t": 1798026137.2540152,
   "_v": "2026-12-09e",
@@ -458,17 +447,6 @@
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999756&num2=00000&number=239&lock=N": {
   "_t": 1798034257.658041,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996411&num2=00000": {
-  "_t": 1797799816.5805988,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -611,17 +589,6 @@
  },
  "https://kr.ktown4u.com/eventinfo?eve_no=44705319&biz_no=967": {
   "_t": 1798022932.534145,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://starlikemusic.com/product/fan-sign-event-1228-정대현jung-dae-hyun-the-2nd-mini-album-puzzlove-squis/1319/category/69/display/1/": {
-  "_t": 1797799817.7699552,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1265,7 +1232,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=266862&board_no=1": {
-  "_t": 1798015957.5280805,
+  "_t": 1798061762.1511295,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1445,7 +1412,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996395&num2=00000": {
-  "_t": 1798015957.5280805,
+  "_t": 1798061762.1511295,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,

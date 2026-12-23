@@ -239,15 +239,6 @@
   "public": false,
   "venue": null
  },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1768&mari_mode=view@view": {
-  "_t": 1796848138.2398715,
-  "_v": "2026-12-09e",
-  "images": 1,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://dearmymuse.com/product/1220-13-스페셜-대면-이벤트-루시lucy-2027-seasons-greetings-our/6717/category/65/display/1/": {
   "_t": 1797594766.8925633,
   "_v": "2026-12-09e",
@@ -362,24 +353,6 @@
    "대면",
    "영상통화"
   ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1767&mari_mode=view@view": {
-  "_t": 1796848138.2398715,
-  "_v": "2026-12-09e",
-  "images": 1,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1766&mari_mode=view@view": {
-  "_t": 1796848138.2398715,
-  "_v": "2026-12-09e",
-  "images": 1,
-  "formats": [],
   "last": false,
   "public": false,
   "venue": null
@@ -1280,7 +1253,7 @@
   "venue": null
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12011/": {
-  "_t": 1797227925.897371,
+  "_t": 1798062638.4276185,
   "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-14T15:00+09:00",
