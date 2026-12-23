@@ -12,7 +12,7 @@
   "alerted": false
  },
  "뮤직아트": {
-  "fails": 39,
+  "fails": 40,
   "alerted": true,
   "last": "목록 구조를 못 찾았어요 (사이트가 바뀌었을 수 있어요)"
  },
@@ -108,7 +108,7 @@
   "alerted": false
  },
  "_empty:비트로드": {
-  "since": null,
+  "since": "2026-12-24T00:46+09:00",
   "alerted": false
  },
  "_odd:헬로라이브": {
