@@ -623,21 +623,6 @@
   "public": false,
   "venue": null
  },
- "https://kr.ktown4u.com/eventinfo?eve_no=44703105&biz_no=967": {
-  "_t": 1796809328.649121,
-  "_v": "2026-12-09e",
-  "images": 1,
-  "apply_start": "2026-12-09T18:00+09:00",
-  "apply_end": "2026-12-11T17:59+09:00",
-  "winner": "2026-12-11T19:00+09:00",
-  "event_date": "2026-12-13",
-  "formats": [
-   "대면"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://dearmymuse.com/product/1213-네컷-포토-이벤트-윤서빈-yoon-seobin-special-event/6749/category/65/display/1/": {
   "_t": 1796831117.2698889,
   "_v": "2026-12-09e",
@@ -1527,7 +1512,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1791&mari_mode=view@view": {
-  "_t": 1797930133.0966437,
+  "_t": 1798020127.0910032,
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
@@ -1996,13 +1981,12 @@
   "venue": null
  },
  "https://sound-wave.co.kr/board/free/read.html?no=265356&board_no=1": {
-  "_t": 1797412064.8090372,
+  "_t": 1798020127.0985572,
   "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-16T17:00+09:00",
   "apply_end": "2026-12-27T23:59+09:00",
   "winner": "2026-12-28T15:00+09:00",
-  "event_date": "2027-02-12",
   "formats": [
    "대면"
   ],
@@ -2262,7 +2246,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1819&mari_mode=view@view": {
-  "_t": 1797930133.0946355,
+  "_t": 1798020127.0901434,
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
@@ -2271,7 +2255,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1818&mari_mode=view@view": {
-  "_t": 1797930133.0946355,
+  "_t": 1798020127.0910032,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
@@ -2310,7 +2294,7 @@
   "venue": null
  },
  "https://kr.ktown4u.com/eventinfo?eve_no=44705319&biz_no=967": {
-  "_t": 1797930133.0966437,
+  "_t": 1798020127.1002247,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
@@ -3362,6 +3346,22 @@
   "apply_start": "2026-12-23T15:00+09:00",
   "apply_end": "2026-12-25T23:59+09:00",
   "winner": "2026-12-28T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://store.frommyarti.com/bundle/31491": {
+  "_t": 1798020127.0930257,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-23T18:00+09:00",
+  "apply_end": "2026-12-27T23:59+09:00",
+  "winner": "2026-12-28T17:00+09:00",
+  "event_date": "2027-01-23",
   "formats": [
    "대면",
    "영상통화"
