@@ -1988,7 +1988,7 @@
   "venue": null
  },
  "https://everlineshop.com/events/4cf72954-675f-4c0c-8e40-90103db5b8ae": {
-  "_t": 1797400536.4850712,
+  "_t": 1798009748.9103758,
   "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-16T00:00+09:00",
@@ -3380,6 +3380,93 @@
   "apply_start": "2026-12-23T14:00+09:00",
   "apply_end": "2026-12-25T23:59+09:00",
   "winner": "2026-12-26T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11331&cate_no=48&display_group=1": {
+  "_t": 1798009748.9116032,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11330&cate_no=48&display_group=1": {
+  "_t": 1798009748.9123855,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11328&cate_no=48&display_group=1": {
+  "_t": 1798009748.9133537,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/bb61813e-14f8-47de-856e-48b315fa41d2": {
+  "_t": 1798009748.9188516,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2026-12-23T15:00+09:00",
+  "apply_end": "2026-12-25T23:59+09:00",
+  "winner": "2026-12-28T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://dearmymuse.com/product/0108-11-영상통화-팬사인회-heart-of-woman-하트오브우먼-미니-1집-eternal-fade-버전-랜덤-출고/6769/category/65/display/1/": {
+  "_t": 1798009748.9254248,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-23T15:00+09:00",
+  "apply_end": "2026-12-25T23:59+09:00",
+  "winner": "2026-12-28T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://dearmymuse.com/product/0108-단체-영상통화-팬사인회-heart-of-woman-하트오브우먼-미니-1집-eternal-fade-버전-랜덤-출고/6768/category/65/display/1/": {
+  "_t": 1798009748.931189,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-23T15:00+09:00",
+  "apply_end": "2026-12-25T23:59+09:00",
+  "winner": "2026-12-28T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://dearmymuse.com/product/0108-대면-팬사인회-heart-of-woman-하트오브우먼-미니-1집-eternal-fade-버전-랜덤-출고/6767/category/65/display/1/": {
+  "_t": 1798009748.9373708,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-23T15:00+09:00",
+  "apply_end": "2026-12-25T23:59+09:00",
+  "winner": "2026-12-28T15:00+09:00",
   "formats": [
    "대면",
    "영상통화"
