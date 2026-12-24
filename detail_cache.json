@@ -733,7 +733,7 @@
   "last": false
  },
  "https://store.frommyarti.com/bundle/31453": {
-  "_t": 1798109527.6007395,
+  "_t": 1798155436.18594,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1304,7 +1304,7 @@
   "last": false
  },
  "https://store.frommyarti.com/bundle/31491": {
-  "_t": 1798109527.6007395,
+  "_t": 1798155436.18594,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1837,6 +1837,28 @@
  },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bml1W1w%3D": {
   "_t": 1798152146.5417888,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bWZ3UQ%3D%3D": {
+  "_t": 1798155436.18594,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bml4W1w%3D": {
+  "_t": 1798155436.1839192,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
