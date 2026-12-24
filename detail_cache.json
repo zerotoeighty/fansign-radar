@@ -78,7 +78,7 @@
   "last": false
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999758&num2=00000&number=237&lock=N": {
-  "_t": 1798091362.9501731,
+  "_t": 1798137778.4765623,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -200,7 +200,7 @@
   ]
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996418&num2=00000": {
-  "_t": 1798091363.2016847,
+  "_t": 1798137780.0957468,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -264,7 +264,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12011/": {
-  "_t": 1798091364.301693,
+  "_t": 1798137781.773803,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -346,7 +346,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12014/": {
-  "_t": 1798091364.27606,
+  "_t": 1798137780.9415576,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -409,7 +409,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=265356&board_no=1": {
-  "_t": 1798091361.2947414,
+  "_t": 1798137778.4765623,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -629,7 +629,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996414&num2=00000": {
-  "_t": 1798091363.013163,
+  "_t": 1798137779.9274693,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1016,7 +1016,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1673": {
-  "_t": 1798091361.2927198,
+  "_t": 1798137778.4765623,
   "_v": "2026-12-09e",
   "event_date": "2026-12-28",
   "seg_formats": [
@@ -1032,7 +1032,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1686": {
-  "_t": 1798091361.268794,
+  "_t": 1798137778.4765623,
   "_v": "2026-12-09e",
   "event_date": "2026-12-27",
   "seg_formats": [
@@ -1185,7 +1185,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996393&num2=00000": {
-  "_t": 1798091362.9685,
+  "_t": 1798137779.9095206,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1337,7 +1337,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1822&mari_mode=view@view": {
-  "_t": 1798091361.2947414,
+  "_t": 1798137778.4765623,
   "_v": "2026-12-09e",
   "event_date": "2027-01-09",
   "gone": false,
@@ -1349,7 +1349,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1821&mari_mode=view@view": {
-  "_t": 1798091361.2965038,
+  "_t": 1798137778.4765623,
   "_v": "2026-12-09e",
   "event_date": "2027-01-09",
   "seg_formats": [
@@ -1771,6 +1771,28 @@
  },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=a2d3UQ%3D%3D": {
   "_t": 1798133989.9080844,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=aWZ3UQ%3D%3D": {
+  "_t": 1798137780.781318,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=a2t3UQ%3D%3D": {
+  "_t": 1798137780.7983198,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
