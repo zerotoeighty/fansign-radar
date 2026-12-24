@@ -626,37 +626,6 @@
   "public": false,
   "venue": null
  },
- "https://store.frommyarti.com/bundle/31384": {
-  "_t": 1796888468.8718977,
-  "_v": "2026-12-09e",
-  "images": 4,
-  "apply_start": "2026-12-10T15:00+09:00",
-  "apply_end": "2026-12-12T23:59+09:00",
-  "winner": "2026-12-14T00:00+09:00",
-  "event_date": "2026-12-21",
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11236&cate_no=48&display_group=1": {
-  "_t": 1796888468.8731139,
-  "_v": "2026-12-09e",
-  "images": 1,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11235&cate_no=48&display_group=1": {
-  "_t": 1796888468.8731139,
-  "_v": "2026-12-09e",
-  "images": 1,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1785&mari_mode=view@view": {
   "_t": 1797334950.9928548,
   "_v": "2026-12-09e",
@@ -673,48 +642,6 @@
   "apply_start": "2026-12-10T15:00+09:00",
   "apply_end": "2026-12-12T23:59+09:00",
   "winner": "2026-12-14T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11244&cate_no=48&display_group=1": {
-  "_t": 1796888468.8829105,
-  "_v": "2026-12-09e",
-  "images": 1,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11243&cate_no=48&display_group=1": {
-  "_t": 1796888468.8849206,
-  "_v": "2026-12-09e",
-  "images": 1,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11240&cate_no=48&display_group=1": {
-  "_t": 1796888468.8849206,
-  "_v": "2026-12-09e",
-  "images": 1,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://everlineshop.com/events/6200abef-02cf-4bb8-8be1-b59d33c07734": {
-  "_t": 1796888468.8947136,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "apply_start": "2026-12-10T15:00+09:00",
-  "apply_end": "2026-12-13T23:59+09:00",
-  "winner": "2026-12-14T17:00+09:00",
   "formats": [
    "대면",
    "영상통화"
@@ -3447,6 +3374,101 @@
   "apply_end": "2026-12-26T23:59+09:00",
   "winner": "2026-12-28T15:00+09:00",
   "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/11-video-call-event-0103-verivery베리베리-8th-mini-album-confetti-photoboo/1332/category/69/display/1/": {
+  "_t": 1798100188.5756927,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-24T17:00+09:00",
+  "apply_end": "2026-12-26T23:59+09:00",
+  "winner": "2026-12-28T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/11-special-event-0103-verivery베리베리-8th-mini-album-confetti-photobook-v/1331/category/69/display/1/": {
+  "_t": 1798100188.58751,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-24T17:00+09:00",
+  "apply_end": "2026-12-26T23:59+09:00",
+  "winner": "2026-12-28T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/fan-sign-event-0103-verivery베리베리-8th-mini-album-confetti-photobook-ver/1330/category/69/display/1/": {
+  "_t": 1798100188.597825,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-24T17:00+09:00",
+  "apply_end": "2026-12-26T23:59+09:00",
+  "winner": "2026-12-28T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bmh3UQ%3D%3D": {
+  "_t": 1798100188.597825,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bW13UQ%3D%3D": {
+  "_t": 1798100188.597825,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://whosfanstore.com/products/0110-1-1-%EC%8A%A4%ED%8E%98%EC%85%9C-%EC%98%81%EC%83%81%ED%86%B5%ED%99%94-modyssey-the-1st-ep-2-multitude-how-we-bloom-still-sailing-ver": {
+  "_t": 1798100188.6058578,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-24T17:00+09:00",
+  "apply_end": "2026-12-26T23:59+09:00",
+  "winner": "2026-12-27T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://whosfanstore.com/products/0110-%EB%8C%80%EB%A9%B4-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-modyssey-the-1st-ep-2-multitude-how-we-bloom-still-sailing-ver": {
+  "_t": 1798100188.6131597,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-24T17:00+09:00",
+  "apply_end": "2026-12-26T23:59+09:00",
+  "winner": "2026-12-27T15:00+09:00",
+  "formats": [
+   "대면",
    "영상통화"
   ],
   "last": false,
