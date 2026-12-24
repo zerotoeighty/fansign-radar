@@ -66,7 +66,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1644": {
-  "_t": 1798080546.1048837,
+  "_t": 1798127159.2204301,
   "_v": "2026-12-09e",
   "event_date": "2026-12-27",
   "gone": false,
@@ -492,39 +492,6 @@
  },
  "https://sound-wave.co.kr/board/free/read.html?no=265357&board_no=1": {
   "_t": 1798123634.8598158,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998919&num2=00000&number=686&lock=N": {
-  "_t": 1797864645.9267628,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998921&num2=00000&number=684&lock=N": {
-  "_t": 1797864645.9275022,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://musicart.kr/m/board.html?code=musicart_board4&page=1&type=v&board_cate=&num1=998922&num2=00000&number=683&lock=N": {
-  "_t": 1797864645.9287767,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1738,6 +1705,28 @@
  },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bm90W1w%3D": {
   "_t": 1798123636.6116288,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bWV9": {
+  "_t": 1798127159.2224452,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=Z2x3UQ%3D%3D": {
+  "_t": 1798127159.2224452,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
