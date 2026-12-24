@@ -994,18 +994,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=266862&board_no=1": {
-  "_t": 1798105860.992678,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996399&num2=00000": {
-  "_t": 1797892718.9808278,
+  "_t": 1798152146.5417888,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1174,7 +1163,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996395&num2=00000": {
-  "_t": 1798105860.992678,
+  "_t": 1798152146.5417888,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1826,6 +1815,28 @@
  },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=Z253UQ%3D%3D": {
   "_t": 1798148073.8169656,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bmp0W1w%3D": {
+  "_t": 1798152146.5435538,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bml1W1w%3D": {
+  "_t": 1798152146.5417888,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
