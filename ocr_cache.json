@@ -2004,7 +2004,7 @@
   "venue": null
  },
  "https://sound-wave.co.kr/board/free/read.html?no=265357&board_no=1": {
-  "_t": 1797494968.3466284,
+  "_t": 1798103415.9085636,
   "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-12-17T16:00+09:00",
@@ -2721,7 +2721,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1810&mari_mode=view@view": {
-  "_t": 1798013700.3788745,
+  "_t": 1798103415.896735,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
@@ -2730,7 +2730,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1809&mari_mode=view@view": {
-  "_t": 1798013700.3808815,
+  "_t": 1798103415.8987508,
   "_v": "2026-12-09e",
   "images": 6,
   "formats": [],
@@ -3471,6 +3471,26 @@
    "대면",
    "영상통화"
   ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=amx3UQ%3D%3D": {
+  "_t": 1798103415.8987508,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bmp4W1w%3D": {
+  "_t": 1798103415.900767,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
   "last": false,
   "public": false,
   "venue": null
