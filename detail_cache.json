@@ -764,17 +764,6 @@
   "venue": null,
   "last": false
  },
- "https://jumpupent.com/product/detail.html?product_no=11304&cate_no=48&display_group=1": {
-  "_t": 1797825275.1495543,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://jumpupent.com/product/detail.html?product_no=11295&cate_no=48&display_group=1": {
   "_t": 1797843419.671038,
   "_v": "2026-12-09e",
@@ -788,17 +777,6 @@
  },
  "https://jumpupent.com/product/detail.html?product_no=11308&cate_no=48&display_group=1": {
   "_t": 1797932964.2289393,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://jumpupent.com/product/detail.html?product_no=11303&cate_no=48&display_group=1": {
-  "_t": 1797825275.1495543,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -915,42 +893,6 @@
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996404&num2=00000": {
   "_t": 1798077510.770229,
   "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1788&mari_mode=view@view": {
-  "_t": 1797825275.1495543,
-  "_v": "2026-12-09e",
-  "event_date": "2026-12-24",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1787&mari_mode=view@view": {
-  "_t": 1797825275.1748974,
-  "_v": "2026-12-09e",
-  "event_date": "2026-12-24",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1803&mari_mode=view@view": {
-  "_t": 1797825275.1495543,
-  "_v": "2026-12-09e",
-  "event_date": "2027-01-02",
   "gone": false,
   "start": null,
   "end": null,
@@ -1548,6 +1490,17 @@
   "start": null,
   "end": null,
   "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://www.aladin.co.kr/events/wevent.aspx?EventId=319901": {
+  "_t": 1798087911.8491104,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": "2026-12-24T12:00+09:00",
+  "end": "2026-12-26T23:59+09:00",
+  "winner": "2026-12-27T14:00+09:00",
   "public": false,
   "venue": null,
   "last": false
