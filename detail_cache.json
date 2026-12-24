@@ -78,7 +78,7 @@
   "last": false
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999758&num2=00000&number=237&lock=N": {
-  "_t": 1798044919.715416,
+  "_t": 1798091362.9501731,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -154,21 +154,6 @@
   "venue": null,
   "last": false
  },
- "https://everlineshop.com/events/e415eede-9f9a-4b48-87d6-72ca13444067": {
-  "_t": 1797829089.4649243,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false,
-  "formats": [
-   "대면",
-   "영상통화"
-  ]
- },
  "https://hellolive.tv/ko/detail/1665": {
   "_t": 1797936464.0836797,
   "_v": "2026-12-09e",
@@ -215,7 +200,7 @@
   ]
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996418&num2=00000": {
-  "_t": 1798044921.3305252,
+  "_t": 1798091363.2016847,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -241,7 +226,7 @@
   "last": false
  },
  "https://everlineshop.com/events/444f21ad-e0ae-451a-b853-786b0f755a54": {
-  "_t": 1798044919.7078025,
+  "_t": 1798091361.266779,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -279,7 +264,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12011/": {
-  "_t": 1798044921.596934,
+  "_t": 1798091364.301693,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -361,7 +346,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12014/": {
-  "_t": 1798044921.3527462,
+  "_t": 1798091364.27606,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -424,7 +409,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=265356&board_no=1": {
-  "_t": 1798044919.7148762,
+  "_t": 1798091361.2947414,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -710,7 +695,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996414&num2=00000": {
-  "_t": 1798044921.0701635,
+  "_t": 1798091363.013163,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -914,28 +899,6 @@
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999755&num2=00000&number=240&lock=N": {
   "_t": 1798048602.3557239,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://whosfanstore.com/products/0314-%EB%8B%A8%EC%B2%B4-%EC%98%81%EC%83%81%ED%86%B5%ED%99%94-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-dragon-pony-%EB%93%9C%EB%9E%98%EA%B3%A4%ED%8F%AC%EB%8B%88-ep-run-run-run-red-ver-black-ver": {
-  "_t": 1797829090.7723675,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://whosfanstore.com/products/0320-1-1-%EC%98%81%EC%83%81%ED%86%B5%ED%99%94-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-triples-msnz-beyond-beauty-objekt-music-album-ver": {
-  "_t": 1797829090.8210678,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1185,7 +1148,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1673": {
-  "_t": 1798044919.7133996,
+  "_t": 1798091361.2927198,
   "_v": "2026-12-09e",
   "event_date": "2026-12-28",
   "seg_formats": [
@@ -1201,7 +1164,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1686": {
-  "_t": 1798044919.7109487,
+  "_t": 1798091361.268794,
   "_v": "2026-12-09e",
   "event_date": "2026-12-27",
   "seg_formats": [
@@ -1354,7 +1317,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996393&num2=00000": {
-  "_t": 1798044919.7467704,
+  "_t": 1798091362.9685,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1501,6 +1464,33 @@
   "start": "2026-12-24T12:00+09:00",
   "end": "2026-12-26T23:59+09:00",
   "winner": "2026-12-27T14:00+09:00",
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1822&mari_mode=view@view": {
+  "_t": 1798091361.2947414,
+  "_v": "2026-12-09e",
+  "event_date": "2027-01-09",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1821&mari_mode=view@view": {
+  "_t": 1798091361.2965038,
+  "_v": "2026-12-09e",
+  "event_date": "2027-01-09",
+  "seg_formats": [
+   "영상통화"
+  ],
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
   "public": false,
   "venue": null,
   "last": false

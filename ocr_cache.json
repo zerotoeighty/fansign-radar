@@ -626,20 +626,6 @@
   "public": false,
   "venue": null
  },
- "https://everlineshop.com/events/197f0526-e281-46f4-b436-e16d2919f7ae": {
-  "_t": 1796880962.0931594,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "apply_start": "2026-12-10T14:00+09:00",
-  "apply_end": "2026-12-13T23:59+09:00",
-  "winner": "2026-12-14T15:00+09:00",
-  "formats": [
-   "대면"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://store.frommyarti.com/bundle/31384": {
   "_t": 1796888468.8718977,
   "_v": "2026-12-09e",
@@ -3333,6 +3319,24 @@
   "_t": 1798088775.6186132,
   "_v": "2026-12-09e",
   "images": 5,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1822&mari_mode=view@view": {
+  "_t": 1798092334.9636672,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://m.musicplant.co.kr/board/?db=gallery_1&no=1821&mari_mode=view@view": {
+  "_t": 1798092334.9636672,
+  "_v": "2026-12-09e",
+  "images": 1,
   "formats": [],
   "last": false,
   "public": false,

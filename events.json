@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-24T13:51+09:00",
- "took_seconds": 902.5,
+ "checked_at": "2026-12-24T14:48+09:00",
+ "took_seconds": 1011.2,
  "events": [
   {
    "id": "ca36f27e909b",
@@ -1097,29 +1097,6 @@
    "first_seen": "base@2026-12-14T14:25+09:00"
   },
   {
-   "id": "9f8d0a2e198e",
-   "store": "뮤직플랜트",
-   "artist": "ALPHA DRIVE ONE (알파드라이브원)",
-   "title": "[12/27 OFFLINE] ALPHA DRIVE ONE 2ND MINI ALBUM 'UNBREAKABLE : 少年BEAST' 발매기념 팬사인회 이벤트 당첨자 발표",
-   "url": "https://m.musicplant.co.kr/board/?db=gallery_1&no=1801&mari_mode=view@view",
-   "formats": [
-    "대면"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2026-12-27",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": null,
-   "winner_posted": true,
-   "status": "closed",
-   "artist_raw": "ALPHA DRIVE ONE",
-   "first_seen": "base@2026-12-14T14:25+09:00"
-  },
-  {
    "id": "0e4a6c39e00c",
    "store": "뮤직플랜트",
    "artist": "SUNGHANBIN (성한빈)",
@@ -1753,6 +1730,30 @@
    "first_seen": "2026-12-23T15:56+09:00"
   },
   {
+   "id": "a18baab40d19",
+   "store": "메이크스타",
+   "artist": "YUHZ (유어즈)",
+   "title": "유어즈 (YUHZ) 1st EP [B] SPECIAL OFFLINE&MEET&CALL EVENT",
+   "url": "https://www.makestar.com/product/23019",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-02",
+   "apply_start": "2026-12-24T14:00+09:00",
+   "apply_end": "2026-12-26T23:59+09:00",
+   "winner": "2026-12-28T15:00+09:00",
+   "posted": null,
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "YUHZ (유어즈)",
+   "first_seen": "2026-12-24T14:48+09:00"
+  },
+  {
    "id": "7c1c2f416d3d",
    "store": "뮤직플랜트",
    "artist": "WENDY (웬디)",
@@ -1797,29 +1798,6 @@
    "status": "closed",
    "artist_raw": "WENDY",
    "first_seen": "base@2026-12-17T14:41+09:00"
-  },
-  {
-   "id": "42babb90798f",
-   "store": "뮤직플랜트",
-   "artist": "WENDY (웬디)",
-   "title": "[1/2 ONLINE] WENDY The 4th Mini Album [Gleam Hour] 발매기념 팬사인회 이벤트",
-   "url": "https://m.musicplant.co.kr/board/?db=gallery_1&no=1804&mari_mode=view@view",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-02",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": null,
-   "winner_posted": true,
-   "status": "closed",
-   "artist_raw": "WENDY",
-   "first_seen": "base@2026-12-14T14:25+09:00"
   },
   {
    "id": "4287d9a69808",
@@ -2367,6 +2345,52 @@
    "first_seen": "2026-12-22T15:57+09:00"
   },
   {
+   "id": "ed47a8520ef2",
+   "store": "뮤직플랜트",
+   "artist": "BAE JIN YOUNG (배진영)",
+   "title": "[1/9 ONLINE] 배진영(BAE JIN YOUNG) - 싱글앨범 1집 [26] 발매 기념 이벤트 당첨자 발표",
+   "url": "https://m.musicplant.co.kr/board/?db=gallery_1&no=1822&mari_mode=view@view",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-09",
+   "apply_start": null,
+   "apply_end": null,
+   "winner": null,
+   "posted": null,
+   "winner_posted": true,
+   "status": "closed",
+   "artist_raw": "배진영(BAE JIN YOUNG)",
+   "first_seen": "base@2026-12-24T14:48+09:00"
+  },
+  {
+   "id": "709b5f67bdaa",
+   "store": "뮤직플랜트",
+   "artist": "BAE JIN YOUNG (배진영)",
+   "title": "[1/9 OFFLINE] 배진영(BAE JIN YOUNG) - 싱글앨범 1집 [26] 발매 기념 이벤트 당첨자 발표",
+   "url": "https://m.musicplant.co.kr/board/?db=gallery_1&no=1821&mari_mode=view@view",
+   "formats": [
+    "대면"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-09",
+   "apply_start": null,
+   "apply_end": null,
+   "winner": null,
+   "posted": null,
+   "winner_posted": true,
+   "status": "closed",
+   "artist_raw": "배진영(BAE JIN YOUNG)",
+   "first_seen": "base@2026-12-24T14:48+09:00"
+  },
+  {
    "id": "afe638330597",
    "store": "점프업이엔티",
    "artist": "KickFlip (킥플립)",
@@ -2890,7 +2914,7 @@
   {
    "id": "1381ebe698ec",
    "store": "알라딘",
-   "artist": "배진영",
+   "artist": "BAE JIN YOUNG (배진영)",
    "title": "배진영 - 싱글 1집 영상통화&대면 사인회 이벤트 기간 내 (사인회 응모) 배진영 - 싱글 1집 을 구매하신 분들 중 15명을 영상통화 사인회에, 30명을 대면 사인회에 초대합니다. 기간: 2026.12.24(목) 12:00 ~ 12.26(토) 23:59 영상통화: 2027.1.10(일) 16:00 대면: (영상통화 종료 후 예정) 장소: 서울권/당첨자 개별 공지 발표: 2026.12.27(일) 14:00 응모자 특전: 포토카드(2종 중 1종 랜덤)",
    "url": "https://www.aladin.co.kr/events/wevent.aspx?EventId=319901",
    "formats": [
@@ -2963,7 +2987,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.3,
+   "seconds": 1.1,
    "status": "ok",
    "found": 12,
    "fansign": 8,
@@ -2973,7 +2997,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.3,
+   "seconds": 1.5,
    "status": "ok",
    "found": 11,
    "fansign": 5,
@@ -2983,7 +3007,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.4,
+   "seconds": 1.9,
    "status": "empty",
    "found": 6,
    "fansign": 0,
@@ -2993,7 +3017,7 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 35.0,
+   "seconds": 35.9,
    "status": "ok",
    "found": 39,
    "fansign": 13,
@@ -3003,7 +3027,7 @@
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 3.1,
+   "seconds": 4.5,
    "status": "parse_error",
    "found": 0,
    "fansign": 0,
@@ -3015,7 +3039,7 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 26.0,
+   "seconds": 28.0,
    "status": "ok",
    "found": 68,
    "fansign": 43,
@@ -3025,17 +3049,17 @@
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 0.7,
+   "seconds": 0.9,
    "status": "ok",
-   "found": 19,
-   "fansign": 2,
+   "found": 20,
+   "fansign": 3,
    "empty_ok": false,
-   "count": 2
+   "count": 3
   },
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.3,
+   "seconds": 1.6,
    "status": "ok",
    "found": 21,
    "fansign": 10,
@@ -3045,7 +3069,7 @@
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.6,
+   "seconds": 1.5,
    "status": "ok",
    "found": 15,
    "fansign": 8,
@@ -3055,7 +3079,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 2.1,
+   "seconds": 1.5,
    "status": "ok",
    "found": 12,
    "fansign": 11,
@@ -3065,7 +3089,7 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 1.1,
+   "seconds": 1.4,
    "status": "ok",
    "found": 11,
    "fansign": 9,
@@ -3075,7 +3099,7 @@
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.8,
+   "seconds": 2.9,
    "status": "ok",
    "found": 55,
    "fansign": 24,
@@ -3085,7 +3109,7 @@
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.6,
+   "seconds": 1.8,
    "status": "ok",
    "found": 20,
    "fansign": 9,
@@ -3095,7 +3119,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 1.1,
+   "seconds": 2.1,
    "status": "ok",
    "found": 19,
    "fansign": 1,
@@ -3105,7 +3129,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 1.6,
+   "seconds": 2.2,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -3115,7 +3139,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 1.7,
+   "seconds": 1.6,
    "status": "ok",
    "found": 3,
    "fansign": 2,
@@ -3125,7 +3149,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 32.1,
+   "seconds": 27.0,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -3145,7 +3169,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 2.8,
+   "seconds": 3.3,
    "status": "ok",
    "found": 17,
    "fansign": 13,
@@ -3155,7 +3179,7 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 28.3,
+   "seconds": 18.6,
    "status": "ok",
    "found": 9,
    "fansign": 9,
