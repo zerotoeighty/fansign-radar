@@ -650,21 +650,6 @@
   "public": false,
   "venue": null
  },
- "https://everlineshop.com/events/c1c2b779-01df-4d26-842b-48d328f6804b": {
-  "_t": 1796895688.4316883,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "apply_start": "2026-12-10T00:00+09:00",
-  "apply_end": "2026-12-12T23:59+09:00",
-  "winner": "2026-12-14T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1788&mari_mode=view@view": {
   "_t": 1797781849.8202038,
   "_v": "2026-12-09e",
@@ -1722,7 +1707,7 @@
   "venue": null
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12064/": {
-  "_t": 1798016761.3923733,
+  "_t": 1798106640.5624158,
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
@@ -3488,6 +3473,26 @@
  },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bmp4W1w%3D": {
   "_t": 1798103415.900767,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm56W1w%3D": {
+  "_t": 1798106640.5624158,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bW53UQ%3D%3D": {
+  "_t": 1798106640.5624158,
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],

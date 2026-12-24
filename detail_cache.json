@@ -594,28 +594,6 @@
   "venue": null,
   "last": false
  },
- "https://jumpupent.com/product/detail.html?product_no=11302&cate_no=48&display_group=1": {
-  "_t": 1797843421.1036747,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://jumpupent.com/product/detail.html?product_no=11301&cate_no=48&display_group=1": {
-  "_t": 1797843421.11373,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://everlineshop.com/events/ecc9db55-88b4-47b2-9a53-ce73428c102a": {
   "_t": 1798068979.0668547,
   "_v": "2026-12-09e",
@@ -630,17 +608,6 @@
    "대면",
    "영상통화"
   ]
- },
- "https://jumpupent.com/product/detail.html?product_no=11298&cate_no=48&display_group=1": {
-  "_t": 1797843421.1235409,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=266437&board_no=1": {
   "_t": 1798068979.097989,
@@ -716,28 +683,6 @@
   "venue": null,
   "last": false
  },
- "https://jumpupent.com/product/detail.html?product_no=11297&cate_no=48&display_group=1": {
-  "_t": 1797843419.6703436,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://jumpupent.com/product/detail.html?product_no=11296&cate_no=48&display_group=1": {
-  "_t": 1797843419.6703436,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://jumpupent.com/product/detail.html?product_no=11309&cate_no=48&display_group=1": {
   "_t": 1797932964.2289393,
   "_v": "2026-12-09e",
@@ -749,30 +694,8 @@
   "venue": null,
   "last": false
  },
- "https://jumpupent.com/product/detail.html?product_no=11295&cate_no=48&display_group=1": {
-  "_t": 1797843419.671038,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://jumpupent.com/product/detail.html?product_no=11308&cate_no=48&display_group=1": {
   "_t": 1797932964.2289393,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://jumpupent.com/product/detail.html?product_no=11294&cate_no=48&display_group=1": {
-  "_t": 1797843421.0898688,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -794,28 +717,6 @@
   "start": "2026-12-19T15:00+09:00",
   "end": "2026-12-21T23:59+09:00",
   "winner": "2026-12-22T15:00+09:00",
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://starlikemusic.com/product/fan-sign-event-0102-whib-휘브-the-2nd-mini-album-cherry-pie-random-ver/1325/category/69/display/1/": {
-  "_t": 1797843423.9505048,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://starlikemusic.com/product/11-video-call-event-0102-whib-휘브-the-2nd-mini-album-cherry-pie-random-/1324/category/69/display/1/": {
-  "_t": 1797843423.9623024,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
   "public": false,
   "venue": null,
   "last": false
@@ -1126,7 +1027,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=266862&board_no=1": {
-  "_t": 1798061762.1511295,
+  "_t": 1798105860.992678,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1306,7 +1207,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996395&num2=00000": {
-  "_t": 1798061762.1511295,
+  "_t": 1798105860.992678,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1705,6 +1606,28 @@
  },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bmp4W1w%3D": {
   "_t": 1798102452.4322345,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm56W1w%3D": {
+  "_t": 1798105860.992678,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bW53UQ%3D%3D": {
+  "_t": 1798105860.994695,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
