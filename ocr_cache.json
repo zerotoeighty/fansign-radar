@@ -597,7 +597,7 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996423&num2=00000": {
-  "_t": 1797487074.2355258,
+  "_t": 1798096416.3468294,
   "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-12-10T14:00+09:00",
@@ -612,7 +612,7 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996422&num2=00000": {
-  "_t": 1797487074.2549636,
+  "_t": 1798096416.3566492,
   "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-12-10T14:00+09:00",
@@ -1985,9 +1985,9 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996410&num2=00000": {
-  "_t": 1797487074.259989,
+  "_t": 1798096416.3626919,
   "_v": "2026-12-09e",
-  "images": 6,
+  "images": 1,
   "apply_start": "2026-12-17T14:00+09:00",
   "apply_end": "2026-12-19T23:59+09:00",
   "winner": "2026-12-21T14:00+09:00",
@@ -3338,6 +3338,117 @@
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://beatroad.co.kr/product/팬이벤트-올아워즈-allhours-sixth-mini-album-unbound-발매기념-11-video-call-event-4/12148/category/150/display/1/": {
+  "_t": 1798096416.370514,
+  "_v": "2026-12-09e",
+  "images": 5,
+  "apply_start": "2026-12-24T15:00+09:00",
+  "apply_end": "2026-12-26T23:59+09:00",
+  "winner": "2026-12-28T15:00+09:00",
+  "event_date": "2027-01-02",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://beatroad.co.kr/product/팬이벤트-올아워즈-allhours-sixth-mini-album-unbound-발매기념-fan-sign-event-4차-응모/12147/category/150/display/1/": {
+  "_t": 1798096416.378597,
+  "_v": "2026-12-09e",
+  "images": 5,
+  "apply_start": "2026-12-24T15:00+09:00",
+  "apply_end": "2026-12-26T23:59+09:00",
+  "winner": "2026-12-28T15:00+09:00",
+  "event_date": "2027-01-02",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://store.frommyarti.com/bundle/31483": {
+  "_t": 1798096416.3826437,
+  "_v": "2026-12-09e",
+  "images": 4,
+  "apply_start": "2026-12-24T15:00+09:00",
+  "apply_end": "2026-12-27T23:59+09:00",
+  "winner": "2026-12-28T00:00+09:00",
+  "event_date": "2027-01-07",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/11-video-call-event-0102-close-your-eyes-클로즈-유어-아이즈-the-4th-mini-album/1335/category/69/display/1/": {
+  "_t": 1798096416.394497,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-24T15:00+09:00",
+  "apply_end": "2026-12-26T23:59+09:00",
+  "winner": "2026-12-27T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/fan-sign-event-0102-close-your-eyes-클로즈-유어-아이즈-the-4th-mini-album-256t/1334/category/69/display/1/": {
+  "_t": 1798096416.406328,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-24T15:00+09:00",
+  "apply_end": "2026-12-26T23:59+09:00",
+  "winner": "2026-12-27T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm51W1w%3D": {
+  "_t": 1798096416.4083424,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bm99W1w%3D": {
+  "_t": 1798096416.4083424,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://dearmymuse.com/product/0109-11-영상통화-팬사인회-8turn에잇턴-싱글-3집-8x/6774/category/65/display/1/": {
+  "_t": 1798096416.4163928,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2026-12-24T15:00+09:00",
+  "apply_end": "2026-12-26T23:59+09:00",
+  "winner": "2026-12-28T15:00+09:00",
+  "formats": [
+   "영상통화"
+  ],
   "last": false,
   "public": false,
   "venue": null
