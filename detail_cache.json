@@ -428,7 +428,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12054/": {
-  "_t": 1798163892.8532493,
+  "_t": 1798208785.677478,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -2031,6 +2031,28 @@
  },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bmd3UQ%3D%3D": {
   "_t": 1798201585.257048,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bWp3UQ%3D%3D": {
+  "_t": 1798208785.677478,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm59W1w%3D": {
+  "_t": 1798208785.6762297,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
