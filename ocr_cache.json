@@ -737,20 +737,6 @@
   "public": false,
   "venue": null
  },
- "https://everlineshop.com/events/340305b2-ac91-4981-8c1c-2f612674a423": {
-  "_t": 1796981821.8530896,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "apply_start": "2026-12-11T18:00+09:00",
-  "apply_end": "2026-12-13T23:59+09:00",
-  "winner": "2026-12-14T11:00+09:00",
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1797&mari_mode=view@view": {
   "_t": 1797321717.3388004,
   "_v": "2026-12-09e",
@@ -1610,7 +1596,7 @@
   "venue": null
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12064/": {
-  "_t": 1798106640.5624158,
+  "_t": 1798195383.6102793,
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
@@ -2225,7 +2211,7 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1741&type=ing": {
-  "_t": 1797584636.2803671,
+  "_t": 1798195383.6420534,
   "_v": "2026-12-09e",
   "images": 6,
   "apply_start": "2026-12-18T17:00+09:00",
@@ -2240,7 +2226,7 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996414&num2=00000": {
-  "_t": 1797587974.3224626,
+  "_t": 1798195383.6180665,
   "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-12-18T18:00+09:00",
@@ -2609,7 +2595,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1810&mari_mode=view@view": {
-  "_t": 1798103415.896735,
+  "_t": 1798195383.6102793,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
@@ -2618,7 +2604,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1809&mari_mode=view@view": {
-  "_t": 1798103415.8987508,
+  "_t": 1798195383.6122928,
   "_v": "2026-12-09e",
   "images": 6,
   "formats": [],
@@ -3841,6 +3827,21 @@
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://withmuu.com/goods/event_sale.php?sno=1749&type=ing": {
+  "_t": 1798195383.6326346,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-25T18:00+09:00",
+  "apply_end": "2026-12-27T23:59+09:00",
+  "winner": "2026-12-28T14:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
   "last": false,
   "public": false,
   "venue": null
