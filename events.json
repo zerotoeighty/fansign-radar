@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-25T20:25+09:00",
- "took_seconds": 713.5,
+ "checked_at": "2026-12-25T21:25+09:00",
+ "took_seconds": 739.9,
  "events": [
   {
    "id": "bf78a19fd8a7",
@@ -126,7 +126,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "LEECHANGSUB (이창섭)",
+   "artist_raw": "이창섭",
    "first_seen": "2026-12-07T14:25+09:00"
   },
   {
@@ -151,7 +151,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "OURBIRTHDAY (아워벌스데이)",
+   "artist_raw": "아워벌스데이 (OURBIRTHDAY)",
    "first_seen": "2026-12-10T14:25+09:00"
   },
   {
@@ -249,7 +249,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "WhOLLiN (홀린)",
+   "artist_raw": "홀린 (WhOLLiN)",
    "first_seen": "2026-12-17T14:41+09:00"
   },
   {
@@ -348,7 +348,7 @@
    "posted": "2026-12-11",
    "winner_posted": false,
    "status": "unknown",
-   "artist_raw": "ARTMS (아르테미스)",
+   "artist_raw": "아르테미스 (ARTMS)",
    "first_seen": "2026-12-11T16:25+09:00"
   },
   {
@@ -647,7 +647,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "LUN8 (루네이트)",
+   "artist_raw": "루네이트 (LUN8)",
    "first_seen": "2026-12-21T14:56+09:00"
   },
   {
@@ -696,7 +696,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "open",
-   "artist_raw": "KiiiKiii (키키)",
+   "artist_raw": "키키 (KiiiKiii)",
    "first_seen": "2026-12-23T14:47+09:00"
   },
   {
@@ -981,7 +981,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "idntt (아이덴티티)",
+   "artist_raw": "아이덴티티 (idntt)",
    "first_seen": "2026-12-20T12:38+09:00"
   },
   {
@@ -1097,10 +1097,10 @@
    "winner": "2026-12-21T11:00+09:00",
    "posted": "2026-12-16",
    "winner_posted": false,
+   "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "XngHan&Xoul (승한)",
-   "first_seen": "2026-12-18T18:44+09:00",
-   "schedule_src": "image"
+   "artist_raw": "승한 (XngHan&Xoul)",
+   "first_seen": "2026-12-18T18:44+09:00"
   },
   {
    "id": "62b814912472",
@@ -1170,7 +1170,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "XLOV (엑스러브)",
+   "artist_raw": "엑스러브 (XLOV)",
    "first_seen": "2026-12-22T17:01+09:00"
   },
   {
@@ -1269,7 +1269,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "OH MY GIRL (오마이걸)",
+   "artist_raw": "오마이걸 (OH MY GIRL)",
    "first_seen": "2026-12-01T17:25+09:00"
   },
   {
@@ -1294,7 +1294,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "AMPERS&ONE (앰퍼샌드원)",
+   "artist_raw": "앰퍼샌드원 (AMPERS&ONE)",
    "first_seen": "2026-12-22T15:57+09:00"
   },
   {
@@ -1561,7 +1561,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "WENDY (웬디)",
+   "artist_raw": "웬디 (WENDY)",
    "first_seen": "2026-12-21T10:16+09:00"
   },
   {
@@ -1764,11 +1764,11 @@
    "first_seen": "2026-12-24T15:57+09:00"
   },
   {
-   "id": "d6ee3c07fddf",
+   "id": "3c7381dd3ed1",
    "store": "블루드림미디어",
    "artist": "KickFlip (킥플립)",
    "title": "(0107 개인영통) 킥플립(KickFlip) - The 5th Mini Album 'KICK OFF THE WALL Pt. 1' (PHOTOBOOK Ver.)",
-   "url": "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=Z253UQ%3D%3D",
+   "url": "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm91W1w%3D",
    "formats": [
     "영상통화"
    ],
@@ -1783,15 +1783,15 @@
    "posted": null,
    "winner_posted": false,
    "status": "unknown",
-   "artist_raw": "KickFlip (킥플립)",
-   "first_seen": "2026-12-25T17:52+09:00"
+   "artist_raw": "킥플립(KickFlip)",
+   "first_seen": "2026-12-25T21:25+09:00"
   },
   {
-   "id": "34a69323a503",
+   "id": "aefa7e8261af",
    "store": "블루드림미디어",
    "artist": "KickFlip (킥플립)",
    "title": "(0107 대면) 킥플립(KickFlip) - The 5th Mini Album 'KICK OFF THE WALL Pt. 1' (PHOTOBOOK Ver.)",
-   "url": "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bm96W1w%3D",
+   "url": "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bmd3UQ%3D%3D",
    "formats": [
     "대면"
    ],
@@ -1806,8 +1806,8 @@
    "posted": null,
    "winner_posted": false,
    "status": "unknown",
-   "artist_raw": "KickFlip (킥플립)",
-   "first_seen": "2026-12-25T13:52+09:00"
+   "artist_raw": "킥플립(KickFlip)",
+   "first_seen": "2026-12-25T21:25+09:00"
   },
   {
    "id": "2592fb054483",
@@ -1857,7 +1857,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "ARTMS (아르테미스)",
+   "artist_raw": "아르테미스 (ARTMS)",
    "first_seen": "2026-12-20T17:39+09:00"
   },
   {
@@ -2004,7 +2004,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "MODYSSEY (모디세이)",
+   "artist_raw": "모디세이 (MODYSSEY)",
    "first_seen": "2026-12-18T15:52+09:00"
   },
   {
@@ -2227,7 +2227,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "open",
-   "artist_raw": "OURBIRTHDAY (아워벌스데이)",
+   "artist_raw": "아워벌스데이 (OURBIRTHDAY)",
    "first_seen": "2026-12-23T14:47+09:00"
   },
   {
@@ -2445,7 +2445,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "oftheblue (오브더블루)",
+   "artist_raw": "오브더블루 (oftheblue)",
    "first_seen": "2026-12-14T12:25+09:00"
   },
   {
@@ -2494,7 +2494,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "NOWZ (나우즈)",
+   "artist_raw": "나우즈 (NOWZ)",
    "first_seen": "base@2026-11-25T06:07+09:00"
   },
   {
@@ -2519,7 +2519,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "HIGHLIGHT (하이라이트)",
+   "artist_raw": "하이라이트 (HIGHLIGHT)",
    "first_seen": "base@2026-11-25T06:07+09:00"
   },
   {
@@ -2618,7 +2618,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "NOWZ (나우즈)",
+   "artist_raw": "나우즈 (NOWZ)",
    "first_seen": "base@2026-11-25T06:07+09:00"
   },
   {
@@ -2817,7 +2817,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "open",
-   "artist_raw": "ZEROBASEONE (제로베이스원)",
+   "artist_raw": "제로베이스원 (ZEROBASEONE)",
    "first_seen": "2026-12-25T17:03+09:00"
   },
   {
@@ -2842,7 +2842,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "closed",
-   "artist_raw": "LNGSHOT (롱샷)",
+   "artist_raw": "롱샷 (LNGSHOT)",
    "first_seen": "2026-12-21T12:53+09:00"
   },
   {
@@ -2962,7 +2962,7 @@
    "winner_posted": false,
    "schedule_src": "image",
    "status": "open",
-   "artist_raw": "xikers (싸이커스)",
+   "artist_raw": "싸이커스 (xikers)",
    "first_seen": "2026-12-23T12:47+09:00"
   },
   {
@@ -2993,7 +2993,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.3,
+   "seconds": 1.2,
    "status": "ok",
    "found": 12,
    "fansign": 7,
@@ -3003,7 +3003,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.1,
+   "seconds": 1.4,
    "status": "ok",
    "found": 11,
    "fansign": 5,
@@ -3013,7 +3013,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.7,
+   "seconds": 1.9,
    "status": "ok",
    "found": 8,
    "fansign": 2,
@@ -3023,7 +3023,7 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 31.6,
+   "seconds": 32.9,
    "status": "ok",
    "found": 41,
    "fansign": 15,
@@ -3033,7 +3033,7 @@
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 2.9,
+   "seconds": 2.6,
    "status": "parse_error",
    "found": 0,
    "fansign": 0,
@@ -3045,7 +3045,7 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 24.1,
+   "seconds": 24.5,
    "status": "ok",
    "found": 66,
    "fansign": 42,
@@ -3055,7 +3055,7 @@
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 1.2,
+   "seconds": 0.8,
    "status": "ok",
    "found": 27,
    "fansign": 8,
@@ -3065,7 +3065,7 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.1,
+   "seconds": 1.5,
    "status": "ok",
    "found": 20,
    "fansign": 9,
@@ -3075,7 +3075,7 @@
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.6,
+   "seconds": 1.8,
    "status": "ok",
    "found": 15,
    "fansign": 8,
@@ -3085,7 +3085,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.2,
+   "seconds": 1.3,
    "status": "ok",
    "found": 12,
    "fansign": 11,
@@ -3095,25 +3095,27 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 110.8,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='www.kpop2gether.com', port=443): Max retries exceeded with url: /board/board.html?code=912enter_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='w",
-   "count": 0,
-   "carried": 2
+   "seconds": 1.1,
+   "status": "ok",
+   "found": 11,
+   "fansign": 9,
+   "empty_ok": false,
+   "count": 2
   },
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 111.0,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='applemusic.co.kr', port=443): Max retries exceeded with url: /board/board.html?code=applemusic_board2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ap",
-   "count": 0,
-   "carried": 21
+   "seconds": 2.0,
+   "status": "ok",
+   "found": 56,
+   "fansign": 25,
+   "empty_ok": false,
+   "count": 21
   },
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.4,
+   "seconds": 1.7,
    "status": "ok",
    "found": 20,
    "fansign": 8,
@@ -3133,16 +3135,17 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 110.9,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='thebdm.co.kr', port=443): Max retries exceeded with url: /shop/shopbrand.html?xcode=003&type=N&mcode=001 (Caused by ConnectTimeoutError(<HTTPSConnection(host=",
-   "count": 0,
-   "carried": 2
+   "seconds": 4.3,
+   "status": "ok",
+   "found": 2,
+   "fansign": 2,
+   "empty_ok": true,
+   "count": 2
   },
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 1.3,
+   "seconds": 2.9,
    "status": "ok",
    "found": 6,
    "fansign": 5,
@@ -3152,7 +3155,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 16.0,
+   "seconds": 25.2,
    "status": "ok",
    "found": 34,
    "fansign": 22,
@@ -3162,7 +3165,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 2.0,
+   "seconds": 2.8,
    "status": "ok",
    "found": 314,
    "fansign": 1,
@@ -3172,7 +3175,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 1.3,
+   "seconds": 1.4,
    "status": "ok",
    "found": 17,
    "fansign": 13,
@@ -3182,10 +3185,10 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 23.8,
+   "seconds": 16.6,
    "status": "ok",
-   "found": 8,
-   "fansign": 8,
+   "found": 10,
+   "fansign": 10,
    "empty_ok": true,
    "count": 2
   }

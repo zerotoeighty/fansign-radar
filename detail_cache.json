@@ -356,17 +356,6 @@
    "영상통화"
   ]
  },
- "https://store.frommyarti.com/bundle/31420": {
-  "_t": 1797939681.84734,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://sound-wave.co.kr/board/free/read.html?no=265356&board_no=1": {
   "_t": 1798181994.824475,
   "_v": "2026-12-09e",
@@ -1100,7 +1089,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996395&num2=00000": {
-  "_t": 1798152146.5417888,
+  "_t": 1798201585.2567158,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1241,7 +1230,7 @@
   "last": false
  },
  "https://store.frommyarti.com/bundle/31491": {
-  "_t": 1798155436.18594,
+  "_t": 1798201585.257048,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -2020,6 +2009,28 @@
  },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=Z253UQ%3D%3D": {
   "_t": 1798188762.7237413,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm91W1w%3D": {
+  "_t": 1798201585.257048,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bmd3UQ%3D%3D": {
+  "_t": 1798201585.257048,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
