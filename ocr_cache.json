@@ -680,20 +680,6 @@
   "public": false,
   "venue": null
  },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/12004/": {
-  "_t": 1796974799.0646765,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "apply_start": "2026-12-11T15:00+09:00",
-  "apply_end": "2026-12-13T23:59+09:00",
-  "winner": "2026-12-14T00:00+09:00",
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://withmuu.com/goods/event_sale.php?sno=1726&type=ing": {
   "_t": 1797581758.3827415,
   "_v": "2026-12-09e",
@@ -705,48 +691,6 @@
    "대면",
    "영상통화"
   ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11951/": {
-  "_t": 1796974799.0826259,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://1stmusic.co.kr/article/팬사인회-공지/1002/11950/": {
-  "_t": 1796974799.090705,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11252&cate_no=48&display_group=1": {
-  "_t": 1796974799.0922914,
-  "_v": "2026-12-09e",
-  "images": 1,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11251&cate_no=48&display_group=1": {
-  "_t": 1796974799.0927134,
-  "_v": "2026-12-09e",
-  "images": 1,
-  "formats": [],
   "last": false,
   "public": false,
   "venue": null
@@ -2119,7 +2063,7 @@
   "venue": null
  },
  "https://everlineshop.com/events/ecc9db55-88b4-47b2-9a53-ce73428c102a": {
-  "_t": 1797577469.8922532,
+  "_t": 1798186819.2904117,
   "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-18T15:00+09:00",
@@ -2152,7 +2096,7 @@
   "venue": null
  },
  "https://sound-wave.co.kr/board/free/read.html?no=266437&board_no=1": {
-  "_t": 1797577469.9002876,
+  "_t": 1798186819.3042543,
   "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-18T15:00+09:00",
@@ -2250,9 +2194,9 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996407&num2=00000": {
-  "_t": 1797577469.934844,
+  "_t": 1798186819.312299,
   "_v": "2026-12-09e",
-  "images": 6,
+  "images": 1,
   "apply_start": "2026-12-18T19:00+09:00",
   "apply_end": "2026-12-20T23:59+09:00",
   "winner": "2026-12-21T15:00+09:00",
@@ -2265,7 +2209,7 @@
   "venue": null
  },
  "https://m2urecord.com/article/m2u-event/1/11194/": {
-  "_t": 1797577469.9403403,
+  "_t": 1798186819.3289337,
   "_v": "2026-12-09e",
   "images": 2,
   "apply_start": "2026-12-18T15:00+09:00",
@@ -3853,6 +3797,30 @@
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=a2V9": {
+  "_t": 1798186819.3042543,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996388&num2=00000": {
+  "_t": 1798186819.3208585,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2026-12-25T17:00+09:00",
+  "apply_end": "2026-12-27T23:59+09:00",
+  "winner": "2026-12-28T16:59+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
   "last": false,
   "public": false,
   "venue": null
