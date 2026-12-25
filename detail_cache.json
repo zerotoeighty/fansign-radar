@@ -1230,7 +1230,7 @@
   "last": false
  },
  "https://www.aladin.co.kr/events/wevent.aspx?EventId=319901": {
-  "_t": 1798177879.2358491,
+  "_t": 1798223183.229737,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-24T12:00+09:00",
@@ -1883,7 +1883,7 @@
   "last": false
  },
  "https://everlineshop.com/events/ed2169dd-972a-4f2a-8406-ac6965729481": {
-  "_t": 1798177879.2297962,
+  "_t": 1798223183.1980908,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2026-12-25T14:00+09:00",
@@ -2075,6 +2075,28 @@
  },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=aGZ3UQ%3D%3D": {
   "_t": 1798219567.1048095,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=Z2l3UQ%3D%3D": {
+  "_t": 1798223183.229737,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bmt1W1w%3D": {
+  "_t": 1798223183.229737,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
