@@ -668,38 +668,6 @@
   "public": false,
   "venue": null
  },
- "https://beatroad.co.kr/product/팬이벤트-82major-2nd-single-album-heat-발매기념-video-call-event-poca-ver-3차-응/12132/category/150/display/1/": {
-  "_t": 1796967792.7785113,
-  "_v": "2026-12-09e",
-  "images": 6,
-  "apply_start": "2026-12-11T14:00+09:00",
-  "apply_end": "2026-12-13T23:59+09:00",
-  "winner": "2026-12-14T15:00+09:00",
-  "event_date": "2027-01-03",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://beatroad.co.kr/product/팬이벤트-82major-2nd-single-album-heat-발매기념-fan-sign-event-photobook-ver-3/12131/category/150/display/1/": {
-  "_t": 1796967792.7883196,
-  "_v": "2026-12-09e",
-  "images": 5,
-  "apply_start": "2026-12-11T14:00+09:00",
-  "apply_end": "2026-12-13T23:59+09:00",
-  "winner": "2026-12-14T15:00+09:00",
-  "event_date": "2027-01-03",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://everlineshop.com/events/e6b3cb7e-2e46-49fa-af02-7dc91bba0ef7": {
   "_t": 1797598884.0675359,
   "_v": "2026-12-09e",
@@ -3807,6 +3775,39 @@
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bml7W1w%3D": {
+  "_t": 1798178609.9057276,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bml0W1w%3D": {
+  "_t": 1798178609.9057276,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/ed2169dd-972a-4f2a-8406-ac6965729481": {
+  "_t": 1798178609.9057276,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "apply_start": "2026-12-25T00:00+09:00",
+  "apply_end": "2026-12-28T23:59+09:00",
+  "formats": [
+   "영상통화"
+  ],
   "last": false,
   "public": false,
   "venue": null
