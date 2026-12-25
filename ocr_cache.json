@@ -366,15 +366,6 @@
   "public": false,
   "venue": null
  },
- "https://m.musicplant.co.kr/board/?db=gallery_1&no=1780&mari_mode=view@view": {
-  "_t": 1797021756.4858012,
-  "_v": "2026-12-09e",
-  "images": 6,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://withmuu.com/goods/event_sale.php?sno=1713&type=ing": {
   "_t": 1797360184.5379803,
   "_v": "2026-12-09e",
@@ -974,7 +965,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1800&mari_mode=view@view": {
-  "_t": 1798145648.5995169,
+  "_t": 1798234975.8309207,
   "_v": "2026-12-09e",
   "images": 6,
   "formats": [],
@@ -3964,6 +3955,26 @@
   "formats": [
    "영상통화"
   ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bm15W1w%3D": {
+  "_t": 1798234975.8329315,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bmx3UQ%3D%3D": {
+  "_t": 1798234975.8329315,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
   "last": false,
   "public": false,
   "venue": null
