@@ -668,15 +668,6 @@
   "public": false,
   "venue": null
  },
- "https://jumpupent.com/product/detail.html?product_no=11245&cate_no=48&display_group=1": {
-  "_t": 1796952977.1395254,
-  "_v": "2026-12-09e",
-  "images": 3,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://beatroad.co.kr/product/팬이벤트-82major-2nd-single-album-heat-발매기념-video-call-event-poca-ver-3차-응/12132/category/150/display/1/": {
   "_t": 1796967792.7785113,
   "_v": "2026-12-09e",
@@ -3742,6 +3733,26 @@
  },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bWZ3UQ%3D%3D": {
   "_t": 1798156446.1065276,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bmh8W1w%3D": {
+  "_t": 1798164774.0776865,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bG13UQ%3D%3D": {
+  "_t": 1798164774.0776865,
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
