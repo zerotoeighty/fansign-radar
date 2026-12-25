@@ -723,7 +723,7 @@
   "venue": null
  },
  "https://withmuu.com/goods/event_sale.php?sno=1727&type=ing": {
-  "_t": 1797581758.401571,
+  "_t": 1798189691.4551506,
   "_v": "2026-12-09e",
   "images": 6,
   "apply_start": "2026-12-11T15:00+09:00",
@@ -3821,6 +3821,26 @@
    "대면",
    "영상통화"
   ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=Z253UQ%3D%3D": {
+  "_t": 1798189691.4571683,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bmp%2BW1w%3D": {
+  "_t": 1798189691.4571683,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
   "last": false,
   "public": false,
   "venue": null
