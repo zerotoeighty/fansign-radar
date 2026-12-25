@@ -1773,7 +1773,7 @@
   "last": false
  },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bml4W1w%3D": {
-  "_t": 1798155436.1839192,
+  "_t": 1798235720.388086,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1975,7 +1975,7 @@
   "last": false
  },
  "https://whosfanstore.com/products/0314-%EB%8B%A8%EC%B2%B4-%EC%98%81%EC%83%81%ED%86%B5%ED%99%94-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-dragon-pony-%EB%93%9C%EB%9E%98%EA%B3%A4%ED%8F%AC%EB%8B%88-ep-run-run-run-red-ver-black-ver": {
-  "_t": 1798185866.824096,
+  "_t": 1798235720.388086,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -2152,6 +2152,17 @@
  },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bmx3UQ%3D%3D": {
   "_t": 1798233996.3663285,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=aGV9": {
+  "_t": 1798235720.388086,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
