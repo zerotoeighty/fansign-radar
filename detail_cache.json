@@ -154,36 +154,6 @@
   "venue": null,
   "last": false
  },
- "https://hellolive.tv/ko/detail/1665": {
-  "_t": 1797936464.0836797,
-  "_v": "2026-12-09e",
-  "event_date": "2026-12-20",
-  "seg_formats": [
-   "영상통화"
-  ],
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://hellolive.tv/ko/detail/1663": {
-  "_t": 1797936464.0836797,
-  "_v": "2026-12-09e",
-  "event_date": "2026-12-20",
-  "seg_formats": [
-   "영상통화"
-  ],
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://everlineshop.com/events/02db6a09-6516-4d8d-acc3-244e6c1c41ec": {
   "_t": 1798001463.0541282,
   "_v": "2026-12-09e",
@@ -961,7 +931,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=266862&board_no=1": {
-  "_t": 1798152146.5417888,
+  "_t": 1798198064.571768,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
