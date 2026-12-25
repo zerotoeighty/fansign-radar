@@ -66,7 +66,7 @@
   "last": false
  },
  "https://hellolive.tv/ko/detail/1644": {
-  "_t": 1798127159.2204301,
+  "_t": 1798170696.9039726,
   "_v": "2026-12-09e",
   "event_date": "2026-12-27",
   "gone": false,
@@ -1386,7 +1386,7 @@
   "last": false
  },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bm99W1w%3D": {
-  "_t": 1798095505.4469178,
+  "_t": 1798170696.9039726,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1892,6 +1892,17 @@
  },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=Zm53UQ%3D%3D": {
   "_t": 1798166895.638892,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bmp5W1w%3D": {
+  "_t": 1798170696.9039726,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
