@@ -3521,7 +3521,7 @@
   "venue": null
  },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=a2d3UQ%3D%3D": {
-  "_t": 1798134915.1212976,
+  "_t": 1798260102.720864,
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [
@@ -4076,6 +4076,15 @@
  },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=amp3UQ%3D%3D": {
   "_t": 1798256528.1283147,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bGd3UQ%3D%3D": {
+  "_t": 1798260102.722624,
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
