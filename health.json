@@ -12,7 +12,7 @@
   "alerted": false
  },
  "뮤직아트": {
-  "fails": 110,
+  "fails": 111,
   "alerted": true,
   "last": "목록 구조를 못 찾았어요 (사이트가 바뀌었을 수 있어요)"
  },
@@ -57,8 +57,9 @@
   "alerted": false
  },
  "스타라이크뮤직": {
-  "fails": 0,
-  "alerted": false
+  "fails": 1,
+  "alerted": false,
+  "last": "목록 구조를 못 찾았어요 (사이트가 바뀌었을 수 있어요)"
  },
  "후즈팬": {
   "fails": 0,
@@ -100,7 +101,7 @@
   "alerted": false
  },
  "_empty:엠투유": {
-  "since": null,
+  "since": "2026-12-27T00:27+09:00",
   "alerted": false
  },
  "_odd:비트로드": {
@@ -108,7 +109,7 @@
   "alerted": false
  },
  "_empty:비트로드": {
-  "since": null,
+  "since": "2026-12-27T00:27+09:00",
   "alerted": false
  },
  "_odd:헬로라이브": {
