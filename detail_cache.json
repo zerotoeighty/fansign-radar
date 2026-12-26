@@ -229,17 +229,6 @@
   "venue": null,
   "last": false
  },
- "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996425&num2=00000": {
-  "_t": 1798009061.6264167,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1791&mari_mode=view@view": {
   "_t": 1798251054.7661989,
   "_v": "2026-12-09e",
@@ -550,17 +539,6 @@
   "venue": null,
   "last": false
  },
- "https://beatroad.co.kr/product/팬이벤트-에이댑-adap-1st-mini-album-all-dreams-are-possible-발매기념-group-video-/12145/category/150/display/1/": {
-  "_t": 1798009059.039245,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": "2026-12-19T12:00+09:00",
-  "end": "2026-12-23T23:59+09:00",
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://hellolive.tv/ko/detail/1681": {
   "_t": 1798080546.1032639,
   "_v": "2026-12-09e",
@@ -590,17 +568,6 @@
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996406&num2=00000": {
   "_t": 1798233994.8952396,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
- "https://sound-wave.co.kr/board/free/read.html?no=266974&board_no=1": {
-  "_t": 1798009060.4917002,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1450,7 +1417,7 @@
   "last": false
  },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bmp4W1w%3D": {
-  "_t": 1798102452.4322345,
+  "_t": 1798269985.4061587,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -2291,6 +2258,17 @@
  },
  "https://sound-wave.co.kr/board/free/read.html?no=267838&board_no=1": {
   "_t": 1798266391.3816187,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bGt3UQ%3D%3D": {
+  "_t": 1798269985.4056523,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
