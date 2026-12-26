@@ -737,38 +737,6 @@
   "public": false,
   "venue": null
  },
- "https://withmuu.com/goods/event_sale.php?sno=1733&type=ing": {
-  "_t": 1797053748.4990244,
-  "_v": "2026-12-09e",
-  "images": 6,
-  "apply_start": "2026-12-12T14:00+09:00",
-  "apply_end": "2026-12-14T23:59+09:00",
-  "winner": "2026-12-15T14:00+09:00",
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11248&cate_no=48&display_group=1": {
-  "_t": 1797053748.501041,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11247&cate_no=48&display_group=1": {
-  "_t": 1797053748.5030582,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://everlineshop.com/events/aff132df-2124-4a7c-8606-124c1e1f15c2": {
   "_t": 1797663777.4157653,
   "_v": "2026-12-09e",
@@ -4085,6 +4053,26 @@
  },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bGd3UQ%3D%3D": {
   "_t": 1798260102.722624,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bmt8W1w%3D": {
+  "_t": 1798263397.754604,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bmZ3UQ%3D%3D": {
+  "_t": 1798263397.754604,
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],

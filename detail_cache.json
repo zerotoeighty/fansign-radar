@@ -154,21 +154,6 @@
   "venue": null,
   "last": false
  },
- "https://everlineshop.com/events/02db6a09-6516-4d8d-acc3-244e6c1c41ec": {
-  "_t": 1798001463.0541282,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false,
-  "formats": [
-   "대면",
-   "영상통화"
-  ]
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996418&num2=00000": {
   "_t": 1798226795.0504677,
   "_v": "2026-12-09e",
@@ -2262,6 +2247,28 @@
  },
  "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bGd3UQ%3D%3D": {
   "_t": 1798259188.9054945,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320333&xcode=003&mcode=002&scode=&type=Y&sort=regdate&current_category=003002&search=&GfDT=bmZ3UQ%3D%3D": {
+  "_t": 1798262784.4604485,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://thebdm.co.kr/shop/shopdetail.html?branduid=10320334&xcode=003&mcode=001&scode=&type=Y&sort=regdate&current_category=003001&search=&GfDT=bmt8W1w%3D": {
+  "_t": 1798262784.4604485,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
