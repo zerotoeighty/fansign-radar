@@ -354,40 +354,10 @@
   "public": false,
   "venue": null
  },
- "https://withmuu.com/goods/event_sale.php?sno=1726&type=ing": {
-  "_t": 1797581758.3827415,
-  "_v": "2026-12-09e",
-  "images": 6,
-  "apply_start": "2026-12-11T15:00+09:00",
-  "apply_end": "2026-12-13T23:59+09:00",
-  "winner": "2026-12-14T15:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996420&num2=00000": {
   "_t": 1798227656.0986207,
   "_v": "2026-12-09e",
   "images": 1,
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://everlineshop.com/events/e415eede-9f9a-4b48-87d6-72ca13444067": {
-  "_t": 1797581758.3917787,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "apply_start": "2026-12-11T00:00+09:00",
-  "apply_end": "2026-12-13T23:59+09:00",
-  "winner": "2026-12-14T17:00+09:00",
   "formats": [
    "대면",
    "영상통화"
@@ -851,24 +821,6 @@
   "public": false,
   "venue": null
  },
- "https://jumpupent.com/product/detail.html?product_no=11291&cate_no=48&display_group=1": {
-  "_t": 1797577469.8930254,
-  "_v": "2026-12-09e",
-  "images": 1,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11290&cate_no=48&display_group=1": {
-  "_t": 1797577469.8930254,
-  "_v": "2026-12-09e",
-  "images": 1,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://sound-wave.co.kr/board/free/read.html?no=266437&board_no=1": {
   "_t": 1798186819.3042543,
   "_v": "2026-12-09e",
@@ -884,91 +836,8 @@
   "public": false,
   "venue": null
  },
- "https://starlikemusic.com/product/11-video-call-event-1230-xlov엑스러브-3rd-mini-album-i-랜덤-ver/1323/category/69/display/1/": {
-  "_t": 1797577469.9081435,
-  "_v": "2026-12-09e",
-  "images": 3,
-  "apply_start": "2026-12-18T15:00+09:00",
-  "apply_end": "2026-12-20T23:59+09:00",
-  "winner": "2026-12-21T15:00+09:00",
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://starlikemusic.com/product/11-one-day-video-call-event-1230-xlov엑스러브-3rd-mini-album-i-랜덤-ver/1322/category/69/display/1/": {
-  "_t": 1797577469.9143307,
-  "_v": "2026-12-09e",
-  "images": 3,
-  "apply_start": "2026-12-18T15:00+09:00",
-  "apply_end": "2026-12-20T23:59+09:00",
-  "winner": "2026-12-21T15:00+09:00",
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://starlikemusic.com/product/custom-unit-video-call-event-1230-xlov엑스러브-3rd-mini-album-i-랜덤-ver/1321/category/69/display/1/": {
-  "_t": 1797577469.9195735,
-  "_v": "2026-12-09e",
-  "images": 3,
-  "apply_start": "2026-12-18T15:00+09:00",
-  "apply_end": "2026-12-20T23:59+09:00",
-  "winner": "2026-12-21T15:00+09:00",
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://starlikemusic.com/product/relay-video-call-event-1230-xlov엑스러브-3rd-mini-album-i-랜덤-ver/1320/category/69/display/1/": {
-  "_t": 1797577469.9258468,
-  "_v": "2026-12-09e",
-  "images": 3,
-  "apply_start": "2026-12-18T15:00+09:00",
-  "apply_end": "2026-12-20T23:59+09:00",
-  "winner": "2026-12-21T15:00+09:00",
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11302&cate_no=48&display_group=1": {
-  "_t": 1797577469.9273422,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11301&cate_no=48&display_group=1": {
-  "_t": 1797577469.9273422,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11298&cate_no=48&display_group=1": {
-  "_t": 1797577469.929348,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996407&num2=00000": {
-  "_t": 1798186819.312299,
+  "_t": 1798792997.7059696,
   "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-12-18T19:00+09:00",
@@ -2585,9 +2454,9 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996388&num2=00000": {
-  "_t": 1798186819.3208585,
+  "_t": 1798792997.72182,
   "_v": "2026-12-09e",
-  "images": 6,
+  "images": 1,
   "apply_start": "2026-12-25T17:00+09:00",
   "apply_end": "2026-12-27T23:59+09:00",
   "winner": "2026-12-28T16:59+09:00",
@@ -3549,7 +3418,7 @@
   "venue": null
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999753&num2=00000&number=242&lock=N": {
-  "_t": 1798704327.4507403,
+  "_t": 1798792997.7137663,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [
@@ -3591,10 +3460,13 @@
   "venue": null
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996374&num2=00000": {
-  "_t": 1798702934.7677321,
+  "_t": 1798792997.6979127,
   "_v": "2026-12-09e",
-  "images": 6,
+  "images": 1,
+  "apply_start": "2026-12-30T14:00+09:00",
+  "apply_end": "2027-01-01T11:59+09:00",
   "formats": [
+   "대면",
    "영상통화"
   ],
   "last": false,
