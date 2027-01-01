@@ -1172,5 +1172,49 @@
   "public": false,
   "venue": null,
   "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11363&cate_no=48&display_group=1": {
+  "_t": 1798781177.4123762,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11361&cate_no=48&display_group=1": {
+  "_t": 1798781177.414384,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://beatroad.co.kr/product/팬이벤트-슈퍼주니어-de-정규-2집-the-1515-part-1-발매기념-fan-sign-event-응모-sun-ver/12220/category/150/display/1/": {
+  "_t": 1798781177.38459,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": "2027-01-01T13:00+09:00",
+  "end": "2027-01-03T23:59+09:00",
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11362&cate_no=48&display_group=1": {
+  "_t": 1798781177.4139671,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
  }
 }

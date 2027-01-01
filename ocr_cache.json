@@ -3894,5 +3894,46 @@
   "last": false,
   "public": false,
   "venue": null
+ },
+ "https://beatroad.co.kr/product/팬이벤트-슈퍼주니어-de-정규-2집-the-1515-part-1-발매기념-fan-sign-event-응모-sun-ver/12220/category/150/display/1/": {
+  "_t": 1798781775.3813994,
+  "_v": "2026-12-09e",
+  "images": 4,
+  "apply_start": "2027-01-01T13:00+09:00",
+  "apply_end": "2027-01-03T23:59+09:00",
+  "event_date": "2027-01-17",
+  "formats": [
+   "대면"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11363&cate_no=48&display_group=1": {
+  "_t": 1798781775.3834739,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11362&cate_no=48&display_group=1": {
+  "_t": 1798781775.3848906,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11361&cate_no=48&display_group=1": {
+  "_t": 1798781775.3854837,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
  }
 }
