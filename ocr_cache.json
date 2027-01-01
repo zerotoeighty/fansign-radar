@@ -179,50 +179,6 @@
   "public": false,
   "venue": null
  },
- "https://dearmymuse.com/product/1220-13-스페셜-대면-이벤트-루시lucy-2027-seasons-greetings-our/6717/category/65/display/1/": {
-  "_t": 1797594766.8925633,
-  "_v": "2026-12-09e",
-  "images": 4,
-  "apply_start": "2026-11-26T15:00+09:00",
-  "apply_end": "2026-11-29T23:59+09:00",
-  "winner": "2026-11-30T15:00+09:00",
-  "formats": [
-   "대면"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://dearmymuse.com/product/1227-11-영상통화-팬사인회-원어스oneus-2027-seasons-greetings-sunlit-pharmacy/6719/category/65/display/1/": {
-  "_t": 1797594766.898978,
-  "_v": "2026-12-09e",
-  "images": 3,
-  "apply_start": "2026-11-26T15:00+09:00",
-  "apply_end": "2026-11-30T23:59+09:00",
-  "winner": "2026-12-01T18:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://dearmymuse.com/product/1227-대면-팬사인회-원어스oneus-2027-seasons-greetings-sunlit-pharmacy/6718/category/65/display/1/": {
-  "_t": 1797594766.90519,
-  "_v": "2026-12-09e",
-  "images": 3,
-  "apply_start": "2026-11-26T15:00+09:00",
-  "apply_end": "2026-11-30T23:59+09:00",
-  "winner": "2026-12-01T18:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996437&num2=00000": {
   "_t": 1798576853.357308,
   "_v": "2026-12-09e",
@@ -338,18 +294,6 @@
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://everlineshop.com/events/e6b3cb7e-2e46-49fa-af02-7dc91bba0ef7": {
-  "_t": 1797598884.0675359,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
   "last": false,
   "public": false,
   "venue": null
@@ -1783,7 +1727,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1822&mari_mode=view@view": {
-  "_t": 1798720591.7195096,
+  "_t": 1798810778.3480766,
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
@@ -1792,7 +1736,7 @@
   "venue": null
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1821&mari_mode=view@view": {
-  "_t": 1798720591.7202716,
+  "_t": 1798810778.3480766,
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
