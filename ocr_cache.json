@@ -809,19 +809,6 @@
   "public": false,
   "venue": null
  },
- "https://store.frommyarti.com/bundle/31456": {
-  "_t": 1797573295.5810363,
-  "_v": "2026-12-09e",
-  "images": 4,
-  "apply_start": "2026-12-18T14:00+09:00",
-  "apply_end": "2026-12-20T23:59+09:00",
-  "winner": "2026-12-21T00:00+09:00",
-  "event_date": "2026-12-26",
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1819&mari_mode=view@view": {
   "_t": 1798378785.730415,
   "_v": "2026-12-09e",
@@ -836,36 +823,6 @@
   "_v": "2026-12-09e",
   "images": 1,
   "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://starlikemusic.com/product/fan-sign-event-1228-정대현jung-dae-hyun-the-2nd-mini-album-puzzlove-squis/1319/category/69/display/1/": {
-  "_t": 1797573295.5928307,
-  "_v": "2026-12-09e",
-  "images": 3,
-  "apply_start": "2026-12-18T14:00+09:00",
-  "apply_end": "2026-12-21T11:59+09:00",
-  "winner": "2026-12-21T17:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://starlikemusic.com/product/11-video-call-event-1228-정대현jung-dae-hyun-the-2nd-mini-album-puzzlove-/1317/category/69/display/1/": {
-  "_t": 1797573295.6026192,
-  "_v": "2026-12-09e",
-  "images": 3,
-  "apply_start": "2026-12-18T14:00+09:00",
-  "apply_end": "2026-12-21T11:59+09:00",
-  "winner": "2026-12-21T17:00+09:00",
-  "formats": [
-   "대면",
-   "영상통화"
-  ],
   "last": false,
   "public": false,
   "venue": null
@@ -2561,7 +2518,7 @@
   "venue": null
  },
  "https://everlineshop.com/events/ed2169dd-972a-4f2a-8406-ac6965729481": {
-  "_t": 1798178609.9057276,
+  "_t": 1798785430.9580011,
   "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-12-25T00:00+09:00",
@@ -3929,6 +3886,102 @@
  },
  "https://jumpupent.com/product/detail.html?product_no=11361&cate_no=48&display_group=1": {
   "_t": 1798781775.3854837,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11377&cate_no=48&display_group=1": {
+  "_t": 1798785430.9380379,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11375&cate_no=48&display_group=1": {
+  "_t": 1798785430.9380379,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11374&cate_no=48&display_group=1": {
+  "_t": 1798785430.9400446,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11373&cate_no=48&display_group=1": {
+  "_t": 1798785430.9400446,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/11-one-day-video-call-event-0105-xlov엑스러브-3rd-mini-album-i-랜덤-ver/1349/category/69/display/1/": {
+  "_t": 1798785430.9460657,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2027-01-01T15:00+09:00",
+  "apply_end": "2027-01-03T23:59+09:00",
+  "winner": "2027-01-04T15:00+09:00",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/relay-video-call-event-0105-xlov엑스러브-3rd-mini-album-i-랜덤-ver/1348/category/69/display/1/": {
+  "_t": 1798785430.952085,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2027-01-01T15:00+09:00",
+  "apply_end": "2027-01-03T23:59+09:00",
+  "winner": "2027-01-04T15:00+09:00",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://starlikemusic.com/product/custom-unit-video-call-event-0105-xlov엑스러브-3rd-mini-album-i-랜덤-ver/1347/category/69/display/1/": {
+  "_t": 1798785430.9580011,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2027-01-01T15:00+09:00",
+  "apply_end": "2027-01-03T23:59+09:00",
+  "winner": "2027-01-04T15:00+09:00",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11345&cate_no=48&display_group=1": {
+  "_t": 1798785430.9597511,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11325&cate_no=48&display_group=1": {
+  "_t": 1798785430.9600997,
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],

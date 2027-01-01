@@ -44,7 +44,7 @@
   "last": false
  },
  "https://m2urecord.com/article/m2u-event/1/11151/": {
-  "_t": 1798737989.055552,
+  "_t": 1798784783.7302709,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -55,7 +55,7 @@
   "last": false
  },
  "https://m2urecord.com/article/m2u-event/1/11148/": {
-  "_t": 1798737989.055552,
+  "_t": 1798784783.7317004,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -181,7 +181,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12102/": {
-  "_t": 1798737990.5128024,
+  "_t": 1798784786.6631722,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -238,7 +238,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12149/": {
-  "_t": 1798737990.4969149,
+  "_t": 1798784786.3738585,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -249,7 +249,7 @@
   "last": false
  },
  "https://1stmusic.co.kr/article/팬사인회-공지/1002/12137/": {
-  "_t": 1798737990.5049858,
+  "_t": 1798784786.5900228,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -271,7 +271,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=266862&board_no=1": {
-  "_t": 1798737989.0616035,
+  "_t": 1798784784.9918444,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -282,7 +282,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996396&num2=00000": {
-  "_t": 1798737990.4415536,
+  "_t": 1798784785.8863487,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -326,7 +326,7 @@
   "last": false
  },
  "https://everlineshop.com/events/bb61813e-14f8-47de-856e-48b315fa41d2": {
-  "_t": 1798737989.055552,
+  "_t": 1798784783.7302709,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -636,7 +636,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996385&num2=00000": {
-  "_t": 1798737990.2669256,
+  "_t": 1798784785.8645031,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -647,7 +647,7 @@
   "last": false
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996384&num2=00000": {
-  "_t": 1798737990.181935,
+  "_t": 1798784785.6970196,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -841,7 +841,7 @@
   "last": false
  },
  "https://m.musicplant.co.kr/board/?db=gallery_1&no=1803&mari_mode=view@view": {
-  "_t": 1798737989.0636191,
+  "_t": 1798784785.0069435,
   "_v": "2026-12-09e",
   "event_date": "2027-01-02",
   "gone": false,
@@ -853,7 +853,7 @@
   "last": false
  },
  "https://sound-wave.co.kr/board/free/read.html?no=268110&board_no=1": {
-  "_t": 1798737989.0616035,
+  "_t": 1798784784.941711,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1208,6 +1208,105 @@
  },
  "https://jumpupent.com/product/detail.html?product_no=11362&cate_no=48&display_group=1": {
   "_t": 1798781177.4139671,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11377&cate_no=48&display_group=1": {
+  "_t": 1798784783.732279,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11375&cate_no=48&display_group=1": {
+  "_t": 1798784783.734289,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11345&cate_no=48&display_group=1": {
+  "_t": 1798784783.734289,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11374&cate_no=48&display_group=1": {
+  "_t": 1798784784.6160226,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11373&cate_no=48&display_group=1": {
+  "_t": 1798784784.787219,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11325&cate_no=48&display_group=1": {
+  "_t": 1798784784.8010273,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/relay-video-call-event-0105-xlov엑스러브-3rd-mini-album-i-랜덤-ver/1348/category/69/display/1/": {
+  "_t": 1798784785.9284444,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/custom-unit-video-call-event-0105-xlov엑스러브-3rd-mini-album-i-랜덤-ver/1347/category/69/display/1/": {
+  "_t": 1798784786.0101237,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://starlikemusic.com/product/11-one-day-video-call-event-0105-xlov엑스러브-3rd-mini-album-i-랜덤-ver/1349/category/69/display/1/": {
+  "_t": 1798784785.9099646,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
