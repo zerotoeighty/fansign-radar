@@ -1,6 +1,6 @@
 {
- "checked_at": "2027-01-02T15:25+09:00",
- "took_seconds": 884.7,
+ "checked_at": "2027-01-02T16:25+09:00",
+ "took_seconds": 625.7,
  "events": [
   {
    "id": "f249bfa851ec",
@@ -50,6 +50,32 @@
    "status": "closed",
    "artist_raw": "앰퍼샌드원 (AMPERS&ONE)",
    "first_seen": "2026-12-22T15:57+09:00"
+  },
+  {
+   "id": "c82df48a7ffa",
+   "store": "점프업이엔티",
+   "artist": "tripleS (트리플에스)",
+   "title": "tripleS <LOVE&POP> pt.1 MEET&CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2136341176194158779",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-02",
+   "apply_start": null,
+   "apply_end": "2026-12-27T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2136341176194158779",
+   "status": "closed",
+   "artist_raw": "tripleS",
+   "first_seen": "base@2026-12-28T00:25+09:00"
   },
   {
    "id": "12415c4b53e2",
@@ -191,6 +217,32 @@
    "status": "closed",
    "artist_raw": "웬디 (WENDY)",
    "first_seen": "2026-12-21T10:16+09:00"
+  },
+  {
+   "id": "72923030d79a",
+   "store": "점프업이엔티",
+   "artist": "idntt (아이덴티티)",
+   "title": "idntt <itsnotover> MEET&CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2136341180866601093",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-03",
+   "apply_start": null,
+   "apply_end": "2026-12-27T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2136341180866601093",
+   "status": "closed",
+   "artist_raw": "idntt",
+   "first_seen": "base@2026-12-28T00:25+09:00"
   },
   {
    "id": "45c1c7567080",
@@ -337,6 +389,31 @@
    "status": "open",
    "artist_raw": "엑스러브 (XLOV)",
    "first_seen": "2026-12-31T15:25+09:00"
+  },
+  {
+   "id": "b986021d1b79",
+   "store": "점프업이엔티",
+   "artist": "tripleS (트리플에스)",
+   "title": "tripleS <LOVE&POP> pt.1 VIDEO CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2137790728499802548",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-05",
+   "apply_start": null,
+   "apply_end": "2026-12-31T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2137790728499802548",
+   "status": "closed",
+   "artist_raw": "tripleS",
+   "first_seen": "base@2027-01-01T00:25+09:00"
   },
   {
    "id": "aa13c7745c14",
@@ -529,10 +606,36 @@
    "winner": "2027-01-05T14:00+09:00",
    "posted": "2026-12-30",
    "winner_posted": false,
+   "schedule_src": "image",
    "status": "open",
    "artist_raw": "XLOV",
-   "first_seen": "2027-01-02T15:25+09:00",
-   "schedule_src": "image"
+   "first_seen": "2027-01-02T15:25+09:00"
+  },
+  {
+   "id": "6b89c443fc58",
+   "store": "점프업이엔티",
+   "artist": "xikers (싸이커스)",
+   "title": "xikers(싸이커스) - 8TH MINI ALBUM [ROUTE ZERO : The CALLING] MEET & CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2135254883574202446",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-07",
+   "apply_start": null,
+   "apply_end": "2026-12-24T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2135254883574202446",
+   "status": "closed",
+   "artist_raw": "xikers(싸이커스)",
+   "first_seen": "base@2026-12-25T00:45+09:00"
   },
   {
    "id": "7eecfb800d84",
@@ -679,10 +782,10 @@
    "winner": "2026-12-30T15:00+09:00",
    "posted": "2026-12-24",
    "winner_posted": false,
-   "schedule_src": "image",
    "status": "closed",
    "artist_raw": "THE WIND(더윈드)",
-   "first_seen": "2026-12-26T15:25+09:00"
+   "first_seen": "2026-12-26T15:25+09:00",
+   "schedule_src": "image"
   },
   {
    "id": "b33a4f5aeebe",
@@ -910,6 +1013,32 @@
    "status": "closed",
    "artist_raw": "WOOAH(우아)",
    "first_seen": "base@2026-12-21T14:56+09:00"
+  },
+  {
+   "id": "94b1d8b325aa",
+   "store": "점프업이엔티",
+   "artist": "ARTMS (아르테미스)",
+   "title": "ARTMS <Hyper-Ego> MEET&CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2135254011821666379",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-09",
+   "apply_start": null,
+   "apply_end": "2026-12-24T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2135254011821666379",
+   "status": "closed",
+   "artist_raw": "ARTMS",
+   "first_seen": "base@2026-12-25T00:45+09:00"
   },
   {
    "id": "f005bc792fd3",
@@ -1256,6 +1385,56 @@
    "first_seen": "2026-12-31T15:25+09:00"
   },
   {
+   "id": "e92c83be1101",
+   "store": "점프업이엔티",
+   "artist": "tripleS (트리플에스)",
+   "title": "[1/9 1:1 영상통화 EVENT] tripleS (트리플에스) [LOVE&POP] pt.1 (Objekt Music Album)",
+   "url": "https://jumpupent.com/product/detail.html?product_no=11388&cate_no=48&display_group=1",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-09",
+   "apply_start": null,
+   "apply_end": "2027-01-04T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2139240274819985785",
+   "status": "open",
+   "artist_raw": "tripleS (트리플에스)",
+   "first_seen": "2027-01-02T15:25+09:00"
+  },
+  {
+   "id": "33ca3a28fe78",
+   "store": "점프업이엔티",
+   "artist": "tripleS (트리플에스)",
+   "title": "[1/9 대면 EVENT] tripleS (트리플에스) [LOVE&POP] pt.1 (Objekt Music Album)",
+   "url": "https://jumpupent.com/product/detail.html?product_no=11387&cate_no=48&display_group=1",
+   "formats": [
+    "대면"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-09",
+   "apply_start": null,
+   "apply_end": "2027-01-04T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2139240274819985785",
+   "status": "open",
+   "artist_raw": "tripleS (트리플에스)",
+   "first_seen": "2027-01-02T15:25+09:00"
+  },
+  {
    "id": "49c489be35c3",
    "store": "메이크스타",
    "artist": "OURBIRTHDAY (아워벌스데이)",
@@ -1325,50 +1504,30 @@
    "first_seen": "base@2026-12-24T14:48+09:00"
   },
   {
-   "id": "e92c83be1101",
+   "id": "c60d70d3fb30",
    "store": "점프업이엔티",
-   "artist": "tripleS (트리플에스)",
-   "title": "[1/9 1:1 영상통화 EVENT] tripleS (트리플에스) [LOVE&POP] pt.1 (Objekt Music Album)",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11388&cate_no=48&display_group=1",
+   "artist": "KickFlip (킥플립)",
+   "title": "KickFlip 미니 5집 <KICK OFF THE WALL Pt. 1> MEET&CALL EVENT",
+   "url": "https://x.com/JumpUp_ent/status/2135254013620736428",
    "formats": [
+    "대면",
     "영상통화"
    ],
    "overseas": false,
    "public": false,
    "last_fansign": false,
    "venue": null,
-   "event_date": "2027-01-09",
+   "event_date": "2027-01-10",
    "apply_start": null,
-   "apply_end": null,
+   "apply_end": "2026-12-25T23:59+09:00",
    "winner": null,
    "posted": null,
    "winner_posted": false,
-   "status": "unknown",
-   "artist_raw": "tripleS (트리플에스)",
-   "first_seen": "2027-01-02T15:25+09:00"
-  },
-  {
-   "id": "33ca3a28fe78",
-   "store": "점프업이엔티",
-   "artist": "tripleS (트리플에스)",
-   "title": "[1/9 대면 EVENT] tripleS (트리플에스) [LOVE&POP] pt.1 (Objekt Music Album)",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11387&cate_no=48&display_group=1",
-   "formats": [
-    "대면"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-09",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "unknown",
-   "artist_raw": "tripleS (트리플에스)",
-   "first_seen": "2027-01-02T15:25+09:00"
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2135254013620736428",
+   "status": "closed",
+   "artist_raw": "KickFlip",
+   "first_seen": "base@2026-12-26T00:25+09:00"
   },
   {
    "id": "008603c0baa0",
@@ -1537,10 +1696,10 @@
    "winner": "2027-01-06T15:00+09:00",
    "posted": "2027-01-02",
    "winner_posted": false,
+   "schedule_src": "image",
    "status": "open",
    "artist_raw": "더윈드 (The Wind)",
-   "first_seen": "2027-01-02T15:25+09:00",
-   "schedule_src": "image"
+   "first_seen": "2027-01-02T15:25+09:00"
   },
   {
    "id": "9dc79b876e69",
@@ -2062,6 +2221,81 @@
    "first_seen": "2026-12-31T18:25+09:00"
   },
   {
+   "id": "2ee654070baa",
+   "store": "점프업이엔티",
+   "artist": "ARTMS (아르테미스)",
+   "title": "[1/16 단체 영상통화 EVENT] ARTMS (아르테미스) [Hyper-Ego] (Objekt Music Album)",
+   "url": "https://jumpupent.com/product/detail.html?product_no=11391&cate_no=48&display_group=1",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-16",
+   "apply_start": null,
+   "apply_end": "2027-01-04T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2139240271959171545",
+   "status": "open",
+   "artist_raw": "ARTMS (아르테미스)",
+   "first_seen": "2027-01-02T15:25+09:00"
+  },
+  {
+   "id": "8ee0d9bedb85",
+   "store": "점프업이엔티",
+   "artist": "ARTMS (아르테미스)",
+   "title": "[1/16 1:1 영상통화 EVENT] ARTMS (아르테미스) [Hyper-Ego] (Objekt Music Album)",
+   "url": "https://jumpupent.com/product/detail.html?product_no=11390&cate_no=48&display_group=1",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-16",
+   "apply_start": null,
+   "apply_end": "2027-01-04T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2139240271959171545",
+   "status": "open",
+   "artist_raw": "ARTMS (아르테미스)",
+   "first_seen": "2027-01-02T15:25+09:00"
+  },
+  {
+   "id": "1ee0fc36715b",
+   "store": "점프업이엔티",
+   "artist": "ARTMS (아르테미스)",
+   "title": "[1/16 대면 EVENT] ARTMS (아르테미스) [Hyper-Ego] (Objekt Music Album)",
+   "url": "https://jumpupent.com/product/detail.html?product_no=11389&cate_no=48&display_group=1",
+   "formats": [
+    "대면"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-16",
+   "apply_start": null,
+   "apply_end": "2027-01-04T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2139240271959171545",
+   "status": "open",
+   "artist_raw": "ARTMS (아르테미스)",
+   "first_seen": "2027-01-02T15:25+09:00"
+  },
+  {
    "id": "b6a5f800fd51",
    "store": "비트로드",
    "artist": "NouerA (누에라)",
@@ -2080,10 +2314,10 @@
    "winner": "2027-01-05T15:00+09:00",
    "posted": null,
    "winner_posted": false,
+   "event_date_src": "image",
    "status": "open",
    "artist_raw": "NouerA (누에라)",
-   "first_seen": "2027-01-02T15:25+09:00",
-   "event_date_src": "image"
+   "first_seen": "2027-01-02T15:25+09:00"
   },
   {
    "id": "67a9d7b0530a",
@@ -2105,78 +2339,9 @@
    "winner": "2027-01-05T15:00+09:00",
    "posted": null,
    "winner_posted": false,
+   "event_date_src": "image",
    "status": "open",
    "artist_raw": "NouerA (누에라)",
-   "first_seen": "2027-01-02T15:25+09:00",
-   "event_date_src": "image"
-  },
-  {
-   "id": "2ee654070baa",
-   "store": "점프업이엔티",
-   "artist": "ARTMS (아르테미스)",
-   "title": "[1/16 단체 영상통화 EVENT] ARTMS (아르테미스) [Hyper-Ego] (Objekt Music Album)",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11391&cate_no=48&display_group=1",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-16",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "unknown",
-   "artist_raw": "ARTMS (아르테미스)",
-   "first_seen": "2027-01-02T15:25+09:00"
-  },
-  {
-   "id": "8ee0d9bedb85",
-   "store": "점프업이엔티",
-   "artist": "ARTMS (아르테미스)",
-   "title": "[1/16 1:1 영상통화 EVENT] ARTMS (아르테미스) [Hyper-Ego] (Objekt Music Album)",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11390&cate_no=48&display_group=1",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-16",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "unknown",
-   "artist_raw": "ARTMS (아르테미스)",
-   "first_seen": "2027-01-02T15:25+09:00"
-  },
-  {
-   "id": "1ee0fc36715b",
-   "store": "점프업이엔티",
-   "artist": "ARTMS (아르테미스)",
-   "title": "[1/16 대면 EVENT] ARTMS (아르테미스) [Hyper-Ego] (Objekt Music Album)",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11389&cate_no=48&display_group=1",
-   "formats": [
-    "대면"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-16",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "unknown",
-   "artist_raw": "ARTMS (아르테미스)",
    "first_seen": "2027-01-02T15:25+09:00"
   },
   {
@@ -2322,10 +2487,10 @@
    "winner": "2027-01-05T17:00+09:00",
    "posted": "2026-12-31",
    "winner_posted": false,
+   "schedule_src": "image",
    "status": "open",
    "artist_raw": "AMPERS&ONE (앰퍼샌드원)",
-   "first_seen": "2027-01-02T15:25+09:00",
-   "schedule_src": "image"
+   "first_seen": "2027-01-02T15:25+09:00"
   },
   {
    "id": "fd52336008c8",
@@ -2353,6 +2518,81 @@
    "first_seen": "2027-01-02T12:25+09:00"
   },
   {
+   "id": "5dcf5f1666f6",
+   "store": "점프업이엔티",
+   "artist": "MCND (엠씨엔디)",
+   "title": "[1/17 1:1 영상통화 EVENT] 엠씨엔디 (MCND) - 7th Mini Album [Devil Youth Club] (앨범2종 중 랜덤1종)",
+   "url": "https://jumpupent.com/product/detail.html?product_no=11384&cate_no=48&display_group=1",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-17",
+   "apply_start": null,
+   "apply_end": "2027-01-05T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2139240271552672049",
+   "status": "open",
+   "artist_raw": "엠씨엔디 (MCND)",
+   "first_seen": "2027-01-02T15:25+09:00"
+  },
+  {
+   "id": "d8e5fafd8876",
+   "store": "점프업이엔티",
+   "artist": "MCND (엠씨엔디)",
+   "title": "[1/17 커스텀 유닛 영상통화 EVENT] 엠씨엔디 (MCND) - 7th Mini Album [Devil Youth Club] (앨범2종 중 랜덤1종)",
+   "url": "https://jumpupent.com/product/detail.html?product_no=11383&cate_no=48&display_group=1",
+   "formats": [
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-17",
+   "apply_start": null,
+   "apply_end": "2027-01-05T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2139240271552672049",
+   "status": "open",
+   "artist_raw": "엠씨엔디 (MCND)",
+   "first_seen": "2027-01-02T15:25+09:00"
+  },
+  {
+   "id": "0a487bfa7fe2",
+   "store": "점프업이엔티",
+   "artist": "MCND (엠씨엔디)",
+   "title": "[1/17 대면 EVENT] 엠씨엔디 (MCND) - 7th Mini Album [Devil Youth Club] (앨범2종 중 랜덤1종)",
+   "url": "https://jumpupent.com/product/detail.html?product_no=11381&cate_no=48&display_group=1",
+   "formats": [
+    "대면"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-17",
+   "apply_start": null,
+   "apply_end": "2027-01-05T23:59+09:00",
+   "winner": null,
+   "posted": null,
+   "winner_posted": false,
+   "schedule_src": "x",
+   "schedule_url": "https://x.com/JumpUp_ent/status/2139240271552672049",
+   "status": "open",
+   "artist_raw": "엠씨엔디 (MCND)",
+   "first_seen": "2027-01-02T15:25+09:00"
+  },
+  {
    "id": "91e74b99caa8",
    "store": "애플뮤직",
    "artist": "CUTIE STREET (큐티 스트리트)",
@@ -2376,75 +2616,6 @@
    "status": "open",
    "artist_raw": "큐티 스트리트 (CUTIE STREET)",
    "first_seen": "2026-12-28T11:25+09:00"
-  },
-  {
-   "id": "5dcf5f1666f6",
-   "store": "점프업이엔티",
-   "artist": "MCND (엠씨엔디)",
-   "title": "[1/17 1:1 영상통화 EVENT] 엠씨엔디 (MCND) - 7th Mini Album [Devil Youth Club] (앨범2종 중 랜덤1종)",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11384&cate_no=48&display_group=1",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-17",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "unknown",
-   "artist_raw": "엠씨엔디 (MCND)",
-   "first_seen": "2027-01-02T15:25+09:00"
-  },
-  {
-   "id": "d8e5fafd8876",
-   "store": "점프업이엔티",
-   "artist": "MCND (엠씨엔디)",
-   "title": "[1/17 커스텀 유닛 영상통화 EVENT] 엠씨엔디 (MCND) - 7th Mini Album [Devil Youth Club] (앨범2종 중 랜덤1종)",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11383&cate_no=48&display_group=1",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-17",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "unknown",
-   "artist_raw": "엠씨엔디 (MCND)",
-   "first_seen": "2027-01-02T15:25+09:00"
-  },
-  {
-   "id": "0a487bfa7fe2",
-   "store": "점프업이엔티",
-   "artist": "MCND (엠씨엔디)",
-   "title": "[1/17 대면 EVENT] 엠씨엔디 (MCND) - 7th Mini Album [Devil Youth Club] (앨범2종 중 랜덤1종)",
-   "url": "https://jumpupent.com/product/detail.html?product_no=11381&cate_no=48&display_group=1",
-   "formats": [
-    "대면"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-17",
-   "apply_start": null,
-   "apply_end": null,
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "status": "unknown",
-   "artist_raw": "엠씨엔디 (MCND)",
-   "first_seen": "2027-01-02T15:25+09:00"
   },
   {
    "id": "7b04828b2d19",
@@ -2843,7 +3014,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.2,
+   "seconds": 0.8,
    "status": "ok",
    "found": 12,
    "fansign": 8,
@@ -2853,7 +3024,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.5,
+   "seconds": 1.0,
    "status": "ok",
    "found": 11,
    "fansign": 5,
@@ -2863,7 +3034,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.8,
+   "seconds": 1.0,
    "status": "ok",
    "found": 17,
    "fansign": 7,
@@ -2873,7 +3044,7 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 33.7,
+   "seconds": 29.0,
    "status": "ok",
    "found": 31,
    "fansign": 8,
@@ -2883,7 +3054,7 @@
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 3.4,
+   "seconds": 2.1,
    "status": "parse_error",
    "found": 0,
    "fansign": 0,
@@ -2895,7 +3066,7 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 26.9,
+   "seconds": 18.1,
    "status": "ok",
    "found": 48,
    "fansign": 27,
@@ -2905,7 +3076,7 @@
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 0.8,
+   "seconds": 0.6,
    "status": "ok",
    "found": 25,
    "fansign": 7,
@@ -2915,17 +3086,17 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.6,
+   "seconds": 1.0,
    "status": "ok",
    "found": 24,
    "fansign": 20,
    "empty_ok": false,
-   "count": 21
+   "count": 27
   },
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.6,
+   "seconds": 1.4,
    "status": "ok",
    "found": 15,
    "fansign": 8,
@@ -2935,7 +3106,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.6,
+   "seconds": 1.3,
    "status": "ok",
    "found": 11,
    "fansign": 11,
@@ -2945,7 +3116,7 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 1.2,
+   "seconds": 0.8,
    "status": "ok",
    "found": 11,
    "fansign": 9,
@@ -2955,7 +3126,7 @@
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 1.9,
+   "seconds": 1.1,
    "status": "ok",
    "found": 63,
    "fansign": 31,
@@ -2965,7 +3136,7 @@
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.8,
+   "seconds": 1.4,
    "status": "ok",
    "found": 20,
    "fansign": 8,
@@ -2975,7 +3146,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 0.7,
+   "seconds": 0.9,
    "status": "empty",
    "found": 19,
    "fansign": 0,
@@ -2985,7 +3156,7 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 4.0,
+   "seconds": 1.5,
    "status": "empty",
    "found": 0,
    "fansign": 0,
@@ -2995,7 +3166,7 @@
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 4.0,
+   "seconds": 2.7,
    "status": "ok",
    "found": 5,
    "fansign": 4,
@@ -3005,7 +3176,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 22.6,
+   "seconds": 25.5,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -3015,7 +3186,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 3.0,
+   "seconds": 2.0,
    "status": "empty",
    "found": 303,
    "fansign": 0,
@@ -3025,7 +3196,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 1.9,
+   "seconds": 1.5,
    "status": "ok",
    "found": 17,
    "fansign": 12,
@@ -3035,10 +3206,10 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 15.2,
+   "seconds": 23.2,
    "status": "ok",
-   "found": 3,
-   "fansign": 3,
+   "found": 10,
+   "fansign": 10,
    "empty_ok": true,
    "count": 1
   }
