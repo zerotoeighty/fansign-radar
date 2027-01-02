@@ -1,6 +1,6 @@
 {
- "checked_at": "2027-01-03T04:25+09:00",
- "took_seconds": 152.3,
+ "checked_at": "2027-01-03T05:25+09:00",
+ "took_seconds": 78.5,
  "events": [
   {
    "id": "5c63a697f2d2",
@@ -26,32 +26,6 @@
    "status": "closed",
    "artist_raw": "웬디 (WENDY)",
    "first_seen": "2026-12-21T10:16+09:00"
-  },
-  {
-   "id": "72923030d79a",
-   "store": "점프업이엔티",
-   "artist": "idntt (아이덴티티)",
-   "title": "idntt <itsnotover> MEET&CALL EVENT",
-   "url": "https://x.com/JumpUp_ent/status/2136341180866601093",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-03",
-   "apply_start": null,
-   "apply_end": "2026-12-27T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2136341180866601093",
-   "status": "closed",
-   "artist_raw": "idntt",
-   "first_seen": "base@2026-12-28T00:25+09:00"
   },
   {
    "id": "45c1c7567080",
@@ -198,31 +172,6 @@
    "status": "closed",
    "artist_raw": "엑스러브 (XLOV)",
    "first_seen": "2026-12-31T15:25+09:00"
-  },
-  {
-   "id": "b986021d1b79",
-   "store": "점프업이엔티",
-   "artist": "tripleS (트리플에스)",
-   "title": "tripleS <LOVE&POP> pt.1 VIDEO CALL EVENT",
-   "url": "https://x.com/JumpUp_ent/status/2137790728499802548",
-   "formats": [
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-05",
-   "apply_start": null,
-   "apply_end": "2026-12-31T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2137790728499802548",
-   "status": "closed",
-   "artist_raw": "tripleS",
-   "first_seen": "base@2027-01-01T00:25+09:00"
   },
   {
    "id": "aa13c7745c14",
@@ -419,32 +368,6 @@
    "status": "open",
    "artist_raw": "XLOV",
    "first_seen": "2027-01-02T15:25+09:00"
-  },
-  {
-   "id": "6b89c443fc58",
-   "store": "점프업이엔티",
-   "artist": "xikers (싸이커스)",
-   "title": "xikers(싸이커스) - 8TH MINI ALBUM [ROUTE ZERO : The CALLING] MEET & CALL EVENT",
-   "url": "https://x.com/JumpUp_ent/status/2135254883574202446",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-07",
-   "apply_start": null,
-   "apply_end": "2026-12-24T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2135254883574202446",
-   "status": "closed",
-   "artist_raw": "xikers(싸이커스)",
-   "first_seen": "base@2026-12-25T00:45+09:00"
   },
   {
    "id": "7eecfb800d84",
@@ -775,32 +698,6 @@
    "first_seen": "base@2026-12-21T14:56+09:00"
   },
   {
-   "id": "94b1d8b325aa",
-   "store": "점프업이엔티",
-   "artist": "ARTMS (아르테미스)",
-   "title": "ARTMS <Hyper-Ego> MEET&CALL EVENT",
-   "url": "https://x.com/JumpUp_ent/status/2135254011821666379",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-09",
-   "apply_start": null,
-   "apply_end": "2026-12-24T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2135254011821666379",
-   "status": "closed",
-   "artist_raw": "ARTMS",
-   "first_seen": "base@2026-12-25T00:45+09:00"
-  },
-  {
    "id": "f005bc792fd3",
    "store": "디어마이뮤즈",
    "artist": "8TURN (에잇턴)",
@@ -921,32 +818,6 @@
    "status": "closed",
    "artist_raw": "KickFlip",
    "first_seen": "2026-12-30T15:25+09:00"
-  },
-  {
-   "id": "b8fbc62f609c",
-   "store": "점프업이엔티",
-   "artist": "idntt (아이덴티티)",
-   "title": "idntt <itsnotover> MEET&CALL EVENT",
-   "url": "https://x.com/JumpUp_ent/status/2138515500267175967",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-09",
-   "apply_start": null,
-   "apply_end": "2027-01-02T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2138515500267175967",
-   "status": "closed",
-   "artist_raw": "idntt",
-   "first_seen": "base@2027-01-03T00:25+09:00"
   },
   {
    "id": "f83c41405e2d",
@@ -1189,32 +1060,6 @@
    "status": "closed",
    "artist_raw": "배진영(BAE JIN YOUNG)",
    "first_seen": "base@2026-12-24T14:48+09:00"
-  },
-  {
-   "id": "c60d70d3fb30",
-   "store": "점프업이엔티",
-   "artist": "KickFlip (킥플립)",
-   "title": "KickFlip 미니 5집 <KICK OFF THE WALL Pt. 1> MEET&CALL EVENT",
-   "url": "https://x.com/JumpUp_ent/status/2135254013620736428",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-10",
-   "apply_start": null,
-   "apply_end": "2026-12-25T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2135254013620736428",
-   "status": "closed",
-   "artist_raw": "KickFlip",
-   "first_seen": "base@2026-12-26T00:25+09:00"
   },
   {
    "id": "008603c0baa0",
@@ -1808,32 +1653,6 @@
    "status": "closed",
    "artist_raw": "NiziU(니쥬)",
    "first_seen": "2026-12-29T11:25+09:00"
-  },
-  {
-   "id": "3ef3826c23ba",
-   "store": "점프업이엔티",
-   "artist": "ONF (온앤오프)",
-   "title": "온앤오프(ONF) - 10TH MINI ALBUM NOCTURNE MEET&CALL EVENT",
-   "url": "https://x.com/JumpUp_ent/status/2138515508370584059",
-   "formats": [
-    "대면",
-    "영상통화"
-   ],
-   "overseas": false,
-   "public": false,
-   "last_fansign": false,
-   "venue": null,
-   "event_date": "2027-01-16",
-   "apply_start": null,
-   "apply_end": "2027-01-02T23:59+09:00",
-   "winner": null,
-   "posted": null,
-   "winner_posted": false,
-   "schedule_src": "x",
-   "schedule_url": "https://x.com/JumpUp_ent/status/2138515508370584059",
-   "status": "closed",
-   "artist_raw": "온앤오프(ONF)",
-   "first_seen": "base@2027-01-03T00:25+09:00"
   },
   {
    "id": "1f6ee976baaa",
@@ -2584,7 +2403,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.2,
+   "seconds": 1.6,
    "status": "ok",
    "found": 12,
    "fansign": 8,
@@ -2594,7 +2413,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.5,
+   "seconds": 1.4,
    "status": "ok",
    "found": 11,
    "fansign": 5,
@@ -2604,7 +2423,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 2.3,
+   "seconds": 1.9,
    "status": "ok",
    "found": 13,
    "fansign": 3,
@@ -2614,7 +2433,7 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 45.2,
+   "seconds": 32.5,
    "status": "ok",
    "found": 30,
    "fansign": 7,
@@ -2624,7 +2443,7 @@
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 3.1,
+   "seconds": 3.6,
    "status": "parse_error",
    "found": 0,
    "fansign": 0,
@@ -2636,7 +2455,7 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 31.7,
+   "seconds": 24.6,
    "status": "ok",
    "found": 47,
    "fansign": 27,
@@ -2646,7 +2465,7 @@
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 0.7,
+   "seconds": 0.9,
    "status": "ok",
    "found": 22,
    "fansign": 4,
@@ -2661,12 +2480,12 @@
    "found": 24,
    "fansign": 17,
    "empty_ok": false,
-   "count": 25
+   "count": 18
   },
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.4,
+   "seconds": 2.1,
    "status": "ok",
    "found": 15,
    "fansign": 8,
@@ -2676,7 +2495,7 @@
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.4,
+   "seconds": 1.6,
    "status": "ok",
    "found": 11,
    "fansign": 11,
@@ -2686,25 +2505,27 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 110.9,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='www.kpop2gether.com', port=443): Max retries exceeded with url: /board/board.html?code=912enter_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='w",
-   "count": 0,
-   "carried": 1
+   "seconds": 1.3,
+   "status": "ok",
+   "found": 11,
+   "fansign": 9,
+   "empty_ok": false,
+   "count": 1
   },
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 111.0,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='applemusic.co.kr', port=443): Max retries exceeded with url: /board/board.html?code=applemusic_board2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ap",
-   "count": 0,
-   "carried": 21
+   "seconds": 2.1,
+   "status": "ok",
+   "found": 63,
+   "fansign": 31,
+   "empty_ok": false,
+   "count": 21
   },
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.8,
+   "seconds": 2.0,
    "status": "ok",
    "found": 20,
    "fansign": 8,
@@ -2714,7 +2535,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 0.7,
+   "seconds": 0.6,
    "status": "empty",
    "found": 19,
    "fansign": 0,
@@ -2724,16 +2545,17 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 110.5,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='thebdm.co.kr', port=443): Max retries exceeded with url: /shop/shopbrand.html?xcode=003&type=N&mcode=001 (Caused by ConnectTimeoutError(<HTTPSConnection(host=",
-   "count": 0,
-   "carried": 0
+   "seconds": 3.1,
+   "status": "empty",
+   "found": 0,
+   "fansign": 0,
+   "empty_ok": true,
+   "count": 0
   },
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 1.8,
+   "seconds": 1.7,
    "status": "ok",
    "found": 5,
    "fansign": 4,
@@ -2743,7 +2565,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 34.7,
+   "seconds": 25.0,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -2753,7 +2575,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 3.5,
+   "seconds": 3.6,
    "status": "empty",
    "found": 303,
    "fansign": 0,
@@ -2763,7 +2585,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 1.4,
+   "seconds": 3.2,
    "status": "ok",
    "found": 17,
    "fansign": 12,
@@ -2773,7 +2595,7 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 18.2,
+   "seconds": 22.8,
    "status": "empty",
    "found": 10,
    "fansign": 10,
