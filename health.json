@@ -12,7 +12,7 @@
   "alerted": false
  },
  "뮤직아트": {
-  "fails": 279,
+  "fails": 280,
   "alerted": true,
   "last": "목록 구조를 못 찾았어요 (사이트가 바뀌었을 수 있어요)"
  },
@@ -244,7 +244,7 @@
   "alerted": false
  },
  "_empty:프롬스토어": {
-  "since": null,
+  "since": "2027-01-03T00:27+09:00",
   "alerted": false
  }
 }
