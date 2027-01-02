@@ -2627,7 +2627,7 @@
   "venue": null
  },
  "https://www.kpop2gether.com/board/board.html?code=912enter_board4&page=1&type=v&board_cate=&num1=999754&num2=00000&number=241&lock=N": {
-  "_t": 1798251969.2737374,
+  "_t": 1798861329.839647,
   "_v": "2026-12-09e",
   "images": 1,
   "apply_start": "2026-12-26T11:00+09:00",
@@ -3789,6 +3789,36 @@
   "_v": "2026-12-09e",
   "images": 2,
   "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=268380&board_no=1": {
+  "_t": 1798861329.8486137,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "apply_start": "2027-01-02T11:00+09:00",
+  "apply_end": "2027-01-04T23:59+09:00",
+  "winner": "2027-01-05T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996370&num2=00000": {
+  "_t": 1798861329.852631,
+  "_v": "2026-12-09e",
+  "images": 3,
+  "apply_start": "2027-01-02T12:00+09:00",
+  "apply_end": "2027-01-04T23:59+09:00",
+  "winner": "2027-01-05T14:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
   "last": false,
   "public": false,
   "venue": null

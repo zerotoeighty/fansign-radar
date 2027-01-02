@@ -1,6 +1,6 @@
 {
- "checked_at": "2027-01-02T10:54+09:00",
- "took_seconds": 117.2,
+ "checked_at": "2027-01-02T12:25+09:00",
+ "took_seconds": 977.2,
  "events": [
   {
    "id": "f249bfa851ec",
@@ -120,10 +120,10 @@
    "winner": "2026-12-29T15:00+09:00",
    "posted": null,
    "winner_posted": false,
-   "schedule_src": "image",
    "status": "closed",
    "artist_raw": "CRAVITY (크래비티)",
-   "first_seen": "2026-12-26T11:10+09:00"
+   "first_seen": "2026-12-26T11:10+09:00",
+   "schedule_src": "image"
   },
   {
    "id": "7c1c2f416d3d",
@@ -861,6 +861,31 @@
    "status": "open",
    "artist_raw": "트리플에스 (tripleS)",
    "first_seen": "2026-12-31T15:25+09:00"
+  },
+  {
+   "id": "cdc3c4d6a3d2",
+   "store": "사운드웨이브",
+   "artist": "CRAVITY (크래비티)",
+   "title": "[온라인몰] [0108 대면/1:1영통] CRAVITY (크래비티) - EP [sonorous] FAN SIGN EVENT",
+   "url": "https://sound-wave.co.kr/board/free/read.html?no=268380&board_no=1",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-08",
+   "apply_start": "2027-01-02T11:00+09:00",
+   "apply_end": "2027-01-04T23:59+09:00",
+   "winner": "2027-01-05T15:00+09:00",
+   "posted": "2026-12-30",
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "CRAVITY (크래비티)",
+   "first_seen": "2027-01-02T12:25+09:00",
+   "schedule_src": "image"
   },
   {
    "id": "2c66c0ab2352",
@@ -2222,6 +2247,31 @@
    "first_seen": "2027-01-01T14:25+09:00"
   },
   {
+   "id": "fd52336008c8",
+   "store": "애플뮤직",
+   "artist": "BAE JIN YOUNG (배진영)",
+   "title": "배진영 (BAE JIN YOUNG) 영상통화 & 대면 팬사인회 이벤트 공지 (1/17) [온라인]",
+   "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996370&num2=00000",
+   "formats": [
+    "대면",
+    "영상통화"
+   ],
+   "overseas": false,
+   "public": false,
+   "last_fansign": false,
+   "venue": null,
+   "event_date": "2027-01-17",
+   "apply_start": "2027-01-02T12:00+09:00",
+   "apply_end": "2027-01-04T23:59+09:00",
+   "winner": "2027-01-05T14:00+09:00",
+   "posted": "2027-01-02",
+   "winner_posted": false,
+   "status": "open",
+   "artist_raw": "배진영 (BAE JIN YOUNG)",
+   "first_seen": "2027-01-02T12:25+09:00",
+   "schedule_src": "image"
+  },
+  {
    "id": "91e74b99caa8",
    "store": "애플뮤직",
    "artist": "CUTIE STREET (큐티 스트리트)",
@@ -2643,7 +2693,7 @@
   {
    "store": "에버라인",
    "url": "https://everlineshop.com/events",
-   "seconds": 1.7,
+   "seconds": 1.1,
    "status": "ok",
    "found": 12,
    "fansign": 7,
@@ -2653,7 +2703,7 @@
   {
    "store": "엠투유",
    "url": "https://m2urecord.com/board/m2u-event/1/",
-   "seconds": 1.4,
+   "seconds": 1.2,
    "status": "ok",
    "found": 11,
    "fansign": 5,
@@ -2663,7 +2713,7 @@
   {
    "store": "비트로드",
    "url": "https://beatroad.co.kr/product/list.html?cate_no=150",
-   "seconds": 1.5,
+   "seconds": 1.4,
    "status": "ok",
    "found": 15,
    "fansign": 5,
@@ -2673,7 +2723,7 @@
   {
    "store": "헬로라이브",
    "url": "https://hellolive.tv/ko/category/event",
-   "seconds": 30.8,
+   "seconds": 28.4,
    "status": "ok",
    "found": 31,
    "fansign": 8,
@@ -2683,7 +2733,7 @@
   {
    "store": "뮤직아트",
    "url": "https://musicart.kr/m/board.html?code=musicart_board4",
-   "seconds": 3.5,
+   "seconds": 1.9,
    "status": "parse_error",
    "found": 0,
    "fansign": 0,
@@ -2695,7 +2745,7 @@
   {
    "store": "위드뮤",
    "url": "https://withmuu.com/goods/event_sale_list.php?type=ing",
-   "seconds": 24.3,
+   "seconds": 19.0,
    "status": "ok",
    "found": 48,
    "fansign": 27,
@@ -2705,9 +2755,9 @@
   {
    "store": "메이크스타",
    "url": "https://www.makestar.com/event?status=ON_SALE",
-   "seconds": 1.1,
+   "seconds": 0.6,
    "status": "ok",
-   "found": 23,
+   "found": 24,
    "fansign": 6,
    "empty_ok": false,
    "count": 6
@@ -2715,7 +2765,7 @@
   {
    "store": "점프업이엔티",
    "url": "https://jumpupent.com/product/list.html?cate_no=48",
-   "seconds": 1.6,
+   "seconds": 1.2,
    "status": "ok",
    "found": 24,
    "fansign": 13,
@@ -2725,17 +2775,17 @@
   {
    "store": "사운드웨이브",
    "url": "https://sound-wave.co.kr/board/event-notice/1/",
-   "seconds": 1.8,
+   "seconds": 1.4,
    "status": "ok",
    "found": 15,
    "fansign": 8,
    "empty_ok": false,
-   "count": 5
+   "count": 6
   },
   {
    "store": "뮤직플랜트",
    "url": "https://m.musicplant.co.kr/board/?db=gallery_1&cate=18",
-   "seconds": 1.5,
+   "seconds": 1.3,
    "status": "ok",
    "found": 11,
    "fansign": 11,
@@ -2745,25 +2795,27 @@
   {
    "store": "케이팝투게더",
    "url": "https://www.kpop2gether.com/board/board.html?code=912enter_board4",
-   "seconds": 110.9,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='www.kpop2gether.com', port=443): Max retries exceeded with url: /board/board.html?code=912enter_board4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='w",
-   "count": 0,
-   "carried": 2
+   "seconds": 1.1,
+   "status": "ok",
+   "found": 11,
+   "fansign": 9,
+   "empty_ok": false,
+   "count": 2
   },
   {
    "store": "애플뮤직",
    "url": "https://applemusic.co.kr/board/board.html?code=applemusic_board2",
-   "seconds": 110.6,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='applemusic.co.kr', port=443): Max retries exceeded with url: /board/board.html?code=applemusic_board2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ap",
-   "count": 0,
-   "carried": 22
+   "seconds": 1.6,
+   "status": "ok",
+   "found": 62,
+   "fansign": 30,
+   "empty_ok": false,
+   "count": 23
   },
   {
    "store": "디어마이뮤즈",
    "url": "https://dearmymuse.com/category/event/65/",
-   "seconds": 1.9,
+   "seconds": 1.6,
    "status": "ok",
    "found": 20,
    "fansign": 8,
@@ -2773,7 +2825,7 @@
   {
    "store": "케타포",
    "url": "https://kr.ktown4u.com/event",
-   "seconds": 1.4,
+   "seconds": 1.2,
    "status": "empty",
    "found": 19,
    "fansign": 0,
@@ -2783,16 +2835,17 @@
   {
    "store": "블루드림미디어",
    "url": "https://thebdm.co.kr/shop/shopbrand.html?xcode=003&type=N",
-   "seconds": 110.7,
-   "status": "error",
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='thebdm.co.kr', port=443): Max retries exceeded with url: /shop/shopbrand.html?xcode=003&type=N&mcode=001 (Caused by ConnectTimeoutError(<HTTPSConnection(host=",
-   "count": 0,
-   "carried": 0
+   "seconds": 1.6,
+   "status": "empty",
+   "found": 0,
+   "fansign": 0,
+   "empty_ok": true,
+   "count": 0
   },
   {
    "store": "스타라이크뮤직",
    "url": "https://starlikemusic.com/category/event/69/",
-   "seconds": 1.6,
+   "seconds": 3.0,
    "status": "ok",
    "found": 5,
    "fansign": 4,
@@ -2802,7 +2855,7 @@
   {
    "store": "후즈팬",
    "url": "https://whosfanstore.com/collections/offevent",
-   "seconds": 22.6,
+   "seconds": 22.7,
    "status": "empty",
    "found": 31,
    "fansign": 20,
@@ -2812,7 +2865,7 @@
   {
    "store": "알라딘",
    "url": "https://www.aladin.co.kr/events/wevent_main_music.aspx",
-   "seconds": 2.9,
+   "seconds": 3.9,
    "status": "empty",
    "found": 303,
    "fansign": 0,
@@ -2822,7 +2875,7 @@
   {
    "store": "퍼스트뮤직",
    "url": "https://1stmusic.co.kr/board/팬사인회-공지/1002/",
-   "seconds": 1.9,
+   "seconds": 2.7,
    "status": "ok",
    "found": 17,
    "fansign": 12,
@@ -2832,7 +2885,7 @@
   {
    "store": "프롬스토어",
    "url": "https://x.com/fromm_store",
-   "seconds": 16.1,
+   "seconds": 22.2,
    "status": "ok",
    "found": 10,
    "fansign": 10,
