@@ -828,36 +828,6 @@
   "public": false,
   "venue": null
  },
- "https://beatroad.co.kr/product/팬이벤트-에이댑-adap-1st-mini-album-all-dreams-are-possible-발매기념-group-video-/12145/category/150/display/1/": {
-  "_t": 1797652515.0569215,
-  "_v": "2026-12-09e",
-  "images": 4,
-  "event_date": "2026-12-29",
-  "formats": [
-   "영상통화"
-  ],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11279&cate_no=48&display_group=1": {
-  "_t": 1797659272.7352517,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
- "https://jumpupent.com/product/detail.html?product_no=11278&cate_no=48&display_group=1": {
-  "_t": 1797659272.73727,
-  "_v": "2026-12-09e",
-  "images": 2,
-  "formats": [],
-  "last": false,
-  "public": false,
-  "venue": null
- },
  "https://jumpupent.com/product/detail.html?product_no=11297&cate_no=48&display_group=1": {
   "_t": 1797663777.4424393,
   "_v": "2026-12-09e",
@@ -3819,6 +3789,183 @@
    "대면",
    "영상통화"
   ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://beatroad.co.kr/product/팬이벤트-nouera-누에라-미니-앨범-toast-발매기념-11-video-call-event-응모-toast-ver/12235/category/150/display/1/": {
+  "_t": 1798872034.0857804,
+  "_v": "2026-12-09e",
+  "images": 5,
+  "apply_start": "2027-01-02T15:00+09:00",
+  "apply_end": "2027-01-04T23:59+09:00",
+  "winner": "2027-01-05T15:00+09:00",
+  "event_date": "2027-01-16",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://beatroad.co.kr/product/팬이벤트-nouera-누에라-미니-앨범-toast-발매기념-fan-sign-event-응모-toast-ver/12233/category/150/display/1/": {
+  "_t": 1798872034.0938308,
+  "_v": "2026-12-09e",
+  "images": 4,
+  "apply_start": "2027-01-02T15:00+09:00",
+  "apply_end": "2027-01-04T23:59+09:00",
+  "winner": "2027-01-05T15:00+09:00",
+  "event_date": "2027-01-16",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=268381&board_no=1": {
+  "_t": 1798872034.1016312,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2027-01-02T15:00+09:00",
+  "apply_end": "2027-01-04T23:59+09:00",
+  "winner": "2027-01-05T14:00+09:00",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/c31b0779-b69c-47ff-aba2-7c8fd1827fdb": {
+  "_t": 1798872034.1096792,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2027-01-02T00:00+09:00",
+  "apply_end": "2027-01-03T23:59+09:00",
+  "winner": "2027-01-04T19:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11388&cate_no=48&display_group=1": {
+  "_t": 1798872034.1096792,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11387&cate_no=48&display_group=1": {
+  "_t": 1798872034.1116915,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://everlineshop.com/events/364e9ad5-686e-4b2b-b5e7-e0527bcb9042": {
+  "_t": 1798872034.1194956,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "apply_start": "2027-01-02T00:00+09:00",
+  "apply_end": "2027-01-04T23:59+09:00",
+  "winner": "2027-01-05T17:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996369&num2=00000": {
+  "_t": 1798872034.1275446,
+  "_v": "2026-12-09e",
+  "images": 6,
+  "apply_start": "2027-01-02T15:00+09:00",
+  "apply_end": "2027-01-05T23:59+09:00",
+  "winner": "2027-01-06T15:00+09:00",
+  "formats": [
+   "대면",
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11391&cate_no=48&display_group=1": {
+  "_t": 1798872034.1295588,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11390&cate_no=48&display_group=1": {
+  "_t": 1798872034.1295588,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11389&cate_no=48&display_group=1": {
+  "_t": 1798872034.1316109,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=268411&board_no=1": {
+  "_t": 1798872034.1434414,
+  "_v": "2026-12-09e",
+  "images": 1,
+  "apply_start": "2027-01-02T15:00+09:00",
+  "apply_end": "2027-01-04T23:59+09:00",
+  "winner": "2027-01-05T17:00+09:00",
+  "formats": [
+   "영상통화"
+  ],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11384&cate_no=48&display_group=1": {
+  "_t": 1798872034.1434414,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11383&cate_no=48&display_group=1": {
+  "_t": 1798872034.1454556,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
+  "last": false,
+  "public": false,
+  "venue": null
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11381&cate_no=48&display_group=1": {
+  "_t": 1798872034.1474693,
+  "_v": "2026-12-09e",
+  "images": 2,
+  "formats": [],
   "last": false,
   "public": false,
   "venue": null

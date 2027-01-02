@@ -125,17 +125,6 @@
   "venue": null,
   "last": false
  },
- "https://m2urecord.com/article/m2u-event/1/11194/": {
-  "_t": 1798608472.640789,
-  "_v": "2026-12-09e",
-  "gone": false,
-  "start": null,
-  "end": null,
-  "winner": null,
-  "public": false,
-  "venue": null,
-  "last": false
- },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996407&num2=00000": {
   "_t": 1798860385.726306,
   "_v": "2026-12-09e",
@@ -1008,7 +997,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11363&cate_no=48&display_group=1": {
-  "_t": 1798824396.856422,
+  "_t": 1798871187.2461493,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1019,7 +1008,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11361&cate_no=48&display_group=1": {
-  "_t": 1798824396.8584373,
+  "_t": 1798871187.3535037,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1030,7 +1019,7 @@
   "last": false
  },
  "https://beatroad.co.kr/product/팬이벤트-슈퍼주니어-de-정규-2집-the-1515-part-1-발매기념-fan-sign-event-응모-sun-ver/12220/category/150/display/1/": {
-  "_t": 1798824396.8554215,
+  "_t": 1798871184.6196246,
   "_v": "2026-12-09e",
   "gone": false,
   "start": "2027-01-01T13:00+09:00",
@@ -1041,7 +1030,7 @@
   "last": false
  },
  "https://jumpupent.com/product/detail.html?product_no=11362&cate_no=48&display_group=1": {
-  "_t": 1798824396.8584373,
+  "_t": 1798871187.2779148,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
@@ -1163,6 +1152,179 @@
  },
  "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996370&num2=00000": {
   "_t": 1798860384.547939,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://everlineshop.com/events/364e9ad5-686e-4b2b-b5e7-e0527bcb9042": {
+  "_t": 1798871184.6151903,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": "2027-01-02T15:00+09:00",
+  "end": "2027-01-04T23:59+09:00",
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "대면",
+   "영상통화"
+  ]
+ },
+ "https://everlineshop.com/events/c31b0779-b69c-47ff-aba2-7c8fd1827fdb": {
+  "_t": 1798871184.6138213,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false,
+  "formats": [
+   "대면",
+   "영상통화"
+  ]
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11391&cate_no=48&display_group=1": {
+  "_t": 1798871184.6196246,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://beatroad.co.kr/product/팬이벤트-nouera-누에라-미니-앨범-toast-발매기념-fan-sign-event-응모-toast-ver/12233/category/150/display/1/": {
+  "_t": 1798871184.6196246,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": "2027-01-02T15:00+09:00",
+  "end": "2027-01-05T00:00+09:00",
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://beatroad.co.kr/product/팬이벤트-nouera-누에라-미니-앨범-toast-발매기념-11-video-call-event-응모-toast-ver/12235/category/150/display/1/": {
+  "_t": 1798871184.6196246,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": "2027-01-02T15:00+09:00",
+  "end": "2027-01-05T00:00+09:00",
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11389&cate_no=48&display_group=1": {
+  "_t": 1798871186.2806146,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11390&cate_no=48&display_group=1": {
+  "_t": 1798871185.8821797,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11384&cate_no=48&display_group=1": {
+  "_t": 1798871185.9523525,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11381&cate_no=48&display_group=1": {
+  "_t": 1798871186.8183694,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11387&cate_no=48&display_group=1": {
+  "_t": 1798871186.3325524,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11383&cate_no=48&display_group=1": {
+  "_t": 1798871186.3106267,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://jumpupent.com/product/detail.html?product_no=11388&cate_no=48&display_group=1": {
+  "_t": 1798871186.324732,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://applemusic.co.kr/board/board.html?code=applemusic_board2&page=1&type=v&num1=996369&num2=00000": {
+  "_t": 1798871188.0303774,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=268411&board_no=1": {
+  "_t": 1798871187.945776,
+  "_v": "2026-12-09e",
+  "gone": false,
+  "start": null,
+  "end": null,
+  "winner": null,
+  "public": false,
+  "venue": null,
+  "last": false
+ },
+ "https://sound-wave.co.kr/board/free/read.html?no=268381&board_no=1": {
+  "_t": 1798871187.9969847,
   "_v": "2026-12-09e",
   "gone": false,
   "start": null,
